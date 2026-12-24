@@ -56,7 +56,7 @@ The analysis helps identify:
 Python_Ecommerce_Sales_Analysis/
 │
 ├── dataset/
-├── cleaned_data/
+
 ├── scripts/
 ├── visualizations/
 ├── documentation/
