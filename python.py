@@ -407,3 +407,37 @@ plt.savefig("visualizations/order_status.png")
 plt.show()
 # Save cleaned dataset
 df.to_csv("cleaned_data/cleaned_ecommerce_sales.csv", index=False)
+# E-Commerce Business Insights
+
+print("\n========== BUSINESS INSIGHTS ==========")
+
+# 1. Highest Revenue City
+city_sales = df.groupby("City")["Total_Amount_INR"].sum()
+print("\n1. Highest Revenue City:")
+print(city_sales.idxmax(), "-", round(city_sales.max(), 2))
+
+# 2. Best Performing Product Category
+category_sales = df.groupby("Product_Category")["Total_Amount_INR"].sum()
+print("\n2. Best Product Category:")
+print(category_sales.idxmax(), "-", round(category_sales.max(), 2))
+
+# 3. Most Popular Payment Method
+payment = df["Payment_Method"].value_counts()
+print("\n3. Most Popular Payment Method:")
+print(payment.idxmax(), "-", payment.max(), "orders")
+
+# 4. Most Used Sales Channel
+channel = df["Sales_Channel"].value_counts()
+print("\n4. Most Used Sales Channel:")
+print(channel.idxmax(), "-", channel.max(), "orders")
+
+# 5. Most Popular Product
+product = df.groupby("Product_Name")["Quantity"].sum()
+print("\n5. Most Popular Product:")
+print(product.idxmax(), "-", product.max(), "units sold")
+
+# 6. Total Revenue
+print("\n6. Total Revenue:")
+print(round(df["Total_Amount_INR"].sum(), 2))
+
+print("\n========== END OF INSIGHTS ==========")
