@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Customer_ID,City,Sales_Channel,Product_Category,Product_Name,Quantity,Unit_Price_INR,Discount_Percent,Discount_Amount_INR,Shipping_Amount_INR,Total_Amount_INR,Payment_Method,Order_Status
+ORD00001,2025-03-29,CUST0100,Jaipur,Mobile App,Fashion,Casual Shirt,1,4172,0,0.0,0,4172.0,Net Banking,Returned
+ORD00002,2025-02-28,CUST0170,Jaipur,Website,Beauty,Sunscreen,1,271,10,27.1,40,283.9,Debit Card,Delivered
+ORD00003,2025-08-30,CUST0265,Mumbai,Website,Books,Business Book,1,453,25,113.25,100,439.75,Cash on Delivery,Delivered
+ORD00004,2025-02-23,CUST0106,Hyderabad,Website,Home & Kitchen,Cookware Set,1,2255,15,338.25,40,1956.75,Credit Card,Delivered
+ORD00005,2025-12-04,CUST0053,Jaipur,Mobile App,Books,Fiction Novel,3,881,5,132.15,40,2550.85,Cash on Delivery,Delivered
+ORD00006,2025-03-22,CUST0163,Bengaluru,Mobile App,Fashion,Casual Shirt,2,2968,5,296.8,0,5639.2,Net Banking,Cancelled
+ORD00007,2025-02-04,CUST0227,Chennai,Marketplace,Home & Kitchen,Cookware Set,2,3945,15,1183.5,60,6766.5,Debit Card,Delivered
+ORD00008,2025-12-18,CUST0231,Delhi,Website,Home & Kitchen,Water Bottle,1,5434,10,543.4,0,4890.6,Cash on Delivery,Cancelled
+ORD00009,2025-02-14,CUST0062,Delhi,Website,Electronics,Wireless Earbuds,1,5336,0,0.0,100,5436.0,Cash on Delivery,Delivered
+ORD00010,2025-10-10,CUST0121,Hyderabad,Mobile App,Electronics,Smart Watch,3,2363,20,1417.8,40,5711.2,Debit Card,Delivered
+ORD00011,2025-02-21,CUST0268,Pune,Mobile App,Home & Kitchen,Mixer Grinder,1,3745,15,561.75,40,3223.25,Debit Card,Delivered
+ORD00012,2025-07-17,CUST0247,Hyderabad,Website,Fashion,Casual Shirt,1,1254,10,125.4,40,1168.6,Debit Card,Delivered
+ORD00013,2025-12-15,CUST0259,Hyderabad,Website,Beauty,Face Serum,2,2441,0,0.0,60,4942.0,Cash on Delivery,Delivered
+ORD00014,2025-09-24,CUST0151,Kolkata,Marketplace,Home & Kitchen,Water Bottle,1,788,10,78.8,80,789.2,Debit Card,Delivered
+ORD00015,2025-05-27,CUST0304,Jaipur,Marketplace,Electronics,Power Bank,1,2749,0,0.0,40,2789.0,UPI,Delivered
+ORD00016,2025-12-04,CUST0194,Pune,Mobile App,Electronics,Power Bank,2,4899,25,2449.5,40,7388.5,Net Banking,Delivered
+ORD00017,2025-02-02,CUST0176,Hyderabad,Mobile App,Beauty,Face Serum,1,2169,20,433.8,60,1795.2,Net Banking,Delivered
+ORD00018,2025-02-04,CUST0192,Delhi,Website,Books,Self Help Book,2,1199,15,359.7,40,2078.3,Cash on Delivery,Cancelled
+ORD00019,2025-04-26,CUST0191,Chennai,Mobile App,Books,Business Book,3,360,10,108.0,100,1072.0,UPI,Delivered
+ORD00020,2025-12-08,CUST0151,Mumbai,Website,Electronics,Wireless Earbuds,1,7409,0,0.0,60,7469.0,Credit Card,Delivered
+ORD00021,2025-11-09,CUST0036,Chennai,Website,Beauty,Face Serum,1,2140,20,428.0,100,1812.0,Cash on Delivery,Cancelled
+ORD00022,2025-05-30,CUST0314,Mumbai,Website,Electronics,Smart Watch,1,11666,0,0.0,100,11766.0,Cash on Delivery,Delivered
+ORD00023,2025-12-16,CUST0047,Bengaluru,Mobile App,Fashion,Handbag,1,3451,20,690.2,0,2760.8,Cash on Delivery,Delivered
+ORD00024,2025-04-27,CUST0318,Kolkata,Mobile App,Books,Fiction Novel,1,783,15,117.45,40,705.55,Cash on Delivery,Delivered
+ORD00025,2025-07-11,CUST0069,Pune,Mobile App,Electronics,Wireless Earbuds,1,8505,5,425.25,100,8179.75,Debit Card,Delivered
+ORD00026,2025-08-06,CUST0341,Kolkata,Website,Fashion,Casual Shirt,1,3518,25,879.5,0,2638.5,Net Banking,Delivered
+ORD00027,2025-01-16,CUST0280,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,3,2789,10,836.7,60,7590.3,UPI,Delivered
+ORD00028,2025-09-25,CUST0323,Delhi,Marketplace,Home & Kitchen,Cookware Set,1,2727,15,409.05,80,2397.95,Credit Card,Delivered
+ORD00029,2025-04-25,CUST0105,Kolkata,Website,Fashion,Denim Jeans,1,1153,5,57.65,60,1155.35,Net Banking,Delivered
+ORD00030,2025-04-09,CUST0036,Mumbai,Website,Books,Cookbook,2,636,10,127.2,60,1204.8,Net Banking,Delivered
+ORD00031,2025-06-26,CUST0100,Hyderabad,Marketplace,Home & Kitchen,Water Bottle,2,895,5,89.5,80,1780.5,Debit Card,Delivered
+ORD00032,2025-02-22,CUST0151,Jaipur,Mobile App,Fashion,Sneakers,2,3977,0,0.0,60,8014.0,Net Banking,Cancelled
+ORD00033,2025-09-10,CUST0230,Kolkata,Mobile App,Books,Fiction Novel,1,767,15,115.05,80,731.95,Credit Card,Delivered
+ORD00034,2025-11-23,CUST0217,Chennai,Mobile App,Books,Fiction Novel,1,544,5,27.2,80,596.8,Cash on Delivery,Delivered
+ORD00035,2025-05-28,CUST0317,Kolkata,Mobile App,Beauty,Sunscreen,2,422,5,42.2,60,861.8,UPI,Delivered
+ORD00036,2025-06-09,CUST0173,Chennai,Website,Electronics,Wireless Earbuds,1,8276,25,2069.0,0,6207.0,Net Banking,Returned
+ORD00037,2025-09-16,CUST0144,Kolkata,Website,Electronics,Bluetooth Speaker,2,6890,10,1378.0,60,12462.0,Cash on Delivery,Returned
+ORD00038,2025-08-08,CUST0041,Hyderabad,Marketplace,Electronics,Smart Watch,1,1367,5,68.35,60,1358.65,UPI,Delivered
+ORD00039,2025-01-10,CUST0312,Pune,Marketplace,Fashion,Casual Shirt,2,3356,5,335.6,60,6436.4,Net Banking,Delivered
+ORD00040,2025-11-07,CUST0006,Hyderabad,Marketplace,Fashion,Sneakers,2,4325,10,865.0,40,7825.0,Net Banking,Returned
+ORD00041,2025-10-15,CUST0034,Hyderabad,Website,Home & Kitchen,Mixer Grinder,2,4446,0,0.0,80,8972.0,Credit Card,Delivered
+ORD00042,2025-04-22,CUST0255,Kolkata,Mobile App,Fashion,Handbag,1,2384,0,0.0,80,2464.0,Net Banking,Delivered
+ORD00043,2025-12-01,CUST0030,Kolkata,Mobile App,Beauty,Hair Dryer,3,696,5,104.4,60,2043.6,UPI,Cancelled
+ORD00044,2025-05-06,CUST0235,Bengaluru,Website,Electronics,Power Bank,2,3532,10,706.4,40,6397.6,Debit Card,Delivered
+ORD00045,2025-04-03,CUST0160,Mumbai,Mobile App,Fashion,Denim Jeans,1,1299,20,259.8,40,1079.2,Debit Card,Delivered
+ORD00046,2025-10-09,CUST0249,Kolkata,Mobile App,Electronics,Power Bank,1,7377,5,368.85,40,7048.15,Debit Card,Cancelled
+ORD00047,2025-01-28,CUST0078,Jaipur,Mobile App,Electronics,Smart Watch,2,10947,20,4378.8,0,17515.2,Credit Card,Delivered
+ORD00048,2025-01-28,CUST0202,Kolkata,Website,Fashion,Handbag,2,3197,0,0.0,60,6454.0,Credit Card,Delivered
+ORD00049,2025-02-03,CUST0111,Jaipur,Mobile App,Electronics,Wireless Earbuds,1,10495,0,0.0,60,10555.0,Cash on Delivery,Delivered
+ORD00050,2025-05-30,CUST0277,Pune,Mobile App,Fashion,Sneakers,3,3914,10,1174.2,0,10567.8,Cash on Delivery,Delivered
+ORD00051,2025-08-11,CUST0006,Mumbai,Mobile App,Electronics,Smart Watch,1,11762,5,588.1,100,11273.9,Debit Card,Delivered
+ORD00052,2025-11-22,CUST0118,Hyderabad,Mobile App,Beauty,Face Serum,1,1665,5,83.25,80,1661.75,UPI,Delivered
+ORD00053,2025-06-10,CUST0178,Jaipur,Website,Home & Kitchen,Mixer Grinder,1,2217,10,221.7,60,2055.3,Credit Card,Returned
+ORD00054,2025-04-04,CUST0095,Delhi,Marketplace,Fashion,Sneakers,1,2776,10,277.6,40,2538.4,Cash on Delivery,Returned
+ORD00055,2025-11-24,CUST0267,Delhi,Mobile App,Electronics,Power Bank,4,3335,10,1334.0,80,12086.0,Cash on Delivery,Delivered
+ORD00056,2025-11-24,CUST0295,Jaipur,Mobile App,Electronics,Wireless Earbuds,1,777,10,77.7,60,759.3,Debit Card,Delivered
+ORD00057,2025-02-08,CUST0198,Pune,Website,Home & Kitchen,Water Bottle,1,1548,10,154.8,100,1493.2,Debit Card,Delivered
+ORD00058,2025-04-07,CUST0289,Pune,Website,Electronics,Bluetooth Speaker,3,6108,15,2748.6,0,15575.4,Credit Card,Delivered
+ORD00059,2025-04-05,CUST0115,Bengaluru,Mobile App,Beauty,Face Serum,1,2344,15,351.6,60,2052.4,Credit Card,Delivered
+ORD00060,2025-08-06,CUST0141,Jaipur,Mobile App,Fashion,Handbag,3,2997,10,899.1,100,8191.9,UPI,Delivered
+ORD00061,2025-02-20,CUST0029,Pune,Marketplace,Beauty,Hair Dryer,3,2113,0,0.0,60,6399.0,Debit Card,Delivered
+ORD00062,2025-05-29,CUST0309,Delhi,Website,Electronics,Wireless Earbuds,1,10097,10,1009.7,60,9147.3,UPI,Delivered
+ORD00063,2025-12-30,CUST0251,Bengaluru,Website,Fashion,Handbag,1,2522,20,504.4,60,2077.6,UPI,Delivered
+ORD00064,2025-06-26,CUST0148,Pune,Marketplace,Fashion,Denim Jeans,1,3113,0,0.0,100,3213.0,Net Banking,Delivered
+ORD00065,2025-10-13,CUST0144,Jaipur,Mobile App,Fashion,Denim Jeans,1,2882,0,0.0,0,2882.0,UPI,Delivered
+ORD00066,2025-02-24,CUST0131,Jaipur,Website,Fashion,Sneakers,1,2561,0,0.0,0,2561.0,Debit Card,Delivered
+ORD00067,2025-09-12,CUST0328,Pune,Website,Fashion,Handbag,4,3862,0,0.0,0,15448.0,Net Banking,Delivered
+ORD00068,2025-06-14,CUST0182,Chennai,Mobile App,Home & Kitchen,Water Bottle,2,5507,15,1652.1,100,9461.9,Credit Card,Delivered
+ORD00069,2025-10-30,CUST0197,Hyderabad,Website,Electronics,Bluetooth Speaker,2,4395,5,439.5,80,8430.5,Credit Card,Delivered
+ORD00070,2025-02-28,CUST0215,Jaipur,Website,Electronics,Power Bank,2,1979,0,0.0,60,4018.0,Credit Card,Delivered
+ORD00071,2025-08-03,CUST0293,Bengaluru,Marketplace,Fashion,Denim Jeans,2,3830,10,766.0,0,6894.0,Net Banking,Delivered
+ORD00072,2025-04-08,CUST0268,Chennai,Mobile App,Fashion,Sneakers,1,2022,5,101.1,60,1980.9,Credit Card,Cancelled
+ORD00073,2025-09-24,CUST0296,Bengaluru,Mobile App,Fashion,Denim Jeans,2,3467,15,1040.1,0,5893.9,UPI,Delivered
+ORD00074,2025-08-27,CUST0148,Bengaluru,Mobile App,Home & Kitchen,Bedsheet Set,1,5153,10,515.3,40,4677.7,Debit Card,Delivered
+ORD00075,2025-02-11,CUST0025,Kolkata,Website,Books,Self Help Book,1,820,10,82.0,60,798.0,Credit Card,Delivered
+ORD00076,2025-01-12,CUST0318,Jaipur,Marketplace,Home & Kitchen,Bedsheet Set,1,1936,15,290.4,60,1705.6,Net Banking,Delivered
+ORD00077,2025-01-16,CUST0199,Delhi,Website,Beauty,Body Lotion,2,738,15,221.4,0,1254.6,Net Banking,Delivered
+ORD00078,2025-04-13,CUST0273,Pune,Mobile App,Fashion,Handbag,2,3330,15,999.0,60,5721.0,Debit Card,Delivered
+ORD00079,2025-01-16,CUST0108,Pune,Mobile App,Fashion,Handbag,2,438,5,43.8,60,892.2,Debit Card,Delivered
+ORD00080,2025-07-04,CUST0272,Jaipur,Website,Electronics,Bluetooth Speaker,1,4510,5,225.5,40,4324.5,UPI,Delivered
+ORD00081,2025-10-20,CUST0153,Jaipur,Website,Fashion,Handbag,1,4160,5,208.0,40,3992.0,UPI,Delivered
+ORD00082,2025-10-29,CUST0344,Bengaluru,Marketplace,Fashion,Denim Jeans,1,2228,5,111.4,80,2196.6,Credit Card,Delivered
+ORD00083,2025-08-29,CUST0259,Jaipur,Mobile App,Books,Self Help Book,1,509,0,0.0,40,549.0,Net Banking,Delivered
+ORD00084,2025-08-15,CUST0269,Jaipur,Mobile App,Electronics,Wireless Earbuds,3,2613,25,1959.75,80,5959.25,UPI,Delivered
+ORD00085,2025-02-09,CUST0025,Chennai,Mobile App,Home & Kitchen,Bedsheet Set,1,1287,20,257.4,0,1029.6,Credit Card,Delivered
+ORD00086,2025-03-22,CUST0114,Jaipur,Marketplace,Fashion,Denim Jeans,2,1313,0,0.0,80,2706.0,Net Banking,Cancelled
+ORD00087,2025-12-19,CUST0059,Bengaluru,Website,Home & Kitchen,Cookware Set,2,1612,15,483.6,60,2800.4,Net Banking,Delivered
+ORD00088,2025-01-31,CUST0023,Mumbai,Website,Home & Kitchen,Bedsheet Set,1,5095,20,1019.0,80,4156.0,Debit Card,Delivered
+ORD00089,2025-04-23,CUST0233,Delhi,Website,Books,Fiction Novel,2,1141,5,114.1,60,2227.9,Credit Card,Delivered
+ORD00090,2025-12-01,CUST0222,Chennai,Website,Home & Kitchen,Water Bottle,1,4981,20,996.2,40,4024.8,Cash on Delivery,Delivered
+ORD00091,2025-09-27,CUST0192,Kolkata,Marketplace,Beauty,Body Lotion,1,271,0,0.0,80,351.0,Cash on Delivery,Delivered
+ORD00092,2025-10-12,CUST0004,Delhi,Website,Home & Kitchen,Cookware Set,1,4299,10,429.9,40,3909.1,UPI,Delivered
+ORD00093,2025-04-02,CUST0021,Kolkata,Mobile App,Beauty,Face Serum,1,1812,25,453.0,0,1359.0,Debit Card,Returned
+ORD00094,2025-01-12,CUST0274,Kolkata,Mobile App,Beauty,Face Serum,4,2230,0,0.0,60,8980.0,Debit Card,Returned
+ORD00095,2025-06-30,CUST0024,Hyderabad,Marketplace,Electronics,Wireless Earbuds,1,9411,15,1411.65,60,8059.35,Cash on Delivery,Delivered
+ORD00096,2025-04-27,CUST0344,Jaipur,Website,Fashion,Sneakers,1,2163,10,216.3,0,1946.7,Net Banking,Delivered
+ORD00097,2025-04-12,CUST0267,Pune,Mobile App,Fashion,Sneakers,1,3966,15,594.9,80,3451.1,UPI,Delivered
+ORD00098,2025-10-16,CUST0233,Chennai,Website,Books,Cookbook,1,421,5,21.05,60,459.95,Net Banking,Delivered
+ORD00099,2025-12-26,CUST0317,Bengaluru,Marketplace,Fashion,Sneakers,4,2109,0,0.0,60,8496.0,UPI,Cancelled
+ORD00100,2025-01-07,CUST0084,Jaipur,Mobile App,Electronics,Power Bank,1,9607,15,1441.05,60,8225.95,Credit Card,Delivered
+ORD00101,2025-08-26,CUST0173,Jaipur,Marketplace,Fashion,Handbag,1,2534,10,253.4,40,2320.6,Net Banking,Delivered
+ORD00102,2025-04-03,CUST0207,Delhi,Marketplace,Fashion,Sneakers,1,711,0,0.0,40,751.0,UPI,Delivered
+ORD00103,2025-04-15,CUST0250,Chennai,Mobile App,Beauty,Face Serum,2,1205,10,241.0,60,2229.0,Cash on Delivery,Delivered
+ORD00104,2025-08-13,CUST0282,Jaipur,Mobile App,Books,Fiction Novel,2,822,10,164.4,60,1539.6,Credit Card,Delivered
+ORD00105,2025-03-25,CUST0130,Kolkata,Website,Books,Self Help Book,1,560,10,56.0,60,564.0,Debit Card,Delivered
+ORD00106,2025-11-28,CUST0350,Delhi,Mobile App,Fashion,Handbag,2,4423,5,442.3,40,8443.7,Cash on Delivery,Delivered
+ORD00107,2025-04-30,CUST0044,Jaipur,Mobile App,Books,Business Book,1,866,15,129.9,40,776.1,Cash on Delivery,Delivered
+ORD00108,2025-11-21,CUST0161,Delhi,Mobile App,Electronics,Smart Watch,1,10208,10,1020.8,100,9287.2,Cash on Delivery,Delivered
+ORD00109,2025-06-27,CUST0294,Hyderabad,Website,Books,Cookbook,2,218,10,43.6,60,452.4,Net Banking,Delivered
+ORD00110,2025-03-27,CUST0175,Mumbai,Mobile App,Books,Cookbook,2,955,0,0.0,0,1910.0,Credit Card,Delivered
+ORD00111,2025-10-16,CUST0001,Bengaluru,Marketplace,Electronics,Smart Watch,1,4419,20,883.8,60,3595.2,Net Banking,Delivered
+ORD00112,2025-03-14,CUST0245,Chennai,Website,Home & Kitchen,Bedsheet Set,2,874,5,87.4,80,1740.6,Debit Card,Delivered
+ORD00113,2025-11-06,CUST0089,Chennai,Website,Fashion,Sneakers,3,3953,15,1778.85,0,10080.15,Cash on Delivery,Delivered
+ORD00114,2025-09-24,CUST0110,Pune,Mobile App,Home & Kitchen,Water Bottle,1,4700,10,470.0,0,4230.0,UPI,Delivered
+ORD00115,2025-10-27,CUST0228,Kolkata,Mobile App,Beauty,Body Lotion,2,261,5,26.1,60,555.9,Credit Card,Delivered
+ORD00116,2025-09-28,CUST0324,Chennai,Mobile App,Home & Kitchen,Mixer Grinder,1,3488,0,0.0,100,3588.0,Debit Card,Delivered
+ORD00117,2025-06-07,CUST0146,Mumbai,Website,Fashion,Denim Jeans,1,4010,10,401.0,0,3609.0,Cash on Delivery,Delivered
+ORD00118,2025-09-20,CUST0310,Delhi,Mobile App,Home & Kitchen,Water Bottle,2,2659,20,1063.6,40,4294.4,Net Banking,Delivered
+ORD00119,2025-05-05,CUST0170,Jaipur,Mobile App,Books,Self Help Book,2,962,10,192.4,40,1771.6,UPI,Delivered
+ORD00120,2025-03-10,CUST0175,Delhi,Mobile App,Beauty,Sunscreen,2,1164,0,0.0,40,2368.0,Credit Card,Delivered
+ORD00121,2025-09-11,CUST0258,Jaipur,Website,Home & Kitchen,Bedsheet Set,1,1846,5,92.3,60,1813.7,Net Banking,Delivered
+ORD00122,2025-04-19,CUST0036,Jaipur,Mobile App,Fashion,Casual Shirt,2,3751,5,375.1,100,7226.9,Cash on Delivery,Delivered
+ORD00123,2025-09-21,CUST0230,Jaipur,Mobile App,Fashion,Handbag,1,1107,0,0.0,60,1167.0,Cash on Delivery,Delivered
+ORD00124,2025-09-21,CUST0150,Hyderabad,Website,Fashion,Sneakers,1,3217,15,482.55,40,2774.45,Net Banking,Delivered
+ORD00125,2025-05-16,CUST0003,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,1,932,0,0.0,40,972.0,Cash on Delivery,Returned
+ORD00126,2025-08-19,CUST0288,Delhi,Mobile App,Electronics,Power Bank,3,9255,10,2776.5,0,24988.5,Cash on Delivery,Delivered
+ORD00127,2025-11-27,CUST0323,Hyderabad,Website,Beauty,Sunscreen,1,590,20,118.0,60,532.0,Credit Card,Delivered
+ORD00128,2025-10-18,CUST0158,Jaipur,Mobile App,Home & Kitchen,Water Bottle,2,4885,5,488.5,60,9341.5,Debit Card,Delivered
+ORD00129,2025-06-13,CUST0095,Pune,Website,Fashion,Casual Shirt,1,3378,0,0.0,80,3458.0,Net Banking,Delivered
+ORD00130,2025-10-15,CUST0128,Jaipur,Mobile App,Books,Fiction Novel,1,258,25,64.5,60,253.5,Cash on Delivery,Delivered
+ORD00131,2025-09-24,CUST0178,Chennai,Mobile App,Electronics,Smart Watch,1,5049,0,0.0,0,5049.0,UPI,Delivered
+ORD00132,2025-11-04,CUST0221,Hyderabad,Mobile App,Electronics,Wireless Earbuds,1,9774,0,0.0,0,9774.0,Credit Card,Delivered
+ORD00133,2025-03-03,CUST0219,Chennai,Website,Books,Fiction Novel,2,777,25,388.5,0,1165.5,Net Banking,Delivered
+ORD00134,2025-07-07,CUST0191,Chennai,Marketplace,Electronics,Bluetooth Speaker,1,11976,0,0.0,40,12016.0,Net Banking,Delivered
+ORD00135,2025-04-23,CUST0105,Jaipur,Mobile App,Electronics,Power Bank,1,1293,5,64.65,100,1328.35,UPI,Cancelled
+ORD00136,2025-08-02,CUST0200,Delhi,Mobile App,Beauty,Body Lotion,1,1038,10,103.8,60,994.2,Cash on Delivery,Delivered
+ORD00137,2025-04-19,CUST0152,Delhi,Marketplace,Books,Business Book,2,379,0,0.0,60,818.0,Net Banking,Delivered
+ORD00138,2025-11-16,CUST0138,Pune,Website,Fashion,Denim Jeans,1,2946,15,441.9,80,2584.1,Cash on Delivery,Cancelled
+ORD00139,2025-08-05,CUST0119,Pune,Marketplace,Beauty,Body Lotion,2,2077,5,207.7,0,3946.3,Credit Card,Delivered
+ORD00140,2025-09-28,CUST0273,Jaipur,Mobile App,Fashion,Denim Jeans,1,2116,15,317.4,0,1798.6,UPI,Delivered
+ORD00141,2025-04-23,CUST0122,Jaipur,Website,Fashion,Denim Jeans,1,4483,15,672.45,40,3850.55,UPI,Delivered
+ORD00142,2025-05-30,CUST0235,Delhi,Marketplace,Home & Kitchen,Mixer Grinder,2,946,0,0.0,40,1932.0,Net Banking,Delivered
+ORD00143,2025-07-08,CUST0184,Bengaluru,Website,Electronics,Wireless Earbuds,2,9174,5,917.4,40,17470.6,Debit Card,Delivered
+ORD00144,2025-12-30,CUST0261,Bengaluru,Marketplace,Electronics,Power Bank,2,7995,10,1599.0,80,14471.0,Debit Card,Delivered
+ORD00145,2025-08-22,CUST0090,Mumbai,Website,Beauty,Hair Dryer,1,2409,10,240.9,60,2228.1,UPI,Delivered
+ORD00146,2025-05-12,CUST0111,Chennai,Mobile App,Beauty,Face Serum,1,1264,20,252.8,100,1111.2,Credit Card,Cancelled
+ORD00147,2025-04-29,CUST0071,Hyderabad,Mobile App,Home & Kitchen,Mixer Grinder,2,2385,15,715.5,0,4054.5,Debit Card,Delivered
+ORD00148,2025-03-01,CUST0305,Kolkata,Website,Home & Kitchen,Water Bottle,2,2883,15,864.9,40,4941.1,Net Banking,Delivered
+ORD00149,2025-11-15,CUST0116,Delhi,Mobile App,Books,Business Book,2,362,15,108.6,0,615.4,Debit Card,Delivered
+ORD00150,2025-03-19,CUST0124,Bengaluru,Mobile App,Beauty,Sunscreen,2,2025,0,0.0,40,4090.0,Credit Card,Delivered
+ORD00151,2025-09-02,CUST0035,Pune,Website,Electronics,Wireless Earbuds,4,5768,10,2307.2,40,20804.8,Net Banking,Delivered
+ORD00152,2025-10-07,CUST0313,Hyderabad,Mobile App,Electronics,Wireless Earbuds,1,9595,20,1919.0,100,7776.0,Cash on Delivery,Delivered
+ORD00153,2025-08-08,CUST0270,Jaipur,Marketplace,Fashion,Denim Jeans,2,1831,0,0.0,40,3702.0,Credit Card,Delivered
+ORD00154,2025-01-07,CUST0070,Kolkata,Website,Fashion,Casual Shirt,1,3043,5,152.15,40,2930.85,Debit Card,Returned
+ORD00155,2025-03-10,CUST0131,Kolkata,Website,Home & Kitchen,Water Bottle,1,5291,10,529.1,100,4861.9,UPI,Delivered
+ORD00156,2025-10-16,CUST0081,Jaipur,Website,Books,Cookbook,3,669,0,0.0,60,2067.0,Credit Card,Delivered
+ORD00157,2025-01-05,CUST0002,Pune,Marketplace,Home & Kitchen,Water Bottle,2,5361,20,2144.4,40,8617.6,Credit Card,Delivered
+ORD00158,2025-01-20,CUST0154,Kolkata,Mobile App,Beauty,Hair Dryer,2,2104,0,0.0,40,4248.0,Cash on Delivery,Delivered
+ORD00159,2025-09-05,CUST0254,Bengaluru,Marketplace,Electronics,Wireless Earbuds,2,11567,15,3470.1,0,19663.9,UPI,Delivered
+ORD00160,2025-09-25,CUST0074,Jaipur,Website,Beauty,Hair Dryer,2,1700,10,340.0,0,3060.0,Cash on Delivery,Delivered
+ORD00161,2025-09-20,CUST0336,Bengaluru,Mobile App,Fashion,Denim Jeans,2,2685,10,537.0,60,4893.0,Debit Card,Delivered
+ORD00162,2025-10-02,CUST0032,Delhi,Marketplace,Books,Business Book,1,439,15,65.85,100,473.15,UPI,Delivered
+ORD00163,2025-10-10,CUST0325,Delhi,Website,Books,Business Book,2,685,5,68.5,0,1301.5,Cash on Delivery,Delivered
+ORD00164,2025-12-30,CUST0213,Jaipur,Mobile App,Books,Fiction Novel,1,665,10,66.5,60,658.5,Debit Card,Delivered
+ORD00165,2025-11-03,CUST0338,Mumbai,Mobile App,Home & Kitchen,Cookware Set,2,489,5,48.9,100,1029.1,UPI,Delivered
+ORD00166,2025-07-20,CUST0148,Hyderabad,Marketplace,Fashion,Handbag,1,3340,0,0.0,60,3400.0,Debit Card,Delivered
+ORD00167,2025-02-08,CUST0252,Chennai,Marketplace,Home & Kitchen,Bedsheet Set,1,4000,15,600.0,100,3500.0,Debit Card,Cancelled
+ORD00168,2025-11-30,CUST0084,Delhi,Website,Home & Kitchen,Water Bottle,1,441,0,0.0,40,481.0,Credit Card,Returned
+ORD00169,2025-09-08,CUST0124,Kolkata,Mobile App,Electronics,Wireless Earbuds,1,3646,25,911.5,60,2794.5,Debit Card,Delivered
+ORD00170,2025-05-22,CUST0203,Chennai,Website,Electronics,Smart Watch,1,3423,10,342.3,40,3120.7,Debit Card,Delivered
+ORD00171,2025-06-07,CUST0268,Bengaluru,Website,Home & Kitchen,Water Bottle,3,3498,10,1049.4,80,9524.6,Credit Card,Delivered
+ORD00172,2025-03-06,CUST0008,Chennai,Mobile App,Home & Kitchen,Cookware Set,2,3816,20,1526.4,0,6105.6,Cash on Delivery,Cancelled
+ORD00173,2025-12-14,CUST0028,Hyderabad,Mobile App,Fashion,Handbag,1,805,15,120.75,0,684.25,Net Banking,Returned
+ORD00174,2025-05-16,CUST0093,Chennai,Mobile App,Fashion,Denim Jeans,1,2192,10,219.2,0,1972.8,Debit Card,Delivered
+ORD00175,2025-12-19,CUST0090,Kolkata,Marketplace,Fashion,Casual Shirt,1,2496,20,499.2,80,2076.8,UPI,Delivered
+ORD00176,2025-05-27,CUST0333,Kolkata,Website,Fashion,Sneakers,3,1255,0,0.0,60,3825.0,UPI,Delivered
+ORD00177,2025-01-08,CUST0153,Bengaluru,Website,Beauty,Body Lotion,3,2202,15,990.9,100,5715.1,Net Banking,Delivered
+ORD00178,2025-03-25,CUST0113,Delhi,Mobile App,Electronics,Power Bank,2,4733,0,0.0,60,9526.0,Debit Card,Delivered
+ORD00179,2025-04-28,CUST0201,Delhi,Website,Books,Self Help Book,2,1152,0,0.0,60,2364.0,Debit Card,Delivered
+ORD00180,2025-12-23,CUST0213,Pune,Mobile App,Electronics,Smart Watch,1,1086,10,108.6,0,977.4,UPI,Delivered
+ORD00181,2025-07-07,CUST0288,Bengaluru,Mobile App,Home & Kitchen,Cookware Set,1,3800,5,190.0,80,3690.0,Cash on Delivery,Cancelled
+ORD00182,2025-06-05,CUST0007,Hyderabad,Website,Fashion,Denim Jeans,3,1541,10,462.3,60,4220.7,UPI,Delivered
+ORD00183,2025-11-01,CUST0294,Jaipur,Mobile App,Electronics,Wireless Earbuds,1,1613,0,0.0,40,1653.0,Credit Card,Delivered
+ORD00184,2025-09-17,CUST0154,Bengaluru,Website,Home & Kitchen,Bedsheet Set,1,1757,10,175.7,100,1681.3,Debit Card,Delivered
+ORD00185,2025-06-19,CUST0124,Chennai,Mobile App,Electronics,Smart Watch,1,6968,20,1393.6,0,5574.4,Cash on Delivery,Returned
+ORD00186,2025-06-11,CUST0342,Chennai,Marketplace,Home & Kitchen,Mixer Grinder,1,2456,25,614.0,40,1882.0,Debit Card,Delivered
+ORD00187,2025-04-02,CUST0280,Chennai,Mobile App,Beauty,Face Serum,1,1253,25,313.25,60,999.75,Credit Card,Delivered
+ORD00188,2025-12-07,CUST0008,Hyderabad,Marketplace,Fashion,Casual Shirt,2,2551,10,510.2,0,4591.8,Net Banking,Delivered
+ORD00189,2025-02-15,CUST0012,Pune,Website,Electronics,Power Bank,1,9158,0,0.0,60,9218.0,Debit Card,Delivered
+ORD00190,2025-09-06,CUST0242,Delhi,Marketplace,Electronics,Power Bank,2,7866,5,786.6,60,15005.4,Debit Card,Delivered
+ORD00191,2025-08-13,CUST0328,Bengaluru,Website,Beauty,Hair Dryer,1,2113,0,0.0,60,2173.0,Debit Card,Delivered
+ORD00192,2025-10-25,CUST0320,Pune,Mobile App,Home & Kitchen,Bedsheet Set,1,1437,0,0.0,80,1517.0,Cash on Delivery,Delivered
+ORD00193,2025-03-06,CUST0292,Delhi,Mobile App,Fashion,Denim Jeans,1,3634,5,181.7,0,3452.3,Net Banking,Delivered
+ORD00194,2025-09-17,CUST0075,Bengaluru,Mobile App,Books,Cookbook,2,882,0,0.0,40,1804.0,Cash on Delivery,Delivered
+ORD00195,2025-05-24,CUST0188,Mumbai,Website,Home & Kitchen,Mixer Grinder,3,5947,0,0.0,80,17921.0,Net Banking,Delivered
+ORD00196,2025-08-19,CUST0053,Kolkata,Website,Electronics,Smart Watch,1,3651,5,182.55,0,3468.45,UPI,Delivered
+ORD00197,2025-02-23,CUST0052,Hyderabad,Mobile App,Electronics,Bluetooth Speaker,1,8180,20,1636.0,40,6584.0,Credit Card,Delivered
+ORD00198,2025-10-17,CUST0338,Jaipur,Mobile App,Beauty,Body Lotion,1,1744,5,87.2,40,1696.8,Debit Card,Delivered
+ORD00199,2025-11-16,CUST0157,Hyderabad,Website,Fashion,Casual Shirt,1,2284,10,228.4,40,2095.6,UPI,Delivered
+ORD00200,2025-07-05,CUST0218,Chennai,Mobile App,Home & Kitchen,Bedsheet Set,1,1406,5,70.3,100,1435.7,Debit Card,Delivered
+ORD00201,2025-07-20,CUST0021,Hyderabad,Mobile App,Home & Kitchen,Water Bottle,1,3907,15,586.05,100,3420.95,Cash on Delivery,Returned
+ORD00202,2025-08-15,CUST0236,Delhi,Website,Electronics,Smart Watch,3,3287,0,0.0,60,9921.0,UPI,Delivered
+ORD00203,2025-06-22,CUST0237,Mumbai,Mobile App,Home & Kitchen,Cookware Set,2,5878,0,0.0,60,11816.0,Cash on Delivery,Delivered
+ORD00204,2025-11-09,CUST0049,Pune,Mobile App,Fashion,Denim Jeans,1,1861,5,93.05,40,1807.95,Net Banking,Delivered
+ORD00205,2025-04-21,CUST0102,Delhi,Marketplace,Beauty,Sunscreen,1,2255,0,0.0,40,2295.0,Cash on Delivery,Delivered
+ORD00206,2025-04-02,CUST0186,Hyderabad,Website,Fashion,Denim Jeans,1,4304,5,215.2,0,4088.8,Net Banking,Delivered
+ORD00207,2025-05-06,CUST0012,Jaipur,Mobile App,Fashion,Casual Shirt,1,1924,10,192.4,40,1771.6,Net Banking,Delivered
+ORD00208,2025-07-14,CUST0157,Mumbai,Mobile App,Books,Self Help Book,2,224,5,22.4,40,465.6,Net Banking,Delivered
+ORD00209,2025-10-15,CUST0028,Pune,Mobile App,Fashion,Sneakers,1,792,15,118.8,60,733.2,Debit Card,Delivered
+ORD00210,2025-11-17,CUST0049,Kolkata,Marketplace,Home & Kitchen,Mixer Grinder,2,4064,0,0.0,60,8188.0,Cash on Delivery,Delivered
+ORD00211,2025-01-15,CUST0224,Chennai,Marketplace,Electronics,Smart Watch,1,10668,25,2667.0,60,8061.0,Net Banking,Delivered
+ORD00212,2025-08-23,CUST0108,Delhi,Website,Books,Fiction Novel,1,182,0,0.0,40,222.0,Debit Card,Delivered
+ORD00213,2025-05-19,CUST0089,Mumbai,Mobile App,Beauty,Body Lotion,2,2105,25,1052.5,60,3217.5,Credit Card,Returned
+ORD00214,2025-12-18,CUST0094,Delhi,Mobile App,Electronics,Bluetooth Speaker,2,1996,5,199.6,80,3872.4,UPI,Delivered
+ORD00215,2025-11-18,CUST0055,Jaipur,Marketplace,Home & Kitchen,Bedsheet Set,2,1936,0,0.0,40,3912.0,Net Banking,Delivered
+ORD00216,2025-04-03,CUST0327,Delhi,Mobile App,Fashion,Denim Jeans,2,1861,25,930.5,0,2791.5,Cash on Delivery,Delivered
+ORD00217,2025-03-23,CUST0324,Delhi,Website,Books,Business Book,1,295,5,14.75,60,340.25,Credit Card,Delivered
+ORD00218,2025-08-25,CUST0221,Hyderabad,Mobile App,Books,Self Help Book,1,1069,25,267.25,0,801.75,Debit Card,Delivered
+ORD00219,2025-05-13,CUST0132,Kolkata,Mobile App,Fashion,Denim Jeans,2,1532,20,612.8,80,2531.2,Credit Card,Delivered
+ORD00220,2025-07-14,CUST0280,Bengaluru,Marketplace,Home & Kitchen,Mixer Grinder,1,3865,5,193.25,80,3751.75,Net Banking,Delivered
+ORD00221,2025-11-14,CUST0169,Delhi,Mobile App,Beauty,Body Lotion,2,528,0,0.0,0,1056.0,Cash on Delivery,Delivered
+ORD00222,2025-11-28,CUST0038,Bengaluru,Mobile App,Electronics,Smart Watch,1,3856,0,0.0,60,3916.0,UPI,Delivered
+ORD00223,2025-08-16,CUST0039,Jaipur,Mobile App,Fashion,Sneakers,3,1535,5,230.25,100,4474.75,Net Banking,Delivered
+ORD00224,2025-01-10,CUST0214,Delhi,Mobile App,Electronics,Power Bank,1,10714,10,1071.4,40,9682.6,Cash on Delivery,Delivered
+ORD00225,2025-09-28,CUST0096,Kolkata,Mobile App,Electronics,Wireless Earbuds,1,6010,10,601.0,0,5409.0,UPI,Delivered
+ORD00226,2025-12-06,CUST0308,Chennai,Marketplace,Electronics,Wireless Earbuds,2,4364,0,0.0,0,8728.0,UPI,Delivered
+ORD00227,2025-12-05,CUST0043,Hyderabad,Website,Home & Kitchen,Water Bottle,1,4154,15,623.1,40,3570.9,Credit Card,Delivered
+ORD00228,2025-10-10,CUST0336,Pune,Website,Beauty,Hair Dryer,1,1242,10,124.2,40,1157.8,Debit Card,Returned
+ORD00229,2025-11-24,CUST0007,Pune,Mobile App,Electronics,Bluetooth Speaker,2,4431,15,1329.3,60,7592.7,Debit Card,Delivered
+ORD00230,2025-01-05,CUST0057,Hyderabad,Mobile App,Books,Self Help Book,1,462,5,23.1,100,538.9,Debit Card,Delivered
+ORD00231,2025-03-20,CUST0215,Pune,Mobile App,Electronics,Wireless Earbuds,2,7040,10,1408.0,60,12732.0,Net Banking,Delivered
+ORD00232,2025-11-21,CUST0318,Delhi,Mobile App,Fashion,Sneakers,3,1815,0,0.0,100,5545.0,Credit Card,Delivered
+ORD00233,2025-10-07,CUST0074,Pune,Marketplace,Electronics,Wireless Earbuds,1,7862,15,1179.3,60,6742.7,Debit Card,Delivered
+ORD00234,2025-10-17,CUST0323,Pune,Website,Electronics,Bluetooth Speaker,3,3300,10,990.0,40,8950.0,Credit Card,Delivered
+ORD00235,2025-09-23,CUST0309,Kolkata,Website,Home & Kitchen,Bedsheet Set,1,2605,25,651.25,0,1953.75,Debit Card,Cancelled
+ORD00236,2025-03-24,CUST0138,Hyderabad,Mobile App,Electronics,Smart Watch,2,3161,20,1264.4,60,5117.6,Credit Card,Delivered
+ORD00237,2025-09-28,CUST0132,Chennai,Mobile App,Electronics,Smart Watch,1,1069,20,213.8,0,855.2,Debit Card,Delivered
+ORD00238,2025-04-21,CUST0047,Jaipur,Website,Home & Kitchen,Mixer Grinder,1,4317,15,647.55,80,3749.45,UPI,Delivered
+ORD00239,2025-10-31,CUST0138,Mumbai,Marketplace,Electronics,Smart Watch,1,8952,15,1342.8,0,7609.2,Debit Card,Delivered
+ORD00240,2025-07-28,CUST0073,Chennai,Mobile App,Fashion,Denim Jeans,1,1269,10,126.9,0,1142.1,UPI,Delivered
+ORD00241,2025-06-17,CUST0114,Hyderabad,Website,Beauty,Face Serum,3,694,0,0.0,60,2142.0,Cash on Delivery,Delivered
+ORD00242,2025-05-09,CUST0311,Bengaluru,Mobile App,Home & Kitchen,Cookware Set,1,3944,0,0.0,0,3944.0,Credit Card,Delivered
+ORD00243,2025-03-25,CUST0083,Bengaluru,Marketplace,Books,Business Book,1,421,20,84.2,80,416.8,UPI,Delivered
+ORD00244,2025-10-29,CUST0032,Kolkata,Marketplace,Electronics,Power Bank,1,9168,20,1833.6,80,7414.4,Cash on Delivery,Delivered
+ORD00245,2025-04-28,CUST0261,Mumbai,Marketplace,Fashion,Sneakers,3,1636,20,981.6,40,3966.4,Cash on Delivery,Delivered
+ORD00246,2025-04-14,CUST0085,Mumbai,Mobile App,Beauty,Face Serum,1,744,0,0.0,0,744.0,Cash on Delivery,Delivered
+ORD00247,2025-07-20,CUST0234,Hyderabad,Website,Electronics,Wireless Earbuds,1,5433,0,0.0,0,5433.0,Debit Card,Delivered
+ORD00248,2025-12-20,CUST0141,Pune,Mobile App,Beauty,Body Lotion,1,268,15,40.2,60,287.8,Net Banking,Delivered
+ORD00249,2025-01-07,CUST0314,Delhi,Marketplace,Electronics,Wireless Earbuds,1,11864,0,0.0,80,11944.0,UPI,Delivered
+ORD00250,2025-04-30,CUST0312,Delhi,Mobile App,Beauty,Face Serum,2,1653,0,0.0,60,3366.0,UPI,Delivered
+ORD00251,2025-01-30,CUST0057,Jaipur,Website,Fashion,Casual Shirt,1,1058,10,105.8,0,952.2,Credit Card,Delivered
+ORD00252,2025-11-18,CUST0333,Chennai,Marketplace,Beauty,Body Lotion,1,981,10,98.1,0,882.9,Cash on Delivery,Returned
+ORD00253,2025-11-27,CUST0122,Kolkata,Mobile App,Home & Kitchen,Mixer Grinder,1,4435,5,221.75,40,4253.25,Debit Card,Delivered
+ORD00254,2025-09-07,CUST0314,Chennai,Mobile App,Beauty,Body Lotion,1,968,0,0.0,80,1048.0,Credit Card,Delivered
+ORD00255,2025-08-03,CUST0277,Jaipur,Mobile App,Electronics,Bluetooth Speaker,2,4312,20,1724.8,60,6959.2,Credit Card,Delivered
+ORD00256,2025-04-04,CUST0222,Hyderabad,Mobile App,Home & Kitchen,Bedsheet Set,1,353,0,0.0,60,413.0,Debit Card,Delivered
+ORD00257,2025-10-21,CUST0239,Bengaluru,Marketplace,Electronics,Smart Watch,1,1070,15,160.5,40,949.5,Net Banking,Delivered
+ORD00258,2025-10-06,CUST0326,Jaipur,Website,Fashion,Denim Jeans,1,3315,15,497.25,80,2897.75,Net Banking,Delivered
+ORD00259,2025-04-30,CUST0302,Mumbai,Mobile App,Electronics,Power Bank,1,7418,0,0.0,60,7478.0,UPI,Cancelled
+ORD00260,2025-05-20,CUST0299,Chennai,Mobile App,Books,Cookbook,2,947,25,473.5,80,1500.5,Net Banking,Delivered
+ORD00261,2025-10-31,CUST0291,Pune,Website,Books,Self Help Book,1,638,5,31.9,80,686.1,Credit Card,Delivered
+ORD00262,2025-01-25,CUST0068,Chennai,Mobile App,Fashion,Handbag,2,3826,20,1530.4,60,6181.6,Debit Card,Delivered
+ORD00263,2025-11-11,CUST0051,Chennai,Marketplace,Beauty,Hair Dryer,1,1895,5,94.75,60,1860.25,Cash on Delivery,Delivered
+ORD00264,2025-10-04,CUST0133,Kolkata,Mobile App,Fashion,Sneakers,1,4378,5,218.9,100,4259.1,UPI,Delivered
+ORD00265,2025-05-22,CUST0112,Delhi,Mobile App,Fashion,Handbag,2,2078,10,415.6,40,3780.4,Debit Card,Delivered
+ORD00266,2025-08-18,CUST0322,Hyderabad,Website,Fashion,Denim Jeans,3,3655,0,0.0,60,11025.0,Debit Card,Delivered
+ORD00267,2025-02-14,CUST0239,Jaipur,Website,Fashion,Sneakers,2,2787,15,836.1,0,4737.9,Net Banking,Delivered
+ORD00268,2025-07-26,CUST0095,Chennai,Website,Books,Business Book,4,930,10,372.0,60,3408.0,Cash on Delivery,Delivered
+ORD00269,2025-10-17,CUST0251,Hyderabad,Website,Fashion,Denim Jeans,2,1324,0,0.0,0,2648.0,Credit Card,Delivered
+ORD00270,2025-07-11,CUST0093,Pune,Website,Fashion,Denim Jeans,4,983,0,0.0,0,3932.0,Credit Card,Delivered
+ORD00271,2025-10-05,CUST0130,Kolkata,Website,Fashion,Casual Shirt,1,2548,0,0.0,100,2648.0,Cash on Delivery,Delivered
+ORD00272,2025-03-06,CUST0247,Kolkata,Website,Electronics,Power Bank,1,2147,0,0.0,80,2227.0,UPI,Delivered
+ORD00273,2025-11-15,CUST0167,Chennai,Marketplace,Fashion,Sneakers,1,1087,15,163.05,0,923.95,UPI,Cancelled
+ORD00274,2025-01-18,CUST0295,Hyderabad,Mobile App,Electronics,Wireless Earbuds,1,1146,5,57.3,80,1168.7,Net Banking,Cancelled
+ORD00275,2025-11-29,CUST0160,Bengaluru,Website,Beauty,Sunscreen,1,559,25,139.75,100,519.25,Cash on Delivery,Delivered
+ORD00276,2025-04-09,CUST0256,Bengaluru,Website,Beauty,Hair Dryer,1,321,0,0.0,40,361.0,Debit Card,Delivered
+ORD00277,2025-04-24,CUST0276,Hyderabad,Mobile App,Beauty,Sunscreen,4,632,15,379.2,60,2208.8,Cash on Delivery,Delivered
+ORD00278,2025-08-17,CUST0156,Delhi,Mobile App,Fashion,Casual Shirt,1,4157,0,0.0,100,4257.0,Credit Card,Delivered
+ORD00279,2025-05-29,CUST0112,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,4,2056,0,0.0,0,8224.0,Debit Card,Delivered
+ORD00280,2025-04-08,CUST0208,Delhi,Website,Books,Fiction Novel,2,546,0,0.0,0,1092.0,Cash on Delivery,Delivered
+ORD00281,2025-08-09,CUST0213,Chennai,Marketplace,Electronics,Wireless Earbuds,1,2390,10,239.0,60,2211.0,Credit Card,Delivered
+ORD00282,2025-03-04,CUST0104,Bengaluru,Mobile App,Beauty,Hair Dryer,1,1644,5,82.2,40,1601.8,Debit Card,Delivered
+ORD00283,2025-02-27,CUST0288,Delhi,Mobile App,Home & Kitchen,Bedsheet Set,1,4688,5,234.4,40,4493.6,Cash on Delivery,Returned
+ORD00284,2025-05-17,CUST0184,Hyderabad,Website,Fashion,Handbag,1,2361,5,118.05,100,2342.95,Net Banking,Delivered
+ORD00285,2025-06-01,CUST0005,Bengaluru,Mobile App,Home & Kitchen,Bedsheet Set,1,1605,5,80.25,0,1524.75,UPI,Delivered
+ORD00286,2025-05-09,CUST0246,Delhi,Mobile App,Electronics,Wireless Earbuds,1,7005,5,350.25,40,6694.75,Debit Card,Delivered
+ORD00287,2025-10-29,CUST0025,Chennai,Mobile App,Fashion,Casual Shirt,2,2444,15,733.2,100,4254.8,Credit Card,Delivered
+ORD00288,2025-05-31,CUST0192,Bengaluru,Mobile App,Books,Cookbook,1,840,20,168.0,60,732.0,Credit Card,Delivered
+ORD00289,2025-12-24,CUST0349,Chennai,Website,Electronics,Bluetooth Speaker,1,4987,5,249.35,0,4737.65,Credit Card,Delivered
+ORD00290,2025-08-08,CUST0094,Delhi,Website,Electronics,Smart Watch,2,6951,5,695.1,100,13306.9,Credit Card,Delivered
+ORD00291,2025-11-17,CUST0249,Kolkata,Mobile App,Fashion,Handbag,1,2011,0,0.0,60,2071.0,Credit Card,Delivered
+ORD00292,2025-03-19,CUST0262,Bengaluru,Website,Beauty,Sunscreen,3,2287,0,0.0,80,6941.0,Net Banking,Delivered
+ORD00293,2025-08-05,CUST0026,Kolkata,Mobile App,Beauty,Face Serum,1,1333,15,199.95,0,1133.05,Cash on Delivery,Delivered
+ORD00294,2025-08-27,CUST0337,Bengaluru,Mobile App,Home & Kitchen,Bedsheet Set,4,3250,10,1300.0,80,11780.0,Cash on Delivery,Delivered
+ORD00295,2025-11-10,CUST0128,Pune,Website,Books,Cookbook,2,534,5,53.4,40,1054.6,Cash on Delivery,Delivered
+ORD00296,2025-09-28,CUST0171,Kolkata,Marketplace,Electronics,Power Bank,1,5224,0,0.0,40,5264.0,Net Banking,Delivered
+ORD00297,2025-08-09,CUST0060,Mumbai,Marketplace,Electronics,Power Bank,3,1701,10,510.3,60,4652.7,Net Banking,Delivered
+ORD00298,2025-04-06,CUST0229,Mumbai,Mobile App,Electronics,Power Bank,2,3241,10,648.2,0,5833.8,Debit Card,Delivered
+ORD00299,2025-10-18,CUST0022,Delhi,Mobile App,Beauty,Hair Dryer,4,1058,5,211.6,60,4080.4,Debit Card,Delivered
+ORD00300,2025-07-21,CUST0083,Chennai,Website,Beauty,Face Serum,1,1803,5,90.15,0,1712.85,Cash on Delivery,Delivered
+ORD00301,2025-04-04,CUST0127,Delhi,Website,Fashion,Denim Jeans,1,2815,15,422.25,60,2452.75,Debit Card,Delivered
+ORD00302,2025-10-25,CUST0054,Bengaluru,Website,Electronics,Bluetooth Speaker,1,2320,20,464.0,100,1956.0,UPI,Delivered
+ORD00303,2025-05-10,CUST0315,Bengaluru,Mobile App,Beauty,Hair Dryer,1,325,5,16.25,100,408.75,Cash on Delivery,Delivered
+ORD00304,2025-04-28,CUST0349,Kolkata,Marketplace,Beauty,Face Serum,1,769,0,0.0,0,769.0,Credit Card,Delivered
+ORD00305,2025-06-14,CUST0027,Kolkata,Website,Beauty,Face Serum,1,1709,0,0.0,0,1709.0,Cash on Delivery,Delivered
+ORD00306,2025-11-14,CUST0221,Hyderabad,Marketplace,Fashion,Sneakers,1,1349,15,202.35,0,1146.65,Cash on Delivery,Delivered
+ORD00307,2025-12-09,CUST0126,Bengaluru,Mobile App,Electronics,Bluetooth Speaker,1,7082,20,1416.4,40,5705.6,Credit Card,Delivered
+ORD00308,2025-12-07,CUST0189,Kolkata,Website,Books,Business Book,4,669,15,401.4,60,2334.6,Net Banking,Delivered
+ORD00309,2025-12-07,CUST0004,Kolkata,Website,Fashion,Sneakers,1,543,15,81.45,80,541.55,Credit Card,Delivered
+ORD00310,2025-10-23,CUST0306,Bengaluru,Marketplace,Fashion,Handbag,4,4459,20,3567.2,0,14268.8,Debit Card,Delivered
+ORD00311,2025-08-13,CUST0333,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,3,4167,10,1250.1,100,11350.9,Credit Card,Delivered
+ORD00312,2025-11-18,CUST0012,Jaipur,Website,Home & Kitchen,Mixer Grinder,1,5702,5,285.1,40,5456.9,Credit Card,Delivered
+ORD00313,2025-01-15,CUST0012,Chennai,Mobile App,Electronics,Smart Watch,2,7906,15,2371.8,40,13480.2,Net Banking,Delivered
+ORD00314,2025-02-05,CUST0173,Hyderabad,Mobile App,Fashion,Sneakers,1,2151,20,430.2,0,1720.8,Net Banking,Cancelled
+ORD00315,2025-05-29,CUST0104,Bengaluru,Mobile App,Beauty,Face Serum,2,729,5,72.9,0,1385.1,Cash on Delivery,Delivered
+ORD00316,2025-10-10,CUST0343,Jaipur,Website,Home & Kitchen,Bedsheet Set,1,980,10,98.0,40,922.0,Debit Card,Delivered
+ORD00317,2025-05-13,CUST0201,Chennai,Website,Beauty,Face Serum,1,1049,20,209.8,80,919.2,UPI,Delivered
+ORD00318,2025-02-23,CUST0218,Jaipur,Marketplace,Home & Kitchen,Mixer Grinder,1,5003,25,1250.75,40,3792.25,Debit Card,Delivered
+ORD00319,2025-07-23,CUST0212,Chennai,Website,Fashion,Handbag,1,2476,0,0.0,60,2536.0,Cash on Delivery,Delivered
+ORD00320,2025-02-12,CUST0211,Jaipur,Website,Books,Self Help Book,1,231,10,23.1,80,287.9,Credit Card,Delivered
+ORD00321,2025-06-03,CUST0042,Bengaluru,Marketplace,Fashion,Handbag,1,3199,10,319.9,0,2879.1,Credit Card,Delivered
+ORD00322,2025-09-20,CUST0267,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,1,5996,10,599.6,60,5456.4,UPI,Delivered
+ORD00323,2025-02-23,CUST0116,Pune,Mobile App,Beauty,Body Lotion,1,969,25,242.25,80,806.75,UPI,Delivered
+ORD00324,2025-01-29,CUST0164,Pune,Website,Fashion,Denim Jeans,3,2876,5,431.4,80,8276.6,Cash on Delivery,Returned
+ORD00325,2025-11-16,CUST0087,Delhi,Marketplace,Fashion,Sneakers,3,1346,10,403.8,40,3674.2,UPI,Returned
+ORD00326,2025-07-07,CUST0004,Delhi,Mobile App,Electronics,Smart Watch,1,6315,5,315.75,0,5999.25,Credit Card,Delivered
+ORD00327,2025-11-30,CUST0146,Hyderabad,Website,Electronics,Smart Watch,3,5086,0,0.0,60,15318.0,Debit Card,Delivered
+ORD00328,2025-10-19,CUST0018,Mumbai,Website,Fashion,Denim Jeans,1,4457,15,668.55,100,3888.45,Net Banking,Delivered
+ORD00329,2025-01-30,CUST0249,Mumbai,Mobile App,Beauty,Hair Dryer,1,268,5,13.4,100,354.6,Net Banking,Delivered
+ORD00330,2025-09-15,CUST0180,Kolkata,Mobile App,Home & Kitchen,Water Bottle,4,2082,10,832.8,40,7535.2,Credit Card,Delivered
+ORD00331,2025-06-21,CUST0134,Mumbai,Mobile App,Books,Cookbook,2,277,15,83.1,60,530.9,UPI,Delivered
+ORD00332,2025-05-30,CUST0215,Chennai,Mobile App,Electronics,Bluetooth Speaker,1,10327,10,1032.7,0,9294.3,Debit Card,Delivered
+ORD00333,2025-01-06,CUST0111,Pune,Mobile App,Home & Kitchen,Water Bottle,2,5806,0,0.0,40,11652.0,Debit Card,Cancelled
+ORD00334,2025-07-14,CUST0009,Hyderabad,Website,Fashion,Sneakers,1,2114,10,211.4,60,1962.6,Net Banking,Delivered
+ORD00335,2025-11-02,CUST0012,Delhi,Website,Electronics,Smart Watch,2,2513,25,1256.5,80,3849.5,Credit Card,Delivered
+ORD00336,2025-11-15,CUST0092,Bengaluru,Website,Home & Kitchen,Cookware Set,1,5949,10,594.9,0,5354.1,UPI,Delivered
+ORD00337,2025-04-04,CUST0269,Chennai,Website,Electronics,Wireless Earbuds,1,5789,15,868.35,40,4960.65,Credit Card,Delivered
+ORD00338,2025-07-22,CUST0147,Bengaluru,Website,Home & Kitchen,Water Bottle,1,4983,5,249.15,40,4773.85,Credit Card,Delivered
+ORD00339,2025-07-06,CUST0289,Bengaluru,Mobile App,Beauty,Body Lotion,1,2123,15,318.45,40,1844.55,Cash on Delivery,Delivered
+ORD00340,2025-05-30,CUST0016,Hyderabad,Mobile App,Electronics,Smart Watch,3,826,10,247.8,60,2290.2,Cash on Delivery,Returned
+ORD00341,2025-04-25,CUST0064,Kolkata,Mobile App,Electronics,Bluetooth Speaker,3,4880,5,732.0,40,13948.0,Net Banking,Delivered
+ORD00342,2025-06-19,CUST0135,Mumbai,Website,Home & Kitchen,Mixer Grinder,2,5208,15,1562.4,0,8853.6,Debit Card,Delivered
+ORD00343,2025-01-25,CUST0058,Mumbai,Mobile App,Home & Kitchen,Mixer Grinder,1,3548,5,177.4,60,3430.6,Debit Card,Delivered
+ORD00344,2025-12-10,CUST0237,Bengaluru,Marketplace,Beauty,Face Serum,1,1804,15,270.6,40,1573.4,Cash on Delivery,Delivered
+ORD00345,2025-12-02,CUST0236,Jaipur,Website,Fashion,Sneakers,1,620,20,124.0,60,556.0,Credit Card,Delivered
+ORD00346,2025-03-29,CUST0244,Chennai,Marketplace,Home & Kitchen,Mixer Grinder,1,2898,10,289.8,0,2608.2,Cash on Delivery,Delivered
+ORD00347,2025-01-13,CUST0260,Mumbai,Mobile App,Home & Kitchen,Mixer Grinder,1,5488,15,823.2,60,4724.8,Net Banking,Delivered
+ORD00348,2025-05-21,CUST0268,Chennai,Website,Beauty,Body Lotion,1,1884,0,0.0,80,1964.0,UPI,Delivered
+ORD00349,2025-06-28,CUST0197,Kolkata,Website,Fashion,Denim Jeans,3,2231,20,1338.6,40,5394.4,Credit Card,Delivered
+ORD00350,2025-03-23,CUST0075,Pune,Website,Electronics,Wireless Earbuds,2,3784,10,756.8,40,6851.2,Net Banking,Delivered
+ORD00351,2025-12-24,CUST0100,Kolkata,Website,Fashion,Handbag,1,2663,20,532.6,80,2210.4,UPI,Delivered
+ORD00352,2025-01-10,CUST0034,Hyderabad,Website,Fashion,Denim Jeans,2,2155,20,862.0,80,3528.0,Credit Card,Cancelled
+ORD00353,2025-03-31,CUST0176,Chennai,Mobile App,Home & Kitchen,Mixer Grinder,1,3853,0,0.0,0,3853.0,Debit Card,Delivered
+ORD00354,2025-09-03,CUST0237,Jaipur,Marketplace,Books,Cookbook,2,379,15,113.7,40,684.3,UPI,Delivered
+ORD00355,2025-08-15,CUST0048,Jaipur,Marketplace,Beauty,Body Lotion,1,1757,10,175.7,60,1641.3,Debit Card,Delivered
+ORD00356,2025-09-28,CUST0050,Hyderabad,Website,Home & Kitchen,Mixer Grinder,3,1373,0,0.0,100,4219.0,Debit Card,Delivered
+ORD00357,2025-02-03,CUST0079,Hyderabad,Mobile App,Beauty,Sunscreen,2,1529,20,611.6,0,2446.4,Net Banking,Delivered
+ORD00358,2025-07-28,CUST0089,Jaipur,Mobile App,Fashion,Casual Shirt,1,3212,25,803.0,0,2409.0,Cash on Delivery,Delivered
+ORD00359,2025-05-12,CUST0085,Kolkata,Website,Beauty,Hair Dryer,3,1188,5,178.2,0,3385.8,UPI,Returned
+ORD00360,2025-01-18,CUST0327,Delhi,Website,Fashion,Denim Jeans,1,1849,0,0.0,0,1849.0,UPI,Delivered
+ORD00361,2025-11-14,CUST0290,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,1,2508,15,376.2,100,2231.8,UPI,Delivered
+ORD00362,2025-10-13,CUST0250,Mumbai,Mobile App,Beauty,Face Serum,2,675,20,270.0,80,1160.0,Debit Card,Delivered
+ORD00363,2025-10-12,CUST0334,Delhi,Website,Fashion,Handbag,2,3977,5,397.7,80,7636.3,Cash on Delivery,Returned
+ORD00364,2025-03-24,CUST0319,Delhi,Website,Electronics,Smart Watch,1,6803,0,0.0,0,6803.0,Debit Card,Delivered
+ORD00365,2025-05-02,CUST0273,Pune,Website,Fashion,Handbag,3,3001,5,450.15,60,8612.85,UPI,Delivered
+ORD00366,2025-11-17,CUST0179,Delhi,Website,Books,Self Help Book,2,1076,20,430.4,60,1781.6,Net Banking,Delivered
+ORD00367,2025-06-30,CUST0327,Hyderabad,Website,Fashion,Sneakers,1,4083,0,0.0,80,4163.0,Net Banking,Delivered
+ORD00368,2025-10-15,CUST0340,Delhi,Website,Home & Kitchen,Water Bottle,1,2781,10,278.1,80,2582.9,Net Banking,Delivered
+ORD00369,2025-02-24,CUST0192,Bengaluru,Marketplace,Beauty,Sunscreen,1,276,15,41.4,60,294.6,Net Banking,Delivered
+ORD00370,2025-06-18,CUST0169,Kolkata,Mobile App,Beauty,Body Lotion,4,2376,0,0.0,0,9504.0,Credit Card,Delivered
+ORD00371,2025-07-28,CUST0097,Mumbai,Marketplace,Beauty,Hair Dryer,2,475,15,142.5,40,847.5,Credit Card,Delivered
+ORD00372,2025-04-24,CUST0199,Chennai,Website,Books,Cookbook,2,677,10,135.4,40,1258.6,Cash on Delivery,Delivered
+ORD00373,2025-04-07,CUST0145,Jaipur,Marketplace,Home & Kitchen,Mixer Grinder,2,4822,10,964.4,0,8679.6,Credit Card,Delivered
+ORD00374,2025-07-02,CUST0152,Mumbai,Mobile App,Electronics,Power Bank,1,4912,15,736.8,60,4235.2,Credit Card,Delivered
+ORD00375,2025-02-16,CUST0107,Hyderabad,Website,Fashion,Casual Shirt,1,3485,0,0.0,60,3545.0,Debit Card,Delivered
+ORD00376,2025-10-02,CUST0273,Hyderabad,Mobile App,Electronics,Bluetooth Speaker,1,10069,0,0.0,100,10169.0,UPI,Delivered
+ORD00377,2025-07-08,CUST0310,Pune,Mobile App,Beauty,Face Serum,2,2048,15,614.4,80,3561.6,UPI,Delivered
+ORD00378,2025-03-31,CUST0334,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,1,4543,15,681.45,60,3921.55,UPI,Delivered
+ORD00379,2025-09-26,CUST0078,Jaipur,Mobile App,Electronics,Power Bank,1,3206,5,160.3,100,3145.7,Cash on Delivery,Delivered
+ORD00380,2025-07-02,CUST0268,Jaipur,Mobile App,Electronics,Power Bank,1,11685,0,0.0,60,11745.0,Cash on Delivery,Delivered
+ORD00381,2025-08-10,CUST0051,Jaipur,Mobile App,Fashion,Denim Jeans,2,2396,5,239.6,80,4632.4,Debit Card,Delivered
+ORD00382,2025-06-30,CUST0293,Delhi,Mobile App,Beauty,Hair Dryer,1,392,20,78.4,60,373.6,Net Banking,Delivered
+ORD00383,2025-05-20,CUST0294,Hyderabad,Website,Home & Kitchen,Cookware Set,1,771,25,192.75,60,638.25,Credit Card,Delivered
+ORD00384,2025-08-02,CUST0121,Hyderabad,Mobile App,Beauty,Face Serum,2,765,0,0.0,40,1570.0,Debit Card,Cancelled
+ORD00385,2025-08-16,CUST0010,Chennai,Marketplace,Beauty,Sunscreen,1,1275,5,63.75,0,1211.25,Cash on Delivery,Delivered
+ORD00386,2025-05-15,CUST0129,Mumbai,Mobile App,Fashion,Sneakers,2,1253,20,501.2,100,2104.8,Net Banking,Delivered
+ORD00387,2025-07-19,CUST0248,Pune,Mobile App,Fashion,Handbag,1,2080,10,208.0,0,1872.0,UPI,Delivered
+ORD00388,2025-08-22,CUST0282,Delhi,Website,Electronics,Wireless Earbuds,1,10887,20,2177.4,40,8749.6,Credit Card,Delivered
+ORD00389,2025-08-17,CUST0226,Hyderabad,Mobile App,Fashion,Handbag,1,854,5,42.7,0,811.3,Credit Card,Delivered
+ORD00390,2025-06-13,CUST0161,Kolkata,Website,Home & Kitchen,Bedsheet Set,1,642,25,160.5,100,581.5,UPI,Delivered
+ORD00391,2025-01-18,CUST0057,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,1,5670,0,0.0,40,5710.0,Net Banking,Delivered
+ORD00392,2025-09-15,CUST0127,Chennai,Mobile App,Electronics,Power Bank,1,10165,10,1016.5,80,9228.5,Credit Card,Delivered
+ORD00393,2025-06-18,CUST0181,Pune,Website,Electronics,Power Bank,2,9220,0,0.0,60,18500.0,Credit Card,Delivered
+ORD00394,2025-05-31,CUST0221,Chennai,Mobile App,Home & Kitchen,Cookware Set,2,2176,15,652.8,100,3799.2,Net Banking,Delivered
+ORD00395,2025-12-28,CUST0300,Hyderabad,Mobile App,Beauty,Face Serum,1,504,20,100.8,80,483.2,UPI,Delivered
+ORD00396,2025-04-16,CUST0058,Pune,Website,Home & Kitchen,Bedsheet Set,2,398,20,159.2,80,716.8,Cash on Delivery,Delivered
+ORD00397,2025-01-04,CUST0336,Jaipur,Website,Electronics,Wireless Earbuds,2,9659,5,965.9,40,18392.1,Cash on Delivery,Delivered
+ORD00398,2025-12-15,CUST0255,Chennai,Website,Home & Kitchen,Mixer Grinder,2,5929,5,592.9,60,11325.1,Cash on Delivery,Delivered
+ORD00399,2025-09-03,CUST0090,Delhi,Website,Electronics,Wireless Earbuds,1,8034,20,1606.8,60,6487.2,Cash on Delivery,Delivered
+ORD00400,2025-02-20,CUST0299,Mumbai,Marketplace,Fashion,Handbag,1,4215,5,210.75,100,4104.25,UPI,Delivered
+ORD00401,2025-03-17,CUST0311,Chennai,Mobile App,Home & Kitchen,Water Bottle,2,1006,25,503.0,40,1549.0,Cash on Delivery,Delivered
+ORD00402,2025-07-25,CUST0062,Hyderabad,Website,Beauty,Face Serum,1,2334,15,350.1,60,2043.9,Cash on Delivery,Returned
+ORD00403,2025-01-10,CUST0128,Bengaluru,Mobile App,Electronics,Wireless Earbuds,1,1279,10,127.9,0,1151.1,UPI,Delivered
+ORD00404,2025-06-10,CUST0141,Pune,Mobile App,Fashion,Casual Shirt,2,1568,0,0.0,80,3216.0,Net Banking,Delivered
+ORD00405,2025-03-21,CUST0312,Pune,Mobile App,Books,Cookbook,1,1133,10,113.3,100,1119.7,Cash on Delivery,Delivered
+ORD00406,2025-11-19,CUST0153,Kolkata,Mobile App,Books,Business Book,1,605,10,60.5,0,544.5,Net Banking,Delivered
+ORD00407,2025-04-28,CUST0191,Mumbai,Marketplace,Fashion,Casual Shirt,2,772,10,154.4,100,1489.6,Cash on Delivery,Delivered
+ORD00408,2025-07-16,CUST0158,Hyderabad,Marketplace,Electronics,Smart Watch,1,10444,5,522.2,0,9921.8,Net Banking,Delivered
+ORD00409,2025-10-06,CUST0209,Delhi,Website,Home & Kitchen,Bedsheet Set,1,1079,20,215.8,80,943.2,Cash on Delivery,Delivered
+ORD00410,2025-05-09,CUST0010,Kolkata,Website,Electronics,Power Bank,2,2449,0,0.0,0,4898.0,Cash on Delivery,Delivered
+ORD00411,2025-06-11,CUST0327,Hyderabad,Website,Beauty,Body Lotion,1,1355,10,135.5,100,1319.5,Debit Card,Delivered
+ORD00412,2025-07-23,CUST0194,Bengaluru,Website,Beauty,Sunscreen,1,2455,20,491.0,40,2004.0,Cash on Delivery,Delivered
+ORD00413,2025-04-18,CUST0122,Delhi,Website,Electronics,Bluetooth Speaker,1,10050,5,502.5,40,9587.5,UPI,Delivered
+ORD00414,2025-03-19,CUST0326,Mumbai,Mobile App,Home & Kitchen,Water Bottle,1,4440,0,0.0,80,4520.0,Debit Card,Cancelled
+ORD00415,2025-05-18,CUST0231,Jaipur,Website,Home & Kitchen,Water Bottle,1,987,5,49.35,80,1017.65,Debit Card,Delivered
+ORD00416,2025-12-23,CUST0168,Jaipur,Website,Beauty,Hair Dryer,1,401,5,20.05,40,420.95,Cash on Delivery,Delivered
+ORD00417,2025-06-29,CUST0066,Hyderabad,Website,Electronics,Smart Watch,2,6604,15,1981.2,0,11226.8,Debit Card,Delivered
+ORD00418,2025-01-13,CUST0120,Mumbai,Website,Fashion,Handbag,2,1127,0,0.0,60,2314.0,Net Banking,Delivered
+ORD00419,2025-08-25,CUST0327,Chennai,Website,Fashion,Sneakers,1,2564,10,256.4,0,2307.6,UPI,Delivered
+ORD00420,2025-08-26,CUST0070,Pune,Marketplace,Home & Kitchen,Bedsheet Set,1,1874,0,0.0,40,1914.0,Cash on Delivery,Delivered
+ORD00421,2025-11-16,CUST0138,Kolkata,Website,Home & Kitchen,Mixer Grinder,1,2480,0,0.0,40,2520.0,Cash on Delivery,Delivered
+ORD00422,2025-04-02,CUST0181,Kolkata,Marketplace,Electronics,Smart Watch,1,8477,5,423.85,100,8153.15,Net Banking,Delivered
+ORD00423,2025-06-03,CUST0048,Kolkata,Mobile App,Electronics,Bluetooth Speaker,1,10474,10,1047.4,80,9506.6,Net Banking,Delivered
+ORD00424,2025-08-11,CUST0102,Pune,Website,Electronics,Bluetooth Speaker,4,7870,15,4722.0,80,26838.0,Cash on Delivery,Delivered
+ORD00425,2025-02-20,CUST0210,Pune,Mobile App,Home & Kitchen,Mixer Grinder,1,3244,10,324.4,0,2919.6,Credit Card,Delivered
+ORD00426,2025-08-06,CUST0189,Chennai,Mobile App,Fashion,Denim Jeans,2,901,25,450.5,40,1391.5,Cash on Delivery,Delivered
+ORD00427,2025-07-27,CUST0311,Bengaluru,Website,Fashion,Handbag,2,4127,15,1238.1,100,7115.9,Debit Card,Delivered
+ORD00428,2025-12-07,CUST0248,Hyderabad,Mobile App,Electronics,Bluetooth Speaker,1,6036,5,301.8,60,5794.2,Credit Card,Delivered
+ORD00429,2025-04-03,CUST0336,Pune,Website,Home & Kitchen,Water Bottle,2,3233,25,1616.5,40,4889.5,Net Banking,Delivered
+ORD00430,2025-08-09,CUST0042,Kolkata,Mobile App,Fashion,Handbag,4,4073,20,3258.4,60,13093.6,UPI,Delivered
+ORD00431,2025-05-05,CUST0314,Pune,Mobile App,Electronics,Wireless Earbuds,2,3670,0,0.0,80,7420.0,Credit Card,Delivered
+ORD00432,2025-09-16,CUST0046,Kolkata,Website,Beauty,Body Lotion,2,2170,0,0.0,60,4400.0,Cash on Delivery,Delivered
+ORD00433,2025-09-28,CUST0249,Mumbai,Mobile App,Fashion,Denim Jeans,1,1959,10,195.9,0,1763.1,Credit Card,Delivered
+ORD00434,2025-02-08,CUST0259,Hyderabad,Website,Fashion,Handbag,1,1905,0,0.0,80,1985.0,Credit Card,Delivered
+ORD00435,2025-11-29,CUST0001,Hyderabad,Website,Books,Fiction Novel,3,677,15,304.65,0,1726.35,Cash on Delivery,Delivered
+ORD00436,2025-06-13,CUST0068,Hyderabad,Website,Electronics,Smart Watch,1,5102,0,0.0,0,5102.0,Credit Card,Delivered
+ORD00437,2025-06-08,CUST0243,Delhi,Mobile App,Home & Kitchen,Bedsheet Set,1,1608,10,160.8,80,1527.2,UPI,Delivered
+ORD00438,2025-10-24,CUST0211,Bengaluru,Marketplace,Home & Kitchen,Bedsheet Set,1,3218,20,643.6,40,2614.4,Cash on Delivery,Delivered
+ORD00439,2025-04-10,CUST0146,Delhi,Website,Fashion,Handbag,1,1529,20,305.8,60,1283.2,Net Banking,Delivered
+ORD00440,2025-03-16,CUST0270,Bengaluru,Mobile App,Beauty,Hair Dryer,1,1003,0,0.0,80,1083.0,Credit Card,Delivered
+ORD00441,2025-01-08,CUST0300,Mumbai,Mobile App,Electronics,Smart Watch,3,10447,15,4701.15,0,26639.85,Net Banking,Returned
+ORD00442,2025-03-03,CUST0003,Pune,Mobile App,Books,Cookbook,2,822,0,0.0,40,1684.0,Debit Card,Delivered
+ORD00443,2025-11-29,CUST0110,Chennai,Mobile App,Books,Self Help Book,1,1183,15,177.45,0,1005.55,Cash on Delivery,Delivered
+ORD00444,2025-02-22,CUST0198,Bengaluru,Mobile App,Books,Self Help Book,1,694,10,69.4,80,704.6,UPI,Cancelled
+ORD00445,2025-06-30,CUST0187,Pune,Website,Fashion,Sneakers,1,3105,0,0.0,60,3165.0,Net Banking,Delivered
+ORD00446,2025-01-26,CUST0027,Pune,Mobile App,Home & Kitchen,Mixer Grinder,3,5168,0,0.0,0,15504.0,Credit Card,Delivered
+ORD00447,2025-05-13,CUST0106,Hyderabad,Website,Fashion,Casual Shirt,1,766,10,76.6,0,689.4,UPI,Delivered
+ORD00448,2025-02-08,CUST0154,Jaipur,Mobile App,Fashion,Casual Shirt,1,2170,10,217.0,40,1993.0,Credit Card,Cancelled
+ORD00449,2025-07-05,CUST0070,Pune,Website,Beauty,Sunscreen,1,1345,0,0.0,40,1385.0,Credit Card,Delivered
+ORD00450,2025-01-09,CUST0079,Hyderabad,Mobile App,Home & Kitchen,Bedsheet Set,3,900,0,0.0,40,2740.0,Net Banking,Cancelled
+ORD00451,2025-11-25,CUST0133,Bengaluru,Website,Books,Self Help Book,1,676,15,101.4,40,614.6,Cash on Delivery,Delivered
+ORD00452,2025-04-09,CUST0139,Kolkata,Marketplace,Home & Kitchen,Water Bottle,1,3668,0,0.0,100,3768.0,Net Banking,Delivered
+ORD00453,2025-08-03,CUST0322,Pune,Marketplace,Fashion,Denim Jeans,1,698,5,34.9,40,703.1,Credit Card,Returned
+ORD00454,2025-07-17,CUST0044,Hyderabad,Website,Home & Kitchen,Cookware Set,1,1716,0,0.0,80,1796.0,UPI,Cancelled
+ORD00455,2025-12-13,CUST0216,Kolkata,Mobile App,Electronics,Power Bank,1,5026,25,1256.5,0,3769.5,Net Banking,Returned
+ORD00456,2025-12-07,CUST0349,Hyderabad,Mobile App,Home & Kitchen,Water Bottle,1,4934,20,986.8,0,3947.2,Cash on Delivery,Delivered
+ORD00457,2025-11-09,CUST0291,Hyderabad,Mobile App,Home & Kitchen,Cookware Set,1,1118,0,0.0,60,1178.0,Credit Card,Delivered
+ORD00458,2025-08-04,CUST0212,Hyderabad,Marketplace,Fashion,Handbag,1,2915,15,437.25,80,2557.75,Cash on Delivery,Delivered
+ORD00459,2025-03-18,CUST0188,Bengaluru,Marketplace,Beauty,Hair Dryer,3,898,15,404.1,0,2289.9,Cash on Delivery,Delivered
+ORD00460,2025-01-29,CUST0151,Chennai,Website,Fashion,Denim Jeans,2,3561,5,356.1,0,6765.9,UPI,Delivered
+ORD00461,2025-05-31,CUST0238,Delhi,Marketplace,Electronics,Bluetooth Speaker,1,2933,15,439.95,40,2533.05,Credit Card,Delivered
+ORD00462,2025-12-07,CUST0011,Bengaluru,Mobile App,Books,Fiction Novel,1,1100,0,0.0,0,1100.0,Net Banking,Delivered
+ORD00463,2025-08-16,CUST0273,Jaipur,Website,Fashion,Denim Jeans,2,2463,5,246.3,60,4739.7,Debit Card,Delivered
+ORD00464,2025-07-18,CUST0302,Kolkata,Mobile App,Electronics,Power Bank,2,10895,15,3268.5,60,18581.5,Debit Card,Cancelled
+ORD00465,2025-07-06,CUST0288,Hyderabad,Mobile App,Electronics,Wireless Earbuds,1,11707,10,1170.7,60,10596.3,Credit Card,Cancelled
+ORD00466,2025-10-14,CUST0100,Pune,Website,Fashion,Handbag,4,3938,0,0.0,100,15852.0,Cash on Delivery,Delivered
+ORD00467,2025-06-15,CUST0279,Bengaluru,Marketplace,Home & Kitchen,Mixer Grinder,2,3735,10,747.0,60,6783.0,Debit Card,Delivered
+ORD00468,2025-07-10,CUST0323,Chennai,Mobile App,Books,Cookbook,3,893,10,267.9,100,2511.1,Cash on Delivery,Delivered
+ORD00469,2025-03-10,CUST0260,Hyderabad,Mobile App,Electronics,Smart Watch,2,6030,0,0.0,60,12120.0,UPI,Delivered
+ORD00470,2025-08-02,CUST0206,Bengaluru,Marketplace,Home & Kitchen,Mixer Grinder,1,3100,20,620.0,60,2540.0,Cash on Delivery,Delivered
+ORD00471,2025-11-22,CUST0344,Pune,Website,Fashion,Handbag,1,3094,0,0.0,80,3174.0,Net Banking,Delivered
+ORD00472,2025-06-05,CUST0199,Kolkata,Marketplace,Electronics,Power Bank,3,10630,20,6378.0,0,25512.0,Debit Card,Delivered
+ORD00473,2025-04-10,CUST0261,Delhi,Marketplace,Electronics,Wireless Earbuds,3,11318,0,0.0,40,33994.0,Credit Card,Delivered
+ORD00474,2025-12-30,CUST0112,Delhi,Mobile App,Beauty,Hair Dryer,1,1735,0,0.0,100,1835.0,Cash on Delivery,Delivered
+ORD00475,2025-10-17,CUST0058,Delhi,Mobile App,Home & Kitchen,Water Bottle,1,1563,5,78.15,60,1544.85,Credit Card,Delivered
+ORD00476,2025-05-27,CUST0255,Hyderabad,Mobile App,Electronics,Wireless Earbuds,2,3810,0,0.0,40,7660.0,UPI,Cancelled
+ORD00477,2025-07-20,CUST0258,Chennai,Mobile App,Fashion,Sneakers,1,4293,10,429.3,40,3903.7,Credit Card,Returned
+ORD00478,2025-10-16,CUST0040,Jaipur,Marketplace,Beauty,Sunscreen,1,998,10,99.8,0,898.2,UPI,Delivered
+ORD00479,2025-06-01,CUST0302,Pune,Mobile App,Fashion,Handbag,1,4067,5,203.35,0,3863.65,Debit Card,Delivered
+ORD00480,2025-06-10,CUST0175,Pune,Mobile App,Electronics,Power Bank,1,1942,10,194.2,80,1827.8,Net Banking,Delivered
+ORD00481,2025-08-27,CUST0302,Jaipur,Website,Books,Business Book,1,300,5,15.0,0,285.0,UPI,Delivered
+ORD00482,2025-09-10,CUST0286,Hyderabad,Website,Home & Kitchen,Bedsheet Set,1,2400,5,120.0,80,2360.0,Net Banking,Delivered
+ORD00483,2025-04-13,CUST0007,Jaipur,Website,Home & Kitchen,Water Bottle,1,1800,10,180.0,60,1680.0,Credit Card,Delivered
+ORD00484,2025-10-11,CUST0143,Kolkata,Mobile App,Fashion,Casual Shirt,1,744,10,74.4,40,709.6,UPI,Delivered
+ORD00485,2025-08-28,CUST0310,Chennai,Website,Home & Kitchen,Mixer Grinder,1,964,15,144.6,80,899.4,Debit Card,Delivered
+ORD00486,2025-02-21,CUST0091,Delhi,Mobile App,Electronics,Bluetooth Speaker,2,6299,5,629.9,60,12028.1,Credit Card,Delivered
+ORD00487,2025-01-20,CUST0016,Delhi,Mobile App,Home & Kitchen,Water Bottle,1,5781,20,1156.2,0,4624.8,Net Banking,Delivered
+ORD00488,2025-08-12,CUST0006,Mumbai,Marketplace,Beauty,Hair Dryer,1,645,20,129.0,80,596.0,Cash on Delivery,Delivered
+ORD00489,2025-03-27,CUST0184,Delhi,Mobile App,Fashion,Sneakers,1,609,5,30.45,60,638.55,Cash on Delivery,Delivered
+ORD00490,2025-11-30,CUST0039,Chennai,Mobile App,Home & Kitchen,Water Bottle,1,1275,5,63.75,60,1271.25,Debit Card,Delivered
+ORD00491,2025-11-08,CUST0135,Pune,Mobile App,Fashion,Handbag,1,2689,0,0.0,40,2729.0,Debit Card,Delivered
+ORD00492,2025-08-07,CUST0318,Bengaluru,Marketplace,Home & Kitchen,Mixer Grinder,1,1126,15,168.9,80,1037.1,Credit Card,Delivered
+ORD00493,2025-03-23,CUST0181,Bengaluru,Mobile App,Beauty,Face Serum,2,2223,0,0.0,60,4506.0,Credit Card,Delivered
+ORD00494,2025-10-04,CUST0293,Hyderabad,Mobile App,Beauty,Body Lotion,2,1088,0,0.0,40,2216.0,UPI,Delivered
+ORD00495,2025-08-16,CUST0220,Delhi,Website,Home & Kitchen,Mixer Grinder,1,1189,0,0.0,80,1269.0,Debit Card,Delivered
+ORD00496,2025-01-15,CUST0313,Bengaluru,Mobile App,Electronics,Power Bank,3,6109,20,3665.4,60,14721.6,Cash on Delivery,Delivered
+ORD00497,2025-08-17,CUST0297,Pune,Website,Beauty,Body Lotion,2,1909,0,0.0,40,3858.0,Net Banking,Delivered
+ORD00498,2025-06-14,CUST0061,Hyderabad,Mobile App,Books,Self Help Book,2,503,0,0.0,80,1086.0,UPI,Delivered
+ORD00499,2025-07-25,CUST0287,Bengaluru,Mobile App,Home & Kitchen,Water Bottle,1,5752,0,0.0,80,5832.0,Net Banking,Delivered
+ORD00500,2025-05-29,CUST0205,Pune,Mobile App,Books,Business Book,1,1080,0,0.0,80,1160.0,UPI,Delivered
+ORD00501,2025-08-08,CUST0008,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,1,1369,20,273.8,40,1135.2,Debit Card,Cancelled
+ORD00502,2025-11-30,CUST0152,Bengaluru,Mobile App,Beauty,Body Lotion,1,2174,0,0.0,40,2214.0,UPI,Delivered
+ORD00503,2025-07-22,CUST0185,Delhi,Mobile App,Fashion,Sneakers,1,800,10,80.0,40,760.0,Credit Card,Delivered
+ORD00504,2025-01-22,CUST0088,Delhi,Mobile App,Home & Kitchen,Cookware Set,2,2502,0,0.0,0,5004.0,Credit Card,Delivered
+ORD00505,2025-09-25,CUST0170,Mumbai,Mobile App,Fashion,Sneakers,1,3664,5,183.2,0,3480.8,Debit Card,Delivered
+ORD00506,2025-08-18,CUST0271,Bengaluru,Mobile App,Home & Kitchen,Mixer Grinder,1,2475,5,123.75,40,2391.25,Debit Card,Delivered
+ORD00507,2025-03-29,CUST0002,Jaipur,Mobile App,Fashion,Casual Shirt,3,1985,20,1191.0,40,4804.0,Debit Card,Delivered
+ORD00508,2025-10-05,CUST0082,Delhi,Website,Fashion,Sneakers,2,2914,15,874.2,40,4993.8,UPI,Delivered
+ORD00509,2025-03-16,CUST0163,Bengaluru,Mobile App,Beauty,Hair Dryer,1,955,5,47.75,80,987.25,UPI,Delivered
+ORD00510,2025-10-15,CUST0026,Bengaluru,Mobile App,Fashion,Denim Jeans,2,1561,5,156.1,40,3005.9,Net Banking,Delivered
+ORD00511,2025-02-22,CUST0168,Chennai,Website,Fashion,Sneakers,1,707,15,106.05,100,700.95,UPI,Delivered
+ORD00512,2025-06-14,CUST0125,Delhi,Mobile App,Electronics,Smart Watch,2,9537,20,3814.8,80,15339.2,Net Banking,Delivered
+ORD00513,2025-03-18,CUST0089,Chennai,Website,Beauty,Hair Dryer,1,2499,0,0.0,60,2559.0,Debit Card,Delivered
+ORD00514,2025-11-21,CUST0105,Mumbai,Mobile App,Electronics,Smart Watch,1,3287,0,0.0,100,3387.0,UPI,Delivered
+ORD00515,2025-03-11,CUST0293,Kolkata,Marketplace,Electronics,Power Bank,1,10077,5,503.85,0,9573.15,Net Banking,Delivered
+ORD00516,2025-11-03,CUST0104,Pune,Mobile App,Home & Kitchen,Mixer Grinder,3,5447,0,0.0,60,16401.0,Net Banking,Delivered
+ORD00517,2025-02-03,CUST0110,Jaipur,Mobile App,Home & Kitchen,Water Bottle,1,3247,5,162.35,80,3164.65,Net Banking,Delivered
+ORD00518,2025-12-20,CUST0139,Hyderabad,Website,Electronics,Wireless Earbuds,1,9674,0,0.0,0,9674.0,Debit Card,Delivered
+ORD00519,2025-12-22,CUST0054,Mumbai,Marketplace,Beauty,Face Serum,2,809,10,161.8,0,1456.2,UPI,Delivered
+ORD00520,2025-01-01,CUST0245,Jaipur,Marketplace,Beauty,Sunscreen,4,599,10,239.6,0,2156.4,Net Banking,Delivered
+ORD00521,2025-12-04,CUST0313,Mumbai,Website,Fashion,Sneakers,3,2594,5,389.1,60,7452.9,Credit Card,Delivered
+ORD00522,2025-06-28,CUST0241,Pune,Website,Fashion,Handbag,1,2892,5,144.6,60,2807.4,Debit Card,Delivered
+ORD00523,2025-02-16,CUST0013,Delhi,Website,Books,Self Help Book,2,717,0,0.0,0,1434.0,UPI,Returned
+ORD00524,2025-06-17,CUST0156,Chennai,Mobile App,Home & Kitchen,Mixer Grinder,2,2803,10,560.6,0,5045.4,UPI,Delivered
+ORD00525,2025-10-01,CUST0020,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,3,4791,10,1437.3,100,13035.7,UPI,Cancelled
+ORD00526,2025-01-03,CUST0236,Kolkata,Mobile App,Beauty,Sunscreen,2,502,20,200.8,60,863.2,Cash on Delivery,Delivered
+ORD00527,2025-01-04,CUST0155,Hyderabad,Mobile App,Beauty,Sunscreen,3,1326,5,198.9,80,3859.1,Cash on Delivery,Delivered
+ORD00528,2025-04-12,CUST0106,Chennai,Mobile App,Electronics,Power Bank,1,7679,15,1151.85,60,6587.15,Credit Card,Delivered
+ORD00529,2025-05-22,CUST0084,Kolkata,Mobile App,Books,Business Book,1,1161,5,58.05,60,1162.95,UPI,Cancelled
+ORD00530,2025-03-25,CUST0016,Pune,Mobile App,Electronics,Smart Watch,3,9547,0,0.0,40,28681.0,Net Banking,Delivered
+ORD00531,2025-07-25,CUST0094,Delhi,Marketplace,Fashion,Casual Shirt,1,2221,5,111.05,0,2109.95,Cash on Delivery,Delivered
+ORD00532,2025-03-07,CUST0150,Hyderabad,Mobile App,Home & Kitchen,Bedsheet Set,1,2025,15,303.75,0,1721.25,UPI,Delivered
+ORD00533,2025-09-28,CUST0193,Pune,Mobile App,Beauty,Hair Dryer,3,521,0,0.0,100,1663.0,Cash on Delivery,Delivered
+ORD00534,2025-12-15,CUST0271,Bengaluru,Marketplace,Home & Kitchen,Water Bottle,2,5190,15,1557.0,40,8863.0,Cash on Delivery,Delivered
+ORD00535,2025-02-21,CUST0209,Pune,Mobile App,Electronics,Wireless Earbuds,2,11861,0,0.0,40,23762.0,Credit Card,Returned
+ORD00536,2025-01-10,CUST0148,Pune,Mobile App,Beauty,Body Lotion,1,666,0,0.0,60,726.0,Cash on Delivery,Delivered
+ORD00537,2025-07-09,CUST0089,Bengaluru,Mobile App,Books,Fiction Novel,1,190,10,19.0,0,171.0,UPI,Delivered
+ORD00538,2025-01-14,CUST0257,Mumbai,Marketplace,Electronics,Bluetooth Speaker,3,9508,0,0.0,80,28604.0,Credit Card,Delivered
+ORD00539,2025-01-23,CUST0068,Pune,Website,Fashion,Casual Shirt,1,3870,0,0.0,40,3910.0,Credit Card,Delivered
+ORD00540,2025-06-01,CUST0237,Jaipur,Mobile App,Electronics,Bluetooth Speaker,2,11285,10,2257.0,40,20353.0,Credit Card,Delivered
+ORD00541,2025-07-29,CUST0294,Kolkata,Marketplace,Electronics,Power Bank,2,7420,10,1484.0,80,13436.0,Cash on Delivery,Delivered
+ORD00542,2025-06-05,CUST0158,Chennai,Marketplace,Books,Fiction Novel,1,445,10,44.5,100,500.5,Credit Card,Delivered
+ORD00543,2025-10-27,CUST0218,Pune,Mobile App,Electronics,Wireless Earbuds,3,2474,20,1484.4,0,5937.6,UPI,Delivered
+ORD00544,2025-07-05,CUST0131,Bengaluru,Website,Electronics,Smart Watch,1,7681,25,1920.25,60,5820.75,Cash on Delivery,Delivered
+ORD00545,2025-07-11,CUST0079,Pune,Mobile App,Home & Kitchen,Water Bottle,2,5502,25,2751.0,80,8333.0,Cash on Delivery,Delivered
+ORD00546,2025-07-17,CUST0078,Hyderabad,Website,Beauty,Sunscreen,1,1346,0,0.0,80,1426.0,Net Banking,Delivered
+ORD00547,2025-03-09,CUST0044,Chennai,Mobile App,Books,Self Help Book,2,671,5,67.1,40,1314.9,Net Banking,Delivered
+ORD00548,2025-07-15,CUST0297,Chennai,Mobile App,Fashion,Handbag,1,1111,0,0.0,80,1191.0,Credit Card,Delivered
+ORD00549,2025-10-14,CUST0180,Mumbai,Marketplace,Home & Kitchen,Water Bottle,1,1662,5,83.1,40,1618.9,Credit Card,Delivered
+ORD00550,2025-01-13,CUST0090,Pune,Website,Fashion,Denim Jeans,2,724,10,144.8,100,1403.2,Net Banking,Delivered
+ORD00551,2025-09-27,CUST0217,Kolkata,Marketplace,Electronics,Smart Watch,1,11147,5,557.35,40,10629.65,Cash on Delivery,Delivered
+ORD00552,2025-08-23,CUST0306,Pune,Marketplace,Fashion,Sneakers,1,3406,5,170.3,40,3275.7,Credit Card,Delivered
+ORD00553,2025-07-24,CUST0214,Jaipur,Mobile App,Fashion,Denim Jeans,1,2980,0,0.0,60,3040.0,Net Banking,Delivered
+ORD00554,2025-12-03,CUST0060,Chennai,Mobile App,Fashion,Sneakers,1,2735,0,0.0,0,2735.0,UPI,Delivered
+ORD00555,2025-03-30,CUST0281,Delhi,Website,Electronics,Bluetooth Speaker,3,2532,5,379.8,100,7316.2,Credit Card,Cancelled
+ORD00556,2025-11-28,CUST0131,Bengaluru,Website,Home & Kitchen,Water Bottle,1,2275,5,113.75,80,2241.25,Cash on Delivery,Delivered
+ORD00557,2025-04-04,CUST0226,Delhi,Website,Electronics,Smart Watch,1,5643,25,1410.75,0,4232.25,UPI,Delivered
+ORD00558,2025-01-12,CUST0302,Kolkata,Website,Home & Kitchen,Mixer Grinder,1,2886,15,432.9,0,2453.1,UPI,Delivered
+ORD00559,2025-01-17,CUST0331,Pune,Website,Electronics,Wireless Earbuds,1,8639,5,431.95,60,8267.05,Net Banking,Delivered
+ORD00560,2025-02-27,CUST0063,Jaipur,Website,Books,Business Book,2,301,0,0.0,60,662.0,Cash on Delivery,Delivered
+ORD00561,2025-03-13,CUST0126,Mumbai,Website,Beauty,Face Serum,2,713,15,213.9,60,1272.1,UPI,Delivered
+ORD00562,2025-03-28,CUST0258,Mumbai,Mobile App,Home & Kitchen,Cookware Set,1,3326,0,0.0,100,3426.0,UPI,Cancelled
+ORD00563,2025-10-02,CUST0337,Bengaluru,Website,Electronics,Smart Watch,1,4792,5,239.6,0,4552.4,Debit Card,Delivered
+ORD00564,2025-07-02,CUST0057,Delhi,Website,Electronics,Bluetooth Speaker,1,1265,15,189.75,100,1175.25,Cash on Delivery,Delivered
+ORD00565,2025-11-21,CUST0068,Mumbai,Mobile App,Fashion,Casual Shirt,1,1761,0,0.0,60,1821.0,Cash on Delivery,Delivered
+ORD00566,2025-02-28,CUST0001,Bengaluru,Mobile App,Fashion,Casual Shirt,2,1401,0,0.0,40,2842.0,Debit Card,Delivered
+ORD00567,2025-10-04,CUST0229,Bengaluru,Website,Fashion,Casual Shirt,3,2154,20,1292.4,80,5249.6,Credit Card,Delivered
+ORD00568,2025-10-05,CUST0334,Delhi,Marketplace,Fashion,Denim Jeans,1,2182,5,109.1,100,2172.9,Cash on Delivery,Delivered
+ORD00569,2025-03-21,CUST0031,Delhi,Mobile App,Fashion,Casual Shirt,2,3317,15,995.1,0,5638.9,UPI,Delivered
+ORD00570,2025-03-28,CUST0109,Jaipur,Website,Home & Kitchen,Bedsheet Set,1,4070,0,0.0,40,4110.0,Credit Card,Delivered
+ORD00571,2025-04-23,CUST0125,Jaipur,Mobile App,Books,Self Help Book,3,491,10,147.3,60,1385.7,Cash on Delivery,Delivered
+ORD00572,2025-07-19,CUST0276,Jaipur,Marketplace,Electronics,Wireless Earbuds,2,5429,20,2171.6,60,8746.4,Credit Card,Delivered
+ORD00573,2025-08-30,CUST0334,Chennai,Mobile App,Beauty,Body Lotion,1,1491,15,223.65,100,1367.35,UPI,Delivered
+ORD00574,2025-10-25,CUST0009,Delhi,Website,Beauty,Sunscreen,1,1785,15,267.75,40,1557.25,Credit Card,Delivered
+ORD00575,2025-03-28,CUST0307,Mumbai,Mobile App,Fashion,Casual Shirt,1,2976,25,744.0,60,2292.0,Cash on Delivery,Delivered
+ORD00576,2025-02-06,CUST0071,Delhi,Website,Home & Kitchen,Mixer Grinder,1,3201,20,640.2,0,2560.8,Net Banking,Cancelled
+ORD00577,2025-01-10,CUST0080,Jaipur,Mobile App,Books,Cookbook,1,807,10,80.7,0,726.3,Cash on Delivery,Delivered
+ORD00578,2025-10-28,CUST0008,Jaipur,Mobile App,Beauty,Body Lotion,2,1551,15,465.3,60,2696.7,Debit Card,Delivered
+ORD00579,2025-07-02,CUST0168,Bengaluru,Website,Fashion,Casual Shirt,2,1232,0,0.0,60,2524.0,Net Banking,Delivered
+ORD00580,2025-02-07,CUST0150,Bengaluru,Website,Books,Business Book,2,616,0,0.0,100,1332.0,Net Banking,Delivered
+ORD00581,2025-02-19,CUST0210,Mumbai,Website,Beauty,Body Lotion,3,2466,15,1109.7,60,6348.3,Debit Card,Delivered
+ORD00582,2025-02-23,CUST0138,Delhi,Marketplace,Home & Kitchen,Bedsheet Set,3,3394,0,0.0,0,10182.0,UPI,Delivered
+ORD00583,2025-07-12,CUST0268,Hyderabad,Website,Fashion,Casual Shirt,2,2371,10,474.2,80,4347.8,Net Banking,Delivered
+ORD00584,2025-10-20,CUST0207,Chennai,Mobile App,Beauty,Hair Dryer,2,2188,15,656.4,80,3799.6,Net Banking,Delivered
+ORD00585,2025-05-11,CUST0067,Kolkata,Mobile App,Books,Fiction Novel,1,440,0,0.0,0,440.0,Debit Card,Delivered
+ORD00586,2025-10-19,CUST0299,Kolkata,Website,Beauty,Hair Dryer,1,579,20,115.8,40,503.2,Debit Card,Delivered
+ORD00587,2025-12-05,CUST0175,Pune,Mobile App,Home & Kitchen,Cookware Set,1,816,10,81.6,60,794.4,Debit Card,Delivered
+ORD00588,2025-12-31,CUST0189,Chennai,Website,Electronics,Wireless Earbuds,1,10231,0,0.0,60,10291.0,Cash on Delivery,Cancelled
+ORD00589,2025-11-20,CUST0331,Jaipur,Mobile App,Electronics,Smart Watch,1,11389,10,1138.9,60,10310.1,Credit Card,Delivered
+ORD00590,2025-04-30,CUST0179,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,1,323,0,0.0,60,383.0,Credit Card,Delivered
+ORD00591,2025-06-23,CUST0345,Chennai,Mobile App,Beauty,Sunscreen,3,1528,10,458.4,60,4185.6,Credit Card,Delivered
+ORD00592,2025-09-26,CUST0303,Kolkata,Mobile App,Home & Kitchen,Cookware Set,1,828,15,124.2,80,783.8,Net Banking,Delivered
+ORD00593,2025-05-18,CUST0066,Pune,Website,Fashion,Casual Shirt,1,4185,15,627.75,40,3597.25,UPI,Delivered
+ORD00594,2025-02-02,CUST0260,Mumbai,Mobile App,Fashion,Handbag,1,701,15,105.15,40,635.85,Cash on Delivery,Delivered
+ORD00595,2025-11-28,CUST0325,Chennai,Marketplace,Electronics,Smart Watch,1,7826,25,1956.5,40,5909.5,Cash on Delivery,Delivered
+ORD00596,2025-12-19,CUST0235,Bengaluru,Mobile App,Fashion,Handbag,1,1825,5,91.25,60,1793.75,Credit Card,Delivered
+ORD00597,2025-01-25,CUST0160,Hyderabad,Mobile App,Fashion,Sneakers,1,2285,5,114.25,60,2230.75,Cash on Delivery,Delivered
+ORD00598,2025-09-07,CUST0013,Bengaluru,Website,Home & Kitchen,Water Bottle,1,2667,20,533.4,60,2193.6,Net Banking,Delivered
+ORD00599,2025-06-14,CUST0194,Mumbai,Mobile App,Beauty,Body Lotion,1,2176,20,435.2,60,1800.8,Net Banking,Delivered
+ORD00600,2025-11-20,CUST0127,Delhi,Website,Books,Self Help Book,1,979,0,0.0,40,1019.0,Debit Card,Delivered
+ORD00601,2025-01-17,CUST0216,Hyderabad,Mobile App,Fashion,Casual Shirt,1,2815,5,140.75,60,2734.25,Net Banking,Delivered
+ORD00602,2025-04-07,CUST0307,Bengaluru,Website,Electronics,Bluetooth Speaker,3,5675,5,851.25,40,16213.75,Net Banking,Delivered
+ORD00603,2025-09-14,CUST0135,Delhi,Mobile App,Electronics,Wireless Earbuds,1,10324,5,516.2,60,9867.8,UPI,Delivered
+ORD00604,2025-03-08,CUST0129,Mumbai,Marketplace,Electronics,Bluetooth Speaker,2,10396,5,1039.6,40,19792.4,UPI,Delivered
+ORD00605,2025-07-26,CUST0280,Kolkata,Mobile App,Beauty,Hair Dryer,1,688,10,68.8,60,679.2,UPI,Delivered
+ORD00606,2025-06-03,CUST0038,Bengaluru,Marketplace,Electronics,Power Bank,1,4953,5,247.65,100,4805.35,Credit Card,Delivered
+ORD00607,2025-06-07,CUST0029,Mumbai,Marketplace,Books,Self Help Book,1,819,10,81.9,0,737.1,Net Banking,Returned
+ORD00608,2025-05-07,CUST0197,Chennai,Mobile App,Home & Kitchen,Bedsheet Set,1,2212,0,0.0,40,2252.0,Debit Card,Delivered
+ORD00609,2025-09-24,CUST0002,Mumbai,Website,Fashion,Sneakers,1,1687,15,253.05,100,1533.95,Credit Card,Delivered
+ORD00610,2025-10-06,CUST0304,Hyderabad,Website,Fashion,Handbag,3,3937,25,2952.75,0,8858.25,Debit Card,Delivered
+ORD00611,2025-10-06,CUST0131,Jaipur,Marketplace,Home & Kitchen,Mixer Grinder,2,5619,15,1685.7,0,9552.3,Net Banking,Delivered
+ORD00612,2025-03-23,CUST0344,Kolkata,Marketplace,Beauty,Sunscreen,2,1763,0,0.0,80,3606.0,Debit Card,Returned
+ORD00613,2025-03-17,CUST0249,Bengaluru,Website,Books,Cookbook,3,408,15,183.6,0,1040.4,Cash on Delivery,Delivered
+ORD00614,2025-04-15,CUST0066,Bengaluru,Website,Beauty,Hair Dryer,1,1453,25,363.25,0,1089.75,UPI,Delivered
+ORD00615,2025-12-01,CUST0266,Kolkata,Marketplace,Electronics,Bluetooth Speaker,1,1493,0,0.0,60,1553.0,UPI,Delivered
+ORD00616,2025-12-02,CUST0068,Pune,Marketplace,Electronics,Wireless Earbuds,2,5764,5,576.4,80,11031.6,Cash on Delivery,Delivered
+ORD00617,2025-08-23,CUST0250,Hyderabad,Mobile App,Books,Self Help Book,1,879,10,87.9,60,851.1,Debit Card,Delivered
+ORD00618,2025-02-11,CUST0110,Pune,Website,Home & Kitchen,Water Bottle,1,5253,10,525.3,40,4767.7,Credit Card,Delivered
+ORD00619,2025-05-03,CUST0218,Delhi,Marketplace,Electronics,Power Bank,1,6955,25,1738.75,0,5216.25,Debit Card,Delivered
+ORD00620,2025-05-18,CUST0208,Mumbai,Mobile App,Home & Kitchen,Bedsheet Set,4,432,25,432.0,60,1356.0,Net Banking,Delivered
+ORD00621,2025-05-03,CUST0048,Jaipur,Mobile App,Fashion,Casual Shirt,2,1790,15,537.0,0,3043.0,Cash on Delivery,Delivered
+ORD00622,2025-12-17,CUST0318,Bengaluru,Marketplace,Beauty,Sunscreen,1,1866,0,0.0,0,1866.0,UPI,Delivered
+ORD00623,2025-07-02,CUST0192,Delhi,Website,Beauty,Body Lotion,1,812,0,0.0,0,812.0,Net Banking,Returned
+ORD00624,2025-09-30,CUST0306,Chennai,Website,Fashion,Casual Shirt,1,3724,5,186.2,80,3617.8,Credit Card,Delivered
+ORD00625,2025-01-13,CUST0202,Chennai,Mobile App,Fashion,Denim Jeans,1,4250,5,212.5,100,4137.5,UPI,Delivered
+ORD00626,2025-08-27,CUST0268,Chennai,Mobile App,Electronics,Smart Watch,3,11714,10,3514.2,60,31687.8,Credit Card,Delivered
+ORD00627,2025-06-29,CUST0207,Jaipur,Mobile App,Electronics,Wireless Earbuds,3,8341,15,3753.45,40,21309.55,UPI,Delivered
+ORD00628,2025-02-23,CUST0197,Bengaluru,Website,Electronics,Power Bank,1,10998,0,0.0,40,11038.0,Net Banking,Delivered
+ORD00629,2025-09-30,CUST0135,Delhi,Website,Fashion,Handbag,3,2157,25,1617.75,0,4853.25,Net Banking,Delivered
+ORD00630,2025-08-21,CUST0327,Hyderabad,Website,Electronics,Smart Watch,3,11559,10,3467.7,40,31249.3,Debit Card,Delivered
+ORD00631,2025-09-22,CUST0135,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,2,1507,5,150.7,0,2863.3,Credit Card,Delivered
+ORD00632,2025-02-06,CUST0253,Hyderabad,Marketplace,Electronics,Wireless Earbuds,1,8392,15,1258.8,0,7133.2,Debit Card,Returned
+ORD00633,2025-10-02,CUST0208,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,2,5978,0,0.0,0,11956.0,Credit Card,Returned
+ORD00634,2025-11-04,CUST0280,Jaipur,Mobile App,Home & Kitchen,Bedsheet Set,1,4270,0,0.0,0,4270.0,Net Banking,Delivered
+ORD00635,2025-09-02,CUST0170,Mumbai,Mobile App,Beauty,Body Lotion,2,2280,0,0.0,40,4600.0,Cash on Delivery,Cancelled
+ORD00636,2025-02-16,CUST0134,Hyderabad,Marketplace,Fashion,Sneakers,1,3066,25,766.5,80,2379.5,Credit Card,Delivered
+ORD00637,2025-09-06,CUST0192,Jaipur,Website,Beauty,Hair Dryer,2,802,10,160.4,60,1503.6,Cash on Delivery,Delivered
+ORD00638,2025-10-13,CUST0185,Kolkata,Mobile App,Home & Kitchen,Cookware Set,2,4793,0,0.0,40,9626.0,Credit Card,Delivered
+ORD00639,2025-08-10,CUST0092,Pune,Marketplace,Electronics,Bluetooth Speaker,1,3170,15,475.5,80,2774.5,Net Banking,Delivered
+ORD00640,2025-06-17,CUST0221,Jaipur,Marketplace,Electronics,Bluetooth Speaker,2,9171,0,0.0,60,18402.0,Net Banking,Delivered
+ORD00641,2025-02-07,CUST0187,Delhi,Website,Books,Business Book,2,728,0,0.0,60,1516.0,Cash on Delivery,Delivered
+ORD00642,2025-04-06,CUST0026,Kolkata,Mobile App,Fashion,Denim Jeans,3,3215,10,964.5,40,8720.5,Credit Card,Delivered
+ORD00643,2025-02-01,CUST0028,Pune,Website,Electronics,Wireless Earbuds,1,7051,0,0.0,40,7091.0,Cash on Delivery,Delivered
+ORD00644,2025-05-22,CUST0136,Jaipur,Website,Home & Kitchen,Water Bottle,1,2904,0,0.0,60,2964.0,Credit Card,Delivered
+ORD00645,2025-08-03,CUST0173,Kolkata,Mobile App,Electronics,Bluetooth Speaker,2,2180,25,1090.0,40,3310.0,Debit Card,Returned
+ORD00646,2025-10-28,CUST0192,Jaipur,Mobile App,Electronics,Bluetooth Speaker,1,7691,0,0.0,0,7691.0,Credit Card,Delivered
+ORD00647,2025-12-23,CUST0327,Jaipur,Mobile App,Beauty,Hair Dryer,3,273,5,40.95,0,778.05,Credit Card,Delivered
+ORD00648,2025-06-10,CUST0259,Hyderabad,Mobile App,Beauty,Body Lotion,3,506,5,75.9,40,1482.1,Credit Card,Delivered
+ORD00649,2025-06-19,CUST0039,Chennai,Website,Home & Kitchen,Bedsheet Set,1,1660,15,249.0,60,1471.0,Net Banking,Returned
+ORD00650,2025-01-04,CUST0021,Kolkata,Mobile App,Books,Cookbook,1,634,10,63.4,0,570.6,UPI,Cancelled
+ORD00651,2025-03-17,CUST0197,Pune,Marketplace,Electronics,Wireless Earbuds,1,9184,20,1836.8,40,7387.2,Debit Card,Delivered
+ORD00652,2025-02-18,CUST0277,Kolkata,Mobile App,Fashion,Denim Jeans,2,3867,20,1546.8,0,6187.2,Cash on Delivery,Delivered
+ORD00653,2025-11-04,CUST0043,Kolkata,Website,Fashion,Denim Jeans,2,3064,25,1532.0,60,4656.0,Cash on Delivery,Cancelled
+ORD00654,2025-09-02,CUST0338,Hyderabad,Website,Fashion,Casual Shirt,3,1678,25,1258.5,40,3815.5,Cash on Delivery,Delivered
+ORD00655,2025-11-21,CUST0015,Kolkata,Website,Electronics,Bluetooth Speaker,3,955,20,573.0,80,2372.0,Cash on Delivery,Delivered
+ORD00656,2025-10-09,CUST0181,Kolkata,Mobile App,Fashion,Handbag,2,2186,5,218.6,60,4213.4,Credit Card,Delivered
+ORD00657,2025-03-13,CUST0140,Mumbai,Website,Fashion,Sneakers,2,729,25,364.5,0,1093.5,Net Banking,Delivered
+ORD00658,2025-10-02,CUST0246,Kolkata,Website,Beauty,Body Lotion,1,345,5,17.25,40,367.75,Net Banking,Delivered
+ORD00659,2025-04-11,CUST0132,Chennai,Mobile App,Fashion,Sneakers,2,1817,20,726.8,40,2947.2,UPI,Delivered
+ORD00660,2025-08-14,CUST0162,Delhi,Mobile App,Fashion,Handbag,1,2596,25,649.0,40,1987.0,Cash on Delivery,Delivered
+ORD00661,2025-09-28,CUST0087,Kolkata,Website,Electronics,Wireless Earbuds,1,3022,10,302.2,60,2779.8,Debit Card,Cancelled
+ORD00662,2025-03-28,CUST0020,Chennai,Marketplace,Electronics,Power Bank,1,6398,15,959.7,60,5498.3,Debit Card,Cancelled
+ORD00663,2025-12-19,CUST0130,Bengaluru,Website,Fashion,Sneakers,1,3429,10,342.9,0,3086.1,UPI,Delivered
+ORD00664,2025-08-02,CUST0108,Chennai,Marketplace,Electronics,Power Bank,1,1676,5,83.8,0,1592.2,Debit Card,Delivered
+ORD00665,2025-06-14,CUST0345,Hyderabad,Website,Beauty,Body Lotion,2,1217,10,243.4,60,2250.6,Net Banking,Delivered
+ORD00666,2025-10-03,CUST0328,Delhi,Marketplace,Beauty,Sunscreen,2,1156,0,0.0,80,2392.0,Cash on Delivery,Delivered
+ORD00667,2025-11-04,CUST0325,Bengaluru,Marketplace,Electronics,Wireless Earbuds,1,9879,15,1481.85,0,8397.15,Debit Card,Delivered
+ORD00668,2025-08-10,CUST0021,Pune,Mobile App,Electronics,Smart Watch,2,11223,5,1122.3,60,21383.7,UPI,Delivered
+ORD00669,2025-01-06,CUST0309,Jaipur,Marketplace,Home & Kitchen,Mixer Grinder,2,3418,0,0.0,60,6896.0,UPI,Delivered
+ORD00670,2025-04-16,CUST0309,Bengaluru,Mobile App,Beauty,Hair Dryer,1,790,10,79.0,0,711.0,Net Banking,Returned
+ORD00671,2025-08-20,CUST0262,Hyderabad,Website,Home & Kitchen,Bedsheet Set,2,3581,10,716.2,80,6525.8,Cash on Delivery,Delivered
+ORD00672,2025-01-07,CUST0160,Jaipur,Website,Beauty,Body Lotion,1,1351,15,202.65,60,1208.35,Net Banking,Delivered
+ORD00673,2025-11-05,CUST0332,Jaipur,Mobile App,Fashion,Denim Jeans,1,2777,10,277.7,80,2579.3,Credit Card,Cancelled
+ORD00674,2025-05-05,CUST0025,Mumbai,Website,Electronics,Bluetooth Speaker,1,8483,10,848.3,80,7714.7,Credit Card,Delivered
+ORD00675,2025-02-15,CUST0119,Chennai,Website,Home & Kitchen,Bedsheet Set,1,5456,0,0.0,60,5516.0,Cash on Delivery,Delivered
+ORD00676,2025-01-03,CUST0028,Chennai,Mobile App,Fashion,Handbag,2,4357,15,1307.1,40,7446.9,Credit Card,Cancelled
+ORD00677,2025-04-05,CUST0141,Pune,Mobile App,Electronics,Bluetooth Speaker,1,6306,0,0.0,40,6346.0,Credit Card,Cancelled
+ORD00678,2025-11-16,CUST0196,Pune,Marketplace,Books,Self Help Book,2,799,5,79.9,40,1558.1,Cash on Delivery,Delivered
+ORD00679,2025-03-19,CUST0030,Chennai,Mobile App,Electronics,Wireless Earbuds,1,6418,15,962.7,60,5515.3,UPI,Delivered
+ORD00680,2025-09-25,CUST0241,Chennai,Mobile App,Fashion,Handbag,2,4111,0,0.0,100,8322.0,UPI,Delivered
+ORD00681,2025-05-21,CUST0103,Mumbai,Website,Home & Kitchen,Cookware Set,1,5049,0,0.0,100,5149.0,Credit Card,Delivered
+ORD00682,2025-12-09,CUST0040,Chennai,Marketplace,Electronics,Wireless Earbuds,2,8604,0,0.0,40,17248.0,Net Banking,Cancelled
+ORD00683,2025-03-27,CUST0133,Jaipur,Mobile App,Electronics,Power Bank,1,11769,20,2353.8,0,9415.2,Cash on Delivery,Delivered
+ORD00684,2025-03-09,CUST0221,Kolkata,Website,Home & Kitchen,Water Bottle,1,5376,10,537.6,0,4838.4,Net Banking,Delivered
+ORD00685,2025-07-27,CUST0074,Bengaluru,Mobile App,Home & Kitchen,Cookware Set,2,5811,15,1743.3,60,9938.7,Cash on Delivery,Delivered
+ORD00686,2025-09-29,CUST0319,Hyderabad,Marketplace,Fashion,Denim Jeans,2,1696,5,169.6,40,3262.4,Net Banking,Returned
+ORD00687,2025-01-17,CUST0020,Delhi,Mobile App,Electronics,Smart Watch,1,10925,10,1092.5,60,9892.5,UPI,Delivered
+ORD00688,2025-05-18,CUST0051,Bengaluru,Marketplace,Fashion,Casual Shirt,2,4477,10,895.4,40,8098.6,Cash on Delivery,Delivered
+ORD00689,2025-09-03,CUST0019,Delhi,Website,Home & Kitchen,Mixer Grinder,1,1586,0,0.0,40,1626.0,Credit Card,Delivered
+ORD00690,2025-11-06,CUST0026,Chennai,Mobile App,Electronics,Wireless Earbuds,2,7239,5,723.9,40,13794.1,Cash on Delivery,Returned
+ORD00691,2025-12-24,CUST0062,Pune,Website,Books,Cookbook,1,834,25,208.5,80,705.5,Net Banking,Delivered
+ORD00692,2025-06-14,CUST0342,Bengaluru,Mobile App,Beauty,Body Lotion,1,1026,20,205.2,80,900.8,Credit Card,Delivered
+ORD00693,2025-01-05,CUST0243,Chennai,Mobile App,Beauty,Hair Dryer,3,1075,0,0.0,40,3265.0,Cash on Delivery,Delivered
+ORD00694,2025-03-11,CUST0099,Kolkata,Mobile App,Fashion,Denim Jeans,3,2123,10,636.9,80,5812.1,Credit Card,Cancelled
+ORD00695,2025-10-27,CUST0136,Kolkata,Marketplace,Beauty,Sunscreen,1,873,10,87.3,60,845.7,Credit Card,Delivered
+ORD00696,2025-07-28,CUST0017,Hyderabad,Mobile App,Fashion,Handbag,3,3738,15,1682.1,100,9631.9,Cash on Delivery,Delivered
+ORD00697,2025-01-21,CUST0152,Pune,Mobile App,Home & Kitchen,Water Bottle,2,1350,10,270.0,60,2490.0,UPI,Delivered
+ORD00698,2025-09-18,CUST0217,Delhi,Website,Beauty,Hair Dryer,1,1446,0,0.0,100,1546.0,Credit Card,Cancelled
+ORD00699,2025-12-31,CUST0309,Hyderabad,Website,Home & Kitchen,Water Bottle,1,392,10,39.2,40,392.8,Net Banking,Delivered
+ORD00700,2025-01-03,CUST0193,Delhi,Mobile App,Beauty,Face Serum,1,1160,20,232.0,0,928.0,Credit Card,Delivered
+ORD00701,2025-10-11,CUST0126,Pune,Website,Beauty,Sunscreen,4,2344,0,0.0,100,9476.0,Cash on Delivery,Delivered
+ORD00702,2025-03-08,CUST0086,Bengaluru,Mobile App,Electronics,Smart Watch,1,3098,5,154.9,0,2943.1,Net Banking,Delivered
+ORD00703,2025-04-19,CUST0190,Mumbai,Mobile App,Beauty,Body Lotion,1,785,20,157.0,80,708.0,UPI,Delivered
+ORD00704,2025-03-25,CUST0156,Kolkata,Mobile App,Beauty,Hair Dryer,3,980,0,0.0,0,2940.0,Credit Card,Delivered
+ORD00705,2025-08-02,CUST0146,Kolkata,Mobile App,Electronics,Power Bank,1,1366,15,204.9,60,1221.1,Net Banking,Delivered
+ORD00706,2025-08-05,CUST0215,Chennai,Mobile App,Fashion,Denim Jeans,1,510,0,0.0,0,510.0,Debit Card,Delivered
+ORD00707,2025-01-16,CUST0334,Chennai,Marketplace,Electronics,Wireless Earbuds,1,3270,5,163.5,60,3166.5,Cash on Delivery,Delivered
+ORD00708,2025-08-21,CUST0036,Chennai,Mobile App,Home & Kitchen,Water Bottle,4,2831,15,1698.6,100,9725.4,Cash on Delivery,Delivered
+ORD00709,2025-11-22,CUST0230,Bengaluru,Marketplace,Home & Kitchen,Bedsheet Set,1,765,15,114.75,60,710.25,Cash on Delivery,Delivered
+ORD00710,2025-04-17,CUST0068,Jaipur,Website,Beauty,Face Serum,2,531,15,159.3,0,902.7,Debit Card,Delivered
+ORD00711,2025-12-08,CUST0272,Mumbai,Marketplace,Books,Cookbook,1,1120,15,168.0,0,952.0,Debit Card,Delivered
+ORD00712,2025-07-04,CUST0229,Chennai,Mobile App,Books,Fiction Novel,2,596,10,119.2,60,1132.8,Cash on Delivery,Returned
+ORD00713,2025-06-20,CUST0100,Jaipur,Marketplace,Fashion,Sneakers,1,2412,15,361.8,0,2050.2,Net Banking,Delivered
+ORD00714,2025-07-06,CUST0150,Jaipur,Mobile App,Fashion,Handbag,1,4038,15,605.7,60,3492.3,Credit Card,Delivered
+ORD00715,2025-04-16,CUST0096,Hyderabad,Mobile App,Beauty,Sunscreen,2,683,15,204.9,0,1161.1,Credit Card,Delivered
+ORD00716,2025-02-18,CUST0115,Bengaluru,Marketplace,Beauty,Body Lotion,1,1383,20,276.6,40,1146.4,UPI,Delivered
+ORD00717,2025-04-01,CUST0248,Pune,Website,Electronics,Bluetooth Speaker,3,8958,25,6718.5,0,20155.5,Debit Card,Delivered
+ORD00718,2025-12-16,CUST0126,Delhi,Mobile App,Electronics,Bluetooth Speaker,1,4542,5,227.1,0,4314.9,Net Banking,Delivered
+ORD00719,2025-04-04,CUST0134,Chennai,Website,Electronics,Smart Watch,2,4652,10,930.4,80,8453.6,Credit Card,Delivered
+ORD00720,2025-02-26,CUST0185,Bengaluru,Marketplace,Fashion,Sneakers,1,3455,5,172.75,100,3382.25,Net Banking,Delivered
+ORD00721,2025-02-13,CUST0105,Jaipur,Mobile App,Home & Kitchen,Cookware Set,1,5098,25,1274.5,0,3823.5,Net Banking,Delivered
+ORD00722,2025-01-31,CUST0234,Mumbai,Website,Beauty,Body Lotion,2,1682,20,672.8,60,2751.2,UPI,Delivered
+ORD00723,2025-10-31,CUST0230,Bengaluru,Marketplace,Fashion,Casual Shirt,3,3796,5,569.4,60,10878.6,Debit Card,Delivered
+ORD00724,2025-08-26,CUST0199,Hyderabad,Website,Fashion,Sneakers,1,875,15,131.25,0,743.75,Cash on Delivery,Delivered
+ORD00725,2025-06-17,CUST0251,Mumbai,Marketplace,Electronics,Wireless Earbuds,1,3991,5,199.55,100,3891.45,Cash on Delivery,Delivered
+ORD00726,2025-03-23,CUST0209,Delhi,Website,Books,Self Help Book,1,978,25,244.5,0,733.5,Cash on Delivery,Delivered
+ORD00727,2025-02-22,CUST0218,Hyderabad,Mobile App,Beauty,Face Serum,1,1701,20,340.2,60,1420.8,Cash on Delivery,Delivered
+ORD00728,2025-03-16,CUST0329,Pune,Mobile App,Books,Business Book,2,848,20,339.2,40,1396.8,Debit Card,Delivered
+ORD00729,2025-04-16,CUST0332,Jaipur,Website,Electronics,Bluetooth Speaker,1,6503,0,0.0,0,6503.0,UPI,Cancelled
+ORD00730,2025-03-20,CUST0212,Jaipur,Mobile App,Beauty,Sunscreen,3,1367,15,615.15,60,3545.85,Cash on Delivery,Delivered
+ORD00731,2025-01-11,CUST0055,Mumbai,Website,Fashion,Denim Jeans,1,1897,20,379.4,40,1557.6,Cash on Delivery,Delivered
+ORD00732,2025-08-01,CUST0018,Mumbai,Marketplace,Fashion,Sneakers,1,3186,10,318.6,0,2867.4,Debit Card,Delivered
+ORD00733,2025-05-29,CUST0318,Mumbai,Website,Fashion,Denim Jeans,2,1079,5,107.9,40,2090.1,Net Banking,Cancelled
+ORD00734,2025-06-16,CUST0008,Delhi,Mobile App,Home & Kitchen,Cookware Set,1,3432,0,0.0,0,3432.0,Net Banking,Cancelled
+ORD00735,2025-04-04,CUST0115,Jaipur,Marketplace,Electronics,Wireless Earbuds,2,6176,20,2470.4,40,9921.6,Net Banking,Delivered
+ORD00736,2025-03-07,CUST0331,Chennai,Website,Fashion,Sneakers,1,2826,20,565.2,60,2320.8,Debit Card,Delivered
+ORD00737,2025-09-19,CUST0194,Chennai,Mobile App,Books,Fiction Novel,1,475,5,23.75,0,451.25,Debit Card,Delivered
+ORD00738,2025-11-18,CUST0006,Chennai,Mobile App,Home & Kitchen,Mixer Grinder,1,579,0,0.0,60,639.0,Cash on Delivery,Delivered
+ORD00739,2025-01-21,CUST0228,Jaipur,Website,Electronics,Smart Watch,1,3173,15,475.95,60,2757.05,Cash on Delivery,Delivered
+ORD00740,2025-08-12,CUST0175,Bengaluru,Website,Home & Kitchen,Bedsheet Set,1,3876,0,0.0,100,3976.0,UPI,Delivered
+ORD00741,2025-04-26,CUST0052,Jaipur,Marketplace,Home & Kitchen,Water Bottle,2,3038,5,303.8,0,5772.2,Net Banking,Delivered
+ORD00742,2025-05-08,CUST0104,Mumbai,Mobile App,Books,Cookbook,1,709,0,0.0,60,769.0,Net Banking,Delivered
+ORD00743,2025-07-16,CUST0252,Jaipur,Mobile App,Beauty,Hair Dryer,1,579,15,86.85,40,532.15,Credit Card,Delivered
+ORD00744,2025-06-20,CUST0329,Kolkata,Mobile App,Electronics,Power Bank,1,10490,5,524.5,60,10025.5,Cash on Delivery,Delivered
+ORD00745,2025-02-13,CUST0196,Pune,Website,Home & Kitchen,Mixer Grinder,1,4727,0,0.0,40,4767.0,Credit Card,Delivered
+ORD00746,2025-09-24,CUST0008,Kolkata,Website,Electronics,Wireless Earbuds,1,10116,25,2529.0,80,7667.0,Net Banking,Returned
+ORD00747,2025-04-13,CUST0124,Chennai,Mobile App,Electronics,Smart Watch,2,3037,10,607.4,60,5526.6,Cash on Delivery,Delivered
+ORD00748,2025-09-22,CUST0030,Hyderabad,Mobile App,Fashion,Sneakers,1,2192,10,219.2,0,1972.8,UPI,Cancelled
+ORD00749,2025-10-08,CUST0202,Bengaluru,Mobile App,Fashion,Handbag,3,3672,10,1101.6,40,9954.4,Credit Card,Delivered
+ORD00750,2025-03-08,CUST0090,Hyderabad,Website,Electronics,Wireless Earbuds,1,1421,15,213.15,60,1267.85,Net Banking,Delivered
+ORD00751,2025-02-25,CUST0079,Kolkata,Mobile App,Home & Kitchen,Cookware Set,4,3806,5,761.2,40,14502.8,Net Banking,Returned
+ORD00752,2025-07-05,CUST0174,Hyderabad,Marketplace,Electronics,Smart Watch,1,9291,15,1393.65,80,7977.35,Cash on Delivery,Delivered
+ORD00753,2025-03-12,CUST0046,Kolkata,Marketplace,Beauty,Face Serum,1,1344,25,336.0,0,1008.0,Net Banking,Delivered
+ORD00754,2025-02-06,CUST0142,Chennai,Website,Home & Kitchen,Mixer Grinder,1,3276,15,491.4,60,2844.6,Net Banking,Delivered
+ORD00755,2025-10-16,CUST0344,Mumbai,Mobile App,Beauty,Sunscreen,1,2293,10,229.3,40,2103.7,Credit Card,Delivered
+ORD00756,2025-03-02,CUST0334,Jaipur,Marketplace,Books,Cookbook,1,1114,0,0.0,40,1154.0,Cash on Delivery,Delivered
+ORD00757,2025-11-03,CUST0076,Chennai,Marketplace,Beauty,Face Serum,2,1634,15,490.2,40,2817.8,Debit Card,Delivered
+ORD00758,2025-01-15,CUST0304,Jaipur,Mobile App,Electronics,Power Bank,1,11931,0,0.0,0,11931.0,UPI,Delivered
+ORD00759,2025-05-31,CUST0255,Kolkata,Website,Home & Kitchen,Bedsheet Set,1,5972,0,0.0,0,5972.0,UPI,Delivered
+ORD00760,2025-11-02,CUST0249,Kolkata,Marketplace,Beauty,Face Serum,2,561,0,0.0,100,1222.0,Debit Card,Delivered
+ORD00761,2025-05-14,CUST0330,Mumbai,Website,Fashion,Denim Jeans,1,2892,10,289.2,60,2662.8,Cash on Delivery,Delivered
+ORD00762,2025-07-18,CUST0035,Mumbai,Marketplace,Beauty,Hair Dryer,1,308,20,61.6,80,326.4,Debit Card,Delivered
+ORD00763,2025-06-23,CUST0103,Delhi,Mobile App,Home & Kitchen,Cookware Set,1,974,5,48.7,0,925.3,UPI,Delivered
+ORD00764,2025-02-05,CUST0037,Jaipur,Mobile App,Beauty,Body Lotion,2,1758,0,0.0,40,3556.0,Debit Card,Cancelled
+ORD00765,2025-05-16,CUST0231,Jaipur,Mobile App,Fashion,Sneakers,2,3773,5,377.3,100,7268.7,Credit Card,Delivered
+ORD00766,2025-09-15,CUST0109,Jaipur,Mobile App,Beauty,Face Serum,3,2265,10,679.5,100,6215.5,Cash on Delivery,Delivered
+ORD00767,2025-11-24,CUST0043,Bengaluru,Website,Fashion,Denim Jeans,1,2636,0,0.0,60,2696.0,Net Banking,Delivered
+ORD00768,2025-05-06,CUST0240,Pune,Mobile App,Beauty,Body Lotion,3,525,0,0.0,40,1615.0,UPI,Delivered
+ORD00769,2025-06-14,CUST0310,Pune,Website,Beauty,Hair Dryer,1,1293,20,258.6,80,1114.4,Debit Card,Delivered
+ORD00770,2025-07-01,CUST0206,Pune,Mobile App,Electronics,Bluetooth Speaker,1,4714,15,707.1,80,4086.9,Credit Card,Delivered
+ORD00771,2025-07-10,CUST0074,Kolkata,Mobile App,Electronics,Power Bank,1,8815,25,2203.75,100,6711.25,UPI,Delivered
+ORD00772,2025-04-15,CUST0163,Bengaluru,Mobile App,Home & Kitchen,Water Bottle,1,2025,0,0.0,40,2065.0,UPI,Delivered
+ORD00773,2025-01-27,CUST0002,Delhi,Mobile App,Fashion,Handbag,1,1206,10,120.6,0,1085.4,Debit Card,Delivered
+ORD00774,2025-02-10,CUST0260,Delhi,Website,Beauty,Body Lotion,2,971,0,0.0,40,1982.0,Cash on Delivery,Delivered
+ORD00775,2025-10-08,CUST0308,Hyderabad,Mobile App,Electronics,Bluetooth Speaker,1,4931,15,739.65,60,4251.35,Net Banking,Delivered
+ORD00776,2025-05-20,CUST0083,Jaipur,Mobile App,Electronics,Power Bank,1,4683,10,468.3,80,4294.7,UPI,Delivered
+ORD00777,2025-03-16,CUST0104,Pune,Mobile App,Fashion,Denim Jeans,3,1884,0,0.0,80,5732.0,Debit Card,Delivered
+ORD00778,2025-03-06,CUST0228,Mumbai,Marketplace,Home & Kitchen,Mixer Grinder,1,4203,0,0.0,60,4263.0,Net Banking,Cancelled
+ORD00779,2025-04-22,CUST0244,Delhi,Mobile App,Beauty,Face Serum,2,2084,0,0.0,80,4248.0,Net Banking,Delivered
+ORD00780,2025-01-29,CUST0114,Kolkata,Mobile App,Books,Fiction Novel,2,985,10,197.0,0,1773.0,Debit Card,Delivered
+ORD00781,2025-05-03,CUST0227,Pune,Marketplace,Beauty,Body Lotion,1,2477,5,123.85,80,2433.15,Cash on Delivery,Delivered
+ORD00782,2025-06-08,CUST0265,Hyderabad,Mobile App,Fashion,Casual Shirt,1,827,5,41.35,60,845.65,Debit Card,Returned
+ORD00783,2025-12-22,CUST0013,Kolkata,Mobile App,Electronics,Smart Watch,1,11184,20,2236.8,0,8947.2,Net Banking,Cancelled
+ORD00784,2025-12-05,CUST0133,Delhi,Marketplace,Beauty,Hair Dryer,3,645,15,290.25,60,1704.75,Credit Card,Delivered
+ORD00785,2025-03-18,CUST0217,Jaipur,Mobile App,Electronics,Wireless Earbuds,1,9239,10,923.9,60,8375.1,Cash on Delivery,Delivered
+ORD00786,2025-08-08,CUST0102,Kolkata,Mobile App,Electronics,Bluetooth Speaker,2,8134,15,2440.2,60,13887.8,Debit Card,Delivered
+ORD00787,2025-02-17,CUST0049,Chennai,Mobile App,Electronics,Smart Watch,1,10222,5,511.1,100,9810.9,Debit Card,Delivered
+ORD00788,2025-05-02,CUST0090,Mumbai,Marketplace,Home & Kitchen,Mixer Grinder,2,2913,25,1456.5,0,4369.5,UPI,Delivered
+ORD00789,2025-02-19,CUST0014,Pune,Mobile App,Beauty,Sunscreen,1,2171,0,0.0,80,2251.0,Credit Card,Delivered
+ORD00790,2025-06-17,CUST0025,Bengaluru,Mobile App,Electronics,Smart Watch,2,8364,10,1672.8,0,15055.2,Credit Card,Delivered
+ORD00791,2025-01-28,CUST0100,Pune,Marketplace,Electronics,Bluetooth Speaker,3,4915,0,0.0,40,14785.0,Net Banking,Delivered
+ORD00792,2025-04-25,CUST0258,Delhi,Marketplace,Books,Business Book,1,705,0,0.0,0,705.0,Credit Card,Delivered
+ORD00793,2025-08-19,CUST0201,Chennai,Mobile App,Beauty,Face Serum,1,1486,10,148.6,0,1337.4,Cash on Delivery,Delivered
+ORD00794,2025-08-29,CUST0331,Kolkata,Marketplace,Beauty,Face Serum,1,753,25,188.25,60,624.75,Cash on Delivery,Delivered
+ORD00795,2025-01-28,CUST0154,Kolkata,Mobile App,Home & Kitchen,Water Bottle,2,2591,0,0.0,60,5242.0,Debit Card,Delivered
+ORD00796,2025-09-24,CUST0157,Mumbai,Mobile App,Fashion,Handbag,1,3318,20,663.6,100,2754.4,Debit Card,Delivered
+ORD00797,2025-10-10,CUST0120,Pune,Mobile App,Fashion,Handbag,2,1653,25,826.5,40,2519.5,UPI,Delivered
+ORD00798,2025-05-17,CUST0191,Chennai,Mobile App,Home & Kitchen,Water Bottle,2,2057,5,205.7,40,3948.3,Net Banking,Returned
+ORD00799,2025-10-29,CUST0184,Delhi,Website,Books,Fiction Novel,2,469,10,93.8,60,904.2,Debit Card,Delivered
+ORD00800,2025-06-20,CUST0069,Pune,Mobile App,Books,Fiction Novel,1,326,15,48.9,40,317.1,Credit Card,Delivered
+ORD00801,2025-10-06,CUST0059,Pune,Website,Beauty,Face Serum,1,1779,15,266.85,40,1552.15,Debit Card,Delivered
+ORD00802,2025-11-07,CUST0281,Mumbai,Website,Home & Kitchen,Water Bottle,2,3353,15,1005.9,40,5740.1,Net Banking,Delivered
+ORD00803,2025-02-07,CUST0196,Bengaluru,Website,Home & Kitchen,Mixer Grinder,1,3271,10,327.1,60,3003.9,Credit Card,Delivered
+ORD00804,2025-04-22,CUST0230,Hyderabad,Website,Fashion,Handbag,3,3509,25,2631.75,0,7895.25,UPI,Delivered
+ORD00805,2025-09-03,CUST0339,Chennai,Mobile App,Home & Kitchen,Mixer Grinder,2,2732,25,1366.0,80,4178.0,Cash on Delivery,Delivered
+ORD00806,2025-12-17,CUST0186,Kolkata,Website,Electronics,Bluetooth Speaker,2,10375,5,1037.5,0,19712.5,Net Banking,Returned
+ORD00807,2025-05-16,CUST0277,Jaipur,Marketplace,Home & Kitchen,Water Bottle,1,2891,20,578.2,40,2352.8,Cash on Delivery,Cancelled
+ORD00808,2025-10-27,CUST0038,Bengaluru,Marketplace,Electronics,Power Bank,1,10343,10,1034.3,60,9368.7,Cash on Delivery,Delivered
+ORD00809,2025-11-24,CUST0193,Chennai,Website,Fashion,Casual Shirt,1,2890,15,433.5,0,2456.5,Credit Card,Delivered
+ORD00810,2025-04-17,CUST0092,Hyderabad,Mobile App,Books,Fiction Novel,2,198,0,0.0,40,436.0,Cash on Delivery,Delivered
+ORD00811,2025-12-08,CUST0214,Pune,Website,Electronics,Wireless Earbuds,1,11017,25,2754.25,60,8322.75,Credit Card,Delivered
+ORD00812,2025-06-18,CUST0047,Bengaluru,Mobile App,Home & Kitchen,Water Bottle,1,2591,10,259.1,80,2411.9,Net Banking,Delivered
+ORD00813,2025-06-16,CUST0123,Mumbai,Marketplace,Fashion,Sneakers,1,1189,10,118.9,100,1170.1,Cash on Delivery,Delivered
+ORD00814,2025-07-25,CUST0258,Jaipur,Mobile App,Books,Cookbook,1,525,15,78.75,60,506.25,UPI,Delivered
+ORD00815,2025-04-02,CUST0339,Kolkata,Mobile App,Fashion,Sneakers,2,2008,0,0.0,60,4076.0,UPI,Delivered
+ORD00816,2025-11-12,CUST0258,Mumbai,Website,Fashion,Denim Jeans,2,2509,5,250.9,100,4867.1,Net Banking,Delivered
+ORD00817,2025-07-18,CUST0318,Jaipur,Mobile App,Books,Cookbook,2,215,10,43.0,0,387.0,Debit Card,Delivered
+ORD00818,2025-03-19,CUST0270,Pune,Marketplace,Home & Kitchen,Mixer Grinder,1,3860,15,579.0,100,3381.0,Cash on Delivery,Delivered
+ORD00819,2025-10-16,CUST0071,Delhi,Website,Electronics,Smart Watch,1,3960,15,594.0,60,3426.0,Credit Card,Delivered
+ORD00820,2025-12-28,CUST0264,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,2,5948,0,0.0,80,11976.0,Debit Card,Delivered
+ORD00821,2025-10-13,CUST0282,Chennai,Website,Beauty,Body Lotion,1,451,15,67.65,40,423.35,Debit Card,Delivered
+ORD00822,2025-11-22,CUST0154,Mumbai,Mobile App,Beauty,Body Lotion,3,1653,10,495.9,0,4463.1,UPI,Delivered
+ORD00823,2025-04-05,CUST0064,Chennai,Marketplace,Beauty,Hair Dryer,1,521,15,78.15,0,442.85,Debit Card,Delivered
+ORD00824,2025-05-09,CUST0245,Mumbai,Website,Home & Kitchen,Bedsheet Set,1,4202,5,210.1,60,4051.9,Cash on Delivery,Delivered
+ORD00825,2025-04-18,CUST0336,Pune,Mobile App,Electronics,Smart Watch,1,8027,0,0.0,40,8067.0,Cash on Delivery,Delivered
+ORD00826,2025-10-03,CUST0106,Mumbai,Website,Beauty,Hair Dryer,1,732,15,109.8,0,622.2,Debit Card,Returned
+ORD00827,2025-01-03,CUST0293,Chennai,Mobile App,Electronics,Power Bank,2,8404,0,0.0,0,16808.0,UPI,Delivered
+ORD00828,2025-08-10,CUST0214,Hyderabad,Website,Books,Business Book,2,1043,20,417.2,40,1708.8,Credit Card,Delivered
+ORD00829,2025-12-18,CUST0036,Kolkata,Mobile App,Books,Self Help Book,1,1104,10,110.4,60,1053.6,Credit Card,Delivered
+ORD00830,2025-02-27,CUST0018,Jaipur,Marketplace,Electronics,Power Bank,1,9908,10,990.8,40,8957.2,Cash on Delivery,Delivered
+ORD00831,2025-10-21,CUST0148,Jaipur,Mobile App,Beauty,Hair Dryer,1,1917,5,95.85,0,1821.15,Debit Card,Delivered
+ORD00832,2025-08-24,CUST0033,Delhi,Website,Fashion,Sneakers,2,588,20,235.2,40,980.8,Credit Card,Delivered
+ORD00833,2025-12-26,CUST0117,Chennai,Website,Fashion,Denim Jeans,2,3430,5,343.0,40,6557.0,Debit Card,Delivered
+ORD00834,2025-05-22,CUST0271,Jaipur,Marketplace,Beauty,Face Serum,3,1611,10,483.3,60,4409.7,Credit Card,Delivered
+ORD00835,2025-02-24,CUST0195,Jaipur,Mobile App,Fashion,Denim Jeans,1,2982,0,0.0,40,3022.0,Net Banking,Delivered
+ORD00836,2025-05-10,CUST0195,Bengaluru,Website,Books,Cookbook,2,638,25,319.0,100,1057.0,Debit Card,Cancelled
+ORD00837,2025-02-11,CUST0228,Mumbai,Website,Books,Self Help Book,1,646,20,129.2,40,556.8,Debit Card,Delivered
+ORD00838,2025-04-06,CUST0122,Jaipur,Marketplace,Books,Self Help Book,3,649,5,97.35,100,1949.65,Debit Card,Delivered
+ORD00839,2025-07-03,CUST0260,Kolkata,Website,Fashion,Sneakers,1,3236,5,161.8,60,3134.2,UPI,Delivered
+ORD00840,2025-03-24,CUST0295,Pune,Mobile App,Beauty,Hair Dryer,1,2009,20,401.8,60,1667.2,UPI,Delivered
+ORD00841,2025-05-28,CUST0186,Chennai,Marketplace,Home & Kitchen,Water Bottle,1,1410,15,211.5,40,1238.5,UPI,Delivered
+ORD00842,2025-09-09,CUST0341,Chennai,Mobile App,Beauty,Hair Dryer,1,1323,0,0.0,100,1423.0,UPI,Delivered
+ORD00843,2025-12-08,CUST0286,Jaipur,Mobile App,Electronics,Bluetooth Speaker,1,10490,15,1573.5,100,9016.5,Cash on Delivery,Delivered
+ORD00844,2025-12-01,CUST0160,Jaipur,Mobile App,Home & Kitchen,Cookware Set,1,1106,0,0.0,40,1146.0,Net Banking,Delivered
+ORD00845,2025-05-25,CUST0071,Delhi,Website,Home & Kitchen,Bedsheet Set,1,1705,5,85.25,40,1659.75,Net Banking,Delivered
+ORD00846,2025-03-24,CUST0218,Mumbai,Website,Electronics,Smart Watch,1,8944,10,894.4,40,8089.6,Cash on Delivery,Delivered
+ORD00847,2025-09-16,CUST0019,Hyderabad,Mobile App,Home & Kitchen,Water Bottle,1,5626,15,843.9,40,4822.1,UPI,Returned
+ORD00848,2025-07-25,CUST0006,Kolkata,Mobile App,Beauty,Face Serum,1,257,15,38.55,100,318.45,Debit Card,Delivered
+ORD00849,2025-10-27,CUST0013,Jaipur,Marketplace,Beauty,Hair Dryer,1,1155,0,0.0,40,1195.0,Net Banking,Delivered
+ORD00850,2025-03-17,CUST0186,Pune,Marketplace,Beauty,Hair Dryer,1,270,15,40.5,80,309.5,Credit Card,Delivered
+ORD00851,2025-01-10,CUST0087,Mumbai,Website,Fashion,Sneakers,3,547,20,328.2,60,1372.8,Cash on Delivery,Delivered
+ORD00852,2025-05-29,CUST0272,Hyderabad,Mobile App,Beauty,Face Serum,2,1445,20,578.0,80,2392.0,Credit Card,Delivered
+ORD00853,2025-04-12,CUST0086,Pune,Website,Home & Kitchen,Mixer Grinder,3,5404,0,0.0,40,16252.0,Net Banking,Delivered
+ORD00854,2025-04-28,CUST0144,Chennai,Website,Home & Kitchen,Bedsheet Set,2,3381,10,676.2,60,6145.8,Debit Card,Delivered
+ORD00855,2025-04-18,CUST0304,Hyderabad,Mobile App,Home & Kitchen,Water Bottle,1,666,15,99.9,60,626.1,UPI,Delivered
+ORD00856,2025-04-01,CUST0349,Kolkata,Marketplace,Home & Kitchen,Mixer Grinder,1,4681,20,936.2,100,3844.8,Net Banking,Delivered
+ORD00857,2025-08-11,CUST0259,Delhi,Mobile App,Electronics,Bluetooth Speaker,1,1362,0,0.0,40,1402.0,Credit Card,Delivered
+ORD00858,2025-04-01,CUST0177,Delhi,Website,Books,Cookbook,1,976,10,97.6,40,918.4,Debit Card,Delivered
+ORD00859,2025-05-17,CUST0028,Jaipur,Mobile App,Electronics,Wireless Earbuds,1,8134,0,0.0,60,8194.0,Debit Card,Delivered
+ORD00860,2025-07-28,CUST0248,Kolkata,Website,Fashion,Casual Shirt,1,2493,25,623.25,100,1969.75,Net Banking,Delivered
+ORD00861,2025-12-01,CUST0036,Kolkata,Website,Fashion,Casual Shirt,1,3074,10,307.4,40,2806.6,Net Banking,Delivered
+ORD00862,2025-10-18,CUST0207,Hyderabad,Marketplace,Books,Fiction Novel,1,426,20,85.2,40,380.8,Credit Card,Delivered
+ORD00863,2025-05-30,CUST0053,Chennai,Mobile App,Electronics,Power Bank,3,1400,10,420.0,60,3840.0,Net Banking,Delivered
+ORD00864,2025-07-11,CUST0142,Hyderabad,Website,Electronics,Power Bank,1,3628,10,362.8,0,3265.2,UPI,Delivered
+ORD00865,2025-11-04,CUST0053,Bengaluru,Marketplace,Beauty,Face Serum,2,532,20,212.8,60,911.2,Credit Card,Delivered
+ORD00866,2025-11-13,CUST0145,Hyderabad,Mobile App,Electronics,Power Bank,1,9124,20,1824.8,0,7299.2,Credit Card,Delivered
+ORD00867,2025-09-25,CUST0030,Delhi,Website,Beauty,Hair Dryer,3,1348,10,404.4,0,3639.6,Net Banking,Delivered
+ORD00868,2025-11-10,CUST0247,Mumbai,Mobile App,Electronics,Power Bank,1,11030,20,2206.0,80,8904.0,Debit Card,Delivered
+ORD00869,2025-10-25,CUST0293,Mumbai,Website,Electronics,Bluetooth Speaker,1,6281,0,0.0,60,6341.0,Cash on Delivery,Delivered
+ORD00870,2025-08-04,CUST0317,Hyderabad,Mobile App,Beauty,Face Serum,2,2059,15,617.7,40,3540.3,Credit Card,Delivered
+ORD00871,2025-04-19,CUST0040,Delhi,Marketplace,Electronics,Bluetooth Speaker,4,3769,15,2261.4,40,12854.6,Credit Card,Delivered
+ORD00872,2025-08-18,CUST0024,Pune,Website,Electronics,Bluetooth Speaker,1,6080,5,304.0,80,5856.0,UPI,Delivered
+ORD00873,2025-11-04,CUST0262,Mumbai,Website,Home & Kitchen,Mixer Grinder,1,2606,5,130.3,100,2575.7,UPI,Delivered
+ORD00874,2025-12-01,CUST0319,Mumbai,Website,Home & Kitchen,Mixer Grinder,1,1026,25,256.5,60,829.5,Net Banking,Delivered
+ORD00875,2025-09-05,CUST0323,Kolkata,Marketplace,Electronics,Wireless Earbuds,1,2302,15,345.3,40,1996.7,Net Banking,Delivered
+ORD00876,2025-03-18,CUST0223,Delhi,Website,Fashion,Casual Shirt,1,3357,0,0.0,40,3397.0,Cash on Delivery,Delivered
+ORD00877,2025-04-26,CUST0220,Chennai,Marketplace,Fashion,Denim Jeans,2,516,0,0.0,80,1112.0,Cash on Delivery,Delivered
+ORD00878,2025-11-27,CUST0056,Kolkata,Marketplace,Electronics,Wireless Earbuds,4,9047,5,1809.4,60,34438.6,Credit Card,Delivered
+ORD00879,2025-01-30,CUST0307,Delhi,Website,Fashion,Casual Shirt,3,550,0,0.0,40,1690.0,Net Banking,Delivered
+ORD00880,2025-10-06,CUST0171,Kolkata,Mobile App,Books,Cookbook,1,852,10,85.2,60,826.8,Debit Card,Delivered
+ORD00881,2025-11-02,CUST0193,Mumbai,Mobile App,Electronics,Bluetooth Speaker,1,984,10,98.4,80,965.6,Debit Card,Delivered
+ORD00882,2025-04-18,CUST0242,Kolkata,Mobile App,Home & Kitchen,Mixer Grinder,1,2264,0,0.0,40,2304.0,Credit Card,Delivered
+ORD00883,2025-04-13,CUST0120,Kolkata,Mobile App,Electronics,Smart Watch,1,4412,25,1103.0,60,3369.0,Net Banking,Delivered
+ORD00884,2025-12-17,CUST0006,Hyderabad,Website,Beauty,Face Serum,1,1422,5,71.1,0,1350.9,Credit Card,Delivered
+ORD00885,2025-10-18,CUST0250,Delhi,Marketplace,Fashion,Handbag,3,1390,5,208.5,0,3961.5,Cash on Delivery,Delivered
+ORD00886,2025-10-19,CUST0091,Jaipur,Mobile App,Fashion,Sneakers,1,2798,0,0.0,40,2838.0,Net Banking,Cancelled
+ORD00887,2025-07-02,CUST0016,Kolkata,Marketplace,Fashion,Casual Shirt,2,915,0,0.0,0,1830.0,Debit Card,Delivered
+ORD00888,2025-07-09,CUST0217,Jaipur,Website,Beauty,Body Lotion,2,1422,20,568.8,0,2275.2,Credit Card,Delivered
+ORD00889,2025-01-18,CUST0136,Mumbai,Website,Fashion,Casual Shirt,1,4454,5,222.7,40,4271.3,Debit Card,Delivered
+ORD00890,2025-07-03,CUST0191,Bengaluru,Marketplace,Electronics,Wireless Earbuds,1,5271,25,1317.75,80,4033.25,Credit Card,Delivered
+ORD00891,2025-02-19,CUST0285,Kolkata,Website,Fashion,Denim Jeans,2,1736,25,868.0,80,2684.0,Debit Card,Delivered
+ORD00892,2025-02-20,CUST0052,Delhi,Mobile App,Fashion,Denim Jeans,1,3210,15,481.5,40,2768.5,Net Banking,Delivered
+ORD00893,2025-05-05,CUST0009,Pune,Website,Books,Self Help Book,1,516,10,51.6,40,504.4,Net Banking,Delivered
+ORD00894,2025-05-17,CUST0029,Kolkata,Website,Electronics,Power Bank,2,5497,15,1649.1,100,9444.9,Debit Card,Returned
+ORD00895,2025-11-08,CUST0097,Mumbai,Website,Home & Kitchen,Water Bottle,1,1922,10,192.2,100,1829.8,Debit Card,Delivered
+ORD00896,2025-07-23,CUST0282,Mumbai,Marketplace,Home & Kitchen,Cookware Set,1,866,10,86.6,80,859.4,Debit Card,Delivered
+ORD00897,2025-06-30,CUST0213,Chennai,Marketplace,Electronics,Wireless Earbuds,1,9904,0,0.0,60,9964.0,Debit Card,Delivered
+ORD00898,2025-09-14,CUST0168,Delhi,Website,Home & Kitchen,Mixer Grinder,2,3306,10,661.2,40,5990.8,Credit Card,Delivered
+ORD00899,2025-05-26,CUST0310,Kolkata,Website,Books,Business Book,1,1044,5,52.2,60,1051.8,Credit Card,Delivered
+ORD00900,2025-12-03,CUST0325,Jaipur,Website,Home & Kitchen,Bedsheet Set,2,3278,0,0.0,0,6556.0,Credit Card,Delivered
+ORD00901,2025-08-17,CUST0152,Hyderabad,Marketplace,Books,Fiction Novel,1,932,15,139.8,60,852.2,Cash on Delivery,Delivered
+ORD00902,2025-07-15,CUST0145,Delhi,Website,Electronics,Wireless Earbuds,2,11596,0,0.0,40,23232.0,Net Banking,Returned
+ORD00903,2025-06-29,CUST0264,Kolkata,Mobile App,Electronics,Bluetooth Speaker,1,11423,25,2855.75,0,8567.25,UPI,Delivered
+ORD00904,2025-08-26,CUST0022,Kolkata,Website,Beauty,Body Lotion,1,432,15,64.8,0,367.2,Credit Card,Delivered
+ORD00905,2025-09-21,CUST0074,Jaipur,Mobile App,Books,Fiction Novel,1,1012,20,202.4,40,849.6,UPI,Returned
+ORD00906,2025-03-23,CUST0013,Jaipur,Mobile App,Electronics,Power Bank,1,3905,25,976.25,100,3028.75,Cash on Delivery,Delivered
+ORD00907,2025-08-04,CUST0279,Chennai,Mobile App,Fashion,Casual Shirt,3,849,25,636.75,60,1970.25,Credit Card,Returned
+ORD00908,2025-07-05,CUST0169,Hyderabad,Website,Fashion,Casual Shirt,1,3195,10,319.5,80,2955.5,Cash on Delivery,Delivered
+ORD00909,2025-07-11,CUST0153,Kolkata,Mobile App,Beauty,Hair Dryer,3,2075,15,933.75,0,5291.25,Net Banking,Delivered
+ORD00910,2025-03-17,CUST0308,Pune,Website,Electronics,Power Bank,1,8130,15,1219.5,80,6990.5,Cash on Delivery,Delivered
+ORD00911,2025-12-24,CUST0087,Chennai,Website,Beauty,Face Serum,3,2104,0,0.0,60,6372.0,Cash on Delivery,Delivered
+ORD00912,2025-01-07,CUST0269,Pune,Mobile App,Beauty,Hair Dryer,1,284,10,28.4,0,255.6,Net Banking,Delivered
+ORD00913,2025-04-13,CUST0187,Chennai,Website,Fashion,Handbag,3,3429,20,2057.4,100,8329.6,Net Banking,Delivered
+ORD00914,2025-12-13,CUST0325,Chennai,Website,Home & Kitchen,Water Bottle,1,4463,15,669.45,40,3833.55,UPI,Delivered
+ORD00915,2025-04-05,CUST0025,Hyderabad,Marketplace,Home & Kitchen,Cookware Set,1,476,0,0.0,60,536.0,UPI,Delivered
+ORD00916,2025-03-02,CUST0259,Chennai,Mobile App,Fashion,Casual Shirt,2,1676,10,335.2,40,3056.8,Cash on Delivery,Cancelled
+ORD00917,2025-01-22,CUST0156,Pune,Marketplace,Electronics,Wireless Earbuds,2,1329,25,664.5,60,2053.5,Debit Card,Delivered
+ORD00918,2025-07-26,CUST0154,Mumbai,Marketplace,Beauty,Hair Dryer,1,1260,25,315.0,40,985.0,UPI,Delivered
+ORD00919,2025-05-14,CUST0259,Pune,Mobile App,Electronics,Bluetooth Speaker,3,11337,15,5101.65,40,28949.35,Debit Card,Delivered
+ORD00920,2025-10-17,CUST0032,Chennai,Mobile App,Fashion,Casual Shirt,1,1403,10,140.3,0,1262.7,Debit Card,Delivered
+ORD00921,2025-11-19,CUST0190,Mumbai,Mobile App,Beauty,Body Lotion,2,1347,0,0.0,60,2754.0,Debit Card,Delivered
+ORD00922,2025-01-03,CUST0210,Jaipur,Marketplace,Electronics,Bluetooth Speaker,1,2261,0,0.0,60,2321.0,UPI,Returned
+ORD00923,2025-12-26,CUST0329,Chennai,Mobile App,Electronics,Smart Watch,1,10350,15,1552.5,60,8857.5,Credit Card,Delivered
+ORD00924,2025-10-29,CUST0045,Delhi,Mobile App,Home & Kitchen,Bedsheet Set,1,2439,10,243.9,60,2255.1,Debit Card,Delivered
+ORD00925,2025-01-18,CUST0188,Mumbai,Marketplace,Beauty,Sunscreen,2,2058,0,0.0,40,4156.0,Credit Card,Delivered
+ORD00926,2025-06-27,CUST0301,Mumbai,Mobile App,Beauty,Body Lotion,2,349,15,104.7,80,673.3,Debit Card,Delivered
+ORD00927,2025-03-24,CUST0181,Jaipur,Mobile App,Beauty,Body Lotion,1,1105,20,221.0,40,924.0,Credit Card,Delivered
+ORD00928,2025-05-20,CUST0082,Mumbai,Website,Fashion,Sneakers,1,1402,0,0.0,60,1462.0,UPI,Delivered
+ORD00929,2025-09-03,CUST0283,Jaipur,Website,Electronics,Power Bank,1,4300,20,860.0,0,3440.0,Credit Card,Delivered
+ORD00930,2025-07-27,CUST0246,Chennai,Mobile App,Fashion,Sneakers,1,530,5,26.5,60,563.5,Credit Card,Delivered
+ORD00931,2025-05-09,CUST0085,Pune,Mobile App,Beauty,Sunscreen,1,2213,5,110.65,60,2162.35,Net Banking,Delivered
+ORD00932,2025-01-04,CUST0328,Jaipur,Marketplace,Electronics,Bluetooth Speaker,3,3890,0,0.0,100,11770.0,Net Banking,Delivered
+ORD00933,2025-03-04,CUST0307,Hyderabad,Mobile App,Home & Kitchen,Cookware Set,1,5152,20,1030.4,100,4221.6,Credit Card,Returned
+ORD00934,2025-03-20,CUST0345,Pune,Website,Books,Business Book,1,692,10,69.2,40,662.8,Debit Card,Delivered
+ORD00935,2025-12-11,CUST0349,Bengaluru,Marketplace,Fashion,Denim Jeans,1,3816,25,954.0,0,2862.0,Net Banking,Delivered
+ORD00936,2025-08-20,CUST0313,Bengaluru,Mobile App,Books,Fiction Novel,3,1003,0,0.0,0,3009.0,Net Banking,Delivered
+ORD00937,2025-03-15,CUST0227,Kolkata,Mobile App,Beauty,Body Lotion,1,677,25,169.25,40,547.75,Net Banking,Delivered
+ORD00938,2025-09-01,CUST0107,Pune,Mobile App,Electronics,Smart Watch,2,2540,0,0.0,100,5180.0,UPI,Delivered
+ORD00939,2025-09-17,CUST0192,Mumbai,Mobile App,Home & Kitchen,Cookware Set,1,5562,5,278.1,40,5323.9,Debit Card,Cancelled
+ORD00940,2025-06-01,CUST0347,Jaipur,Website,Fashion,Casual Shirt,4,4359,10,1743.6,100,15792.4,Debit Card,Delivered
+ORD00941,2025-01-30,CUST0126,Chennai,Mobile App,Books,Self Help Book,1,969,15,145.35,40,863.65,Net Banking,Delivered
+ORD00942,2025-11-16,CUST0094,Bengaluru,Website,Electronics,Wireless Earbuds,3,8973,10,2691.9,0,24227.1,Credit Card,Delivered
+ORD00943,2025-01-19,CUST0031,Chennai,Mobile App,Electronics,Wireless Earbuds,4,8807,0,0.0,60,35288.0,Net Banking,Delivered
+ORD00944,2025-08-30,CUST0139,Delhi,Website,Books,Self Help Book,1,399,0,0.0,0,399.0,UPI,Delivered
+ORD00945,2025-09-09,CUST0015,Mumbai,Marketplace,Home & Kitchen,Cookware Set,1,1029,5,51.45,0,977.55,UPI,Delivered
+ORD00946,2025-07-17,CUST0277,Jaipur,Website,Beauty,Hair Dryer,1,1193,20,238.6,80,1034.4,Credit Card,Delivered
+ORD00947,2025-08-06,CUST0051,Bengaluru,Website,Home & Kitchen,Bedsheet Set,1,5548,25,1387.0,40,4201.0,Credit Card,Delivered
+ORD00948,2025-11-11,CUST0242,Mumbai,Marketplace,Beauty,Face Serum,1,297,10,29.7,60,327.3,Cash on Delivery,Delivered
+ORD00949,2025-11-03,CUST0299,Mumbai,Mobile App,Home & Kitchen,Water Bottle,4,3710,25,3710.0,0,11130.0,UPI,Delivered
+ORD00950,2025-09-24,CUST0280,Jaipur,Website,Home & Kitchen,Mixer Grinder,1,614,10,61.4,40,592.6,Net Banking,Cancelled
+ORD00951,2025-10-06,CUST0269,Delhi,Mobile App,Home & Kitchen,Water Bottle,1,4115,0,0.0,80,4195.0,UPI,Delivered
+ORD00952,2025-06-27,CUST0096,Bengaluru,Website,Home & Kitchen,Cookware Set,1,3821,10,382.1,60,3498.9,UPI,Delivered
+ORD00953,2025-07-17,CUST0282,Pune,Website,Fashion,Handbag,4,4116,15,2469.6,40,14034.4,Cash on Delivery,Delivered
+ORD00954,2025-07-11,CUST0207,Mumbai,Mobile App,Fashion,Sneakers,2,1185,0,0.0,40,2410.0,Credit Card,Delivered
+ORD00955,2025-07-09,CUST0290,Mumbai,Website,Electronics,Power Bank,1,11865,5,593.25,60,11331.75,Cash on Delivery,Returned
+ORD00956,2025-12-16,CUST0166,Chennai,Website,Home & Kitchen,Mixer Grinder,2,3858,15,1157.4,40,6598.6,Credit Card,Delivered
+ORD00957,2025-11-13,CUST0111,Pune,Mobile App,Books,Business Book,1,264,5,13.2,60,310.8,Net Banking,Delivered
+ORD00958,2025-06-22,CUST0330,Bengaluru,Website,Books,Cookbook,1,234,5,11.7,100,322.3,Net Banking,Delivered
+ORD00959,2025-12-16,CUST0282,Chennai,Mobile App,Electronics,Power Bank,2,6154,25,3077.0,0,9231.0,Net Banking,Delivered
+ORD00960,2025-02-23,CUST0170,Bengaluru,Mobile App,Home & Kitchen,Cookware Set,2,2752,15,825.6,60,4738.4,Net Banking,Cancelled
+ORD00961,2025-07-01,CUST0143,Pune,Website,Home & Kitchen,Bedsheet Set,1,4782,15,717.3,80,4144.7,UPI,Delivered
+ORD00962,2025-05-17,CUST0255,Hyderabad,Marketplace,Fashion,Denim Jeans,1,2204,0,0.0,80,2284.0,Debit Card,Delivered
+ORD00963,2025-03-23,CUST0057,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,2,2248,5,224.8,0,4271.2,Cash on Delivery,Delivered
+ORD00964,2025-01-27,CUST0043,Bengaluru,Website,Fashion,Handbag,1,2456,20,491.2,80,2044.8,UPI,Delivered
+ORD00965,2025-05-28,CUST0184,Bengaluru,Mobile App,Books,Cookbook,1,623,15,93.45,80,609.55,Cash on Delivery,Delivered
+ORD00966,2025-10-26,CUST0236,Chennai,Website,Fashion,Casual Shirt,1,1122,10,112.2,40,1049.8,UPI,Delivered
+ORD00967,2025-11-16,CUST0160,Hyderabad,Website,Fashion,Casual Shirt,1,4375,5,218.75,40,4196.25,Net Banking,Delivered
+ORD00968,2025-05-30,CUST0189,Bengaluru,Mobile App,Fashion,Handbag,2,3182,10,636.4,60,5787.6,Credit Card,Delivered
+ORD00969,2025-09-02,CUST0250,Pune,Mobile App,Electronics,Smart Watch,1,11380,0,0.0,80,11460.0,Net Banking,Delivered
+ORD00970,2025-08-18,CUST0252,Delhi,Mobile App,Fashion,Sneakers,2,4138,15,1241.4,0,7034.6,Cash on Delivery,Delivered
+ORD00971,2025-01-18,CUST0043,Mumbai,Mobile App,Electronics,Power Bank,1,9111,15,1366.65,60,7804.35,Debit Card,Delivered
+ORD00972,2025-12-12,CUST0204,Delhi,Mobile App,Fashion,Sneakers,1,814,0,0.0,60,874.0,Net Banking,Cancelled
+ORD00973,2025-01-24,CUST0105,Bengaluru,Marketplace,Books,Business Book,1,1135,5,56.75,0,1078.25,Debit Card,Delivered
+ORD00974,2025-02-11,CUST0350,Jaipur,Website,Home & Kitchen,Water Bottle,1,5682,0,0.0,80,5762.0,Cash on Delivery,Delivered
+ORD00975,2025-08-14,CUST0257,Chennai,Mobile App,Electronics,Bluetooth Speaker,2,7518,5,751.8,80,14364.2,Net Banking,Delivered
+ORD00976,2025-03-12,CUST0273,Bengaluru,Mobile App,Home & Kitchen,Cookware Set,1,3423,5,171.15,40,3291.85,Debit Card,Delivered
+ORD00977,2025-01-21,CUST0257,Kolkata,Mobile App,Electronics,Smart Watch,3,5458,0,0.0,40,16414.0,Debit Card,Delivered
+ORD00978,2025-07-18,CUST0314,Delhi,Mobile App,Fashion,Sneakers,4,1876,20,1500.8,40,6043.2,UPI,Delivered
+ORD00979,2025-01-31,CUST0164,Delhi,Mobile App,Electronics,Power Bank,1,7059,5,352.95,60,6766.05,Debit Card,Delivered
+ORD00980,2025-02-10,CUST0172,Pune,Mobile App,Beauty,Hair Dryer,1,1296,0,0.0,60,1356.0,Credit Card,Delivered
+ORD00981,2025-11-19,CUST0206,Mumbai,Marketplace,Home & Kitchen,Bedsheet Set,1,2977,5,148.85,60,2888.15,Net Banking,Delivered
+ORD00982,2025-06-08,CUST0274,Hyderabad,Mobile App,Beauty,Hair Dryer,3,1345,25,1008.75,0,3026.25,UPI,Delivered
+ORD00983,2025-05-26,CUST0061,Jaipur,Marketplace,Home & Kitchen,Mixer Grinder,1,1681,10,168.1,40,1552.9,Credit Card,Delivered
+ORD00984,2025-06-10,CUST0346,Hyderabad,Marketplace,Home & Kitchen,Cookware Set,1,4642,0,0.0,60,4702.0,Net Banking,Delivered
+ORD00985,2025-09-30,CUST0314,Kolkata,Website,Home & Kitchen,Water Bottle,1,5747,10,574.7,40,5212.3,Credit Card,Returned
+ORD00986,2025-10-20,CUST0015,Kolkata,Marketplace,Beauty,Hair Dryer,1,1653,20,330.6,0,1322.4,Credit Card,Delivered
+ORD00987,2025-05-17,CUST0138,Jaipur,Website,Beauty,Face Serum,3,961,5,144.15,60,2798.85,Credit Card,Delivered
+ORD00988,2025-11-04,CUST0046,Bengaluru,Website,Fashion,Handbag,1,4382,20,876.4,40,3545.6,Debit Card,Delivered
+ORD00989,2025-08-08,CUST0185,Kolkata,Mobile App,Home & Kitchen,Bedsheet Set,2,2525,15,757.5,60,4352.5,UPI,Delivered
+ORD00990,2025-08-29,CUST0251,Kolkata,Mobile App,Fashion,Casual Shirt,2,2059,0,0.0,40,4158.0,UPI,Cancelled
+ORD00991,2025-09-14,CUST0022,Chennai,Marketplace,Fashion,Casual Shirt,1,3302,10,330.2,0,2971.8,Cash on Delivery,Delivered
+ORD00992,2025-11-06,CUST0251,Jaipur,Marketplace,Beauty,Sunscreen,1,1047,0,0.0,60,1107.0,Cash on Delivery,Cancelled
+ORD00993,2025-02-03,CUST0019,Jaipur,Website,Electronics,Power Bank,1,6533,0,0.0,40,6573.0,Cash on Delivery,Delivered
+ORD00994,2025-06-25,CUST0143,Jaipur,Mobile App,Electronics,Bluetooth Speaker,1,3887,15,583.05,60,3363.95,Cash on Delivery,Delivered
+ORD00995,2025-05-26,CUST0107,Kolkata,Mobile App,Electronics,Wireless Earbuds,2,5070,10,1014.0,80,9206.0,Credit Card,Delivered
+ORD00996,2025-12-21,CUST0112,Chennai,Mobile App,Fashion,Sneakers,1,3332,5,166.6,40,3205.4,UPI,Delivered
+ORD00997,2025-06-19,CUST0128,Pune,Website,Home & Kitchen,Mixer Grinder,3,1200,0,0.0,80,3680.0,Net Banking,Delivered
+ORD00998,2025-10-31,CUST0282,Kolkata,Website,Books,Fiction Novel,1,814,20,162.8,40,691.2,UPI,Delivered
+ORD00999,2025-08-16,CUST0287,Kolkata,Marketplace,Home & Kitchen,Water Bottle,1,3324,20,664.8,100,2759.2,Credit Card,Delivered
+ORD01000,2025-02-19,CUST0093,Hyderabad,Mobile App,Fashion,Handbag,1,1677,20,335.4,40,1381.6,UPI,Delivered
+ORD01001,2025-01-24,CUST0068,Mumbai,Website,Fashion,Denim Jeans,1,1596,0,0.0,0,1596.0,Net Banking,Delivered
+ORD01002,2025-05-11,CUST0238,Jaipur,Mobile App,Beauty,Sunscreen,2,2086,0,0.0,0,4172.0,Credit Card,Delivered
+ORD01003,2025-11-25,CUST0047,Delhi,Mobile App,Fashion,Denim Jeans,2,4082,0,0.0,0,8164.0,Cash on Delivery,Delivered
+ORD01004,2025-03-09,CUST0107,Chennai,Mobile App,Home & Kitchen,Water Bottle,3,3443,5,516.45,60,9872.55,Net Banking,Delivered
+ORD01005,2025-11-20,CUST0172,Chennai,Mobile App,Fashion,Sneakers,2,911,15,273.3,100,1648.7,Credit Card,Delivered
+ORD01006,2025-11-10,CUST0241,Chennai,Marketplace,Fashion,Sneakers,1,3795,10,379.5,60,3475.5,Credit Card,Cancelled
+ORD01007,2025-06-06,CUST0310,Chennai,Mobile App,Electronics,Smart Watch,2,1177,15,353.1,80,2080.9,Net Banking,Returned
+ORD01008,2025-05-22,CUST0235,Bengaluru,Mobile App,Electronics,Smart Watch,1,2476,5,123.8,40,2392.2,Cash on Delivery,Delivered
+ORD01009,2025-11-23,CUST0218,Kolkata,Marketplace,Electronics,Power Bank,4,7069,0,0.0,40,28316.0,Cash on Delivery,Delivered
+ORD01010,2025-10-24,CUST0006,Mumbai,Mobile App,Home & Kitchen,Bedsheet Set,2,1591,10,318.2,0,2863.8,Cash on Delivery,Delivered
+ORD01011,2025-11-05,CUST0298,Mumbai,Mobile App,Electronics,Smart Watch,3,3155,5,473.25,80,9071.75,Debit Card,Delivered
+ORD01012,2025-01-17,CUST0066,Jaipur,Website,Books,Business Book,1,880,0,0.0,0,880.0,Net Banking,Delivered
+ORD01013,2025-08-18,CUST0265,Jaipur,Mobile App,Home & Kitchen,Water Bottle,1,3094,20,618.8,80,2555.2,Debit Card,Delivered
+ORD01014,2025-02-01,CUST0303,Jaipur,Mobile App,Beauty,Hair Dryer,1,1063,10,106.3,60,1016.7,Debit Card,Delivered
+ORD01015,2025-05-28,CUST0078,Chennai,Marketplace,Home & Kitchen,Cookware Set,1,2257,5,112.85,40,2184.15,Net Banking,Delivered
+ORD01016,2025-11-07,CUST0120,Jaipur,Website,Fashion,Sneakers,1,1143,0,0.0,60,1203.0,Credit Card,Delivered
+ORD01017,2025-11-14,CUST0213,Chennai,Mobile App,Electronics,Smart Watch,3,5994,0,0.0,40,18022.0,Net Banking,Delivered
+ORD01018,2025-02-11,CUST0297,Bengaluru,Mobile App,Home & Kitchen,Bedsheet Set,1,1460,15,219.0,60,1301.0,Net Banking,Delivered
+ORD01019,2025-07-12,CUST0122,Chennai,Marketplace,Fashion,Sneakers,1,4325,5,216.25,60,4168.75,Net Banking,Cancelled
+ORD01020,2025-01-19,CUST0049,Jaipur,Mobile App,Fashion,Sneakers,2,1591,10,318.2,40,2903.8,Credit Card,Delivered
+ORD01021,2025-04-24,CUST0028,Mumbai,Mobile App,Beauty,Body Lotion,1,1022,15,153.3,60,928.7,Cash on Delivery,Cancelled
+ORD01022,2025-12-27,CUST0274,Delhi,Mobile App,Home & Kitchen,Cookware Set,2,3800,10,760.0,80,6920.0,UPI,Cancelled
+ORD01023,2025-01-17,CUST0141,Hyderabad,Marketplace,Books,Business Book,3,1053,0,0.0,40,3199.0,Credit Card,Delivered
+ORD01024,2025-01-12,CUST0335,Kolkata,Mobile App,Electronics,Smart Watch,1,5506,15,825.9,40,4720.1,Cash on Delivery,Delivered
+ORD01025,2025-08-26,CUST0164,Chennai,Mobile App,Fashion,Denim Jeans,1,1760,20,352.0,0,1408.0,Net Banking,Cancelled
+ORD01026,2025-08-07,CUST0266,Chennai,Website,Fashion,Casual Shirt,1,1385,20,277.0,60,1168.0,Credit Card,Delivered
+ORD01027,2025-07-09,CUST0073,Chennai,Mobile App,Fashion,Sneakers,1,2071,0,0.0,40,2111.0,Credit Card,Delivered
+ORD01028,2025-08-19,CUST0028,Hyderabad,Marketplace,Fashion,Sneakers,1,3812,15,571.8,60,3300.2,Net Banking,Delivered
+ORD01029,2025-01-17,CUST0226,Hyderabad,Marketplace,Beauty,Hair Dryer,1,1143,15,171.45,40,1011.55,UPI,Delivered
+ORD01030,2025-11-18,CUST0067,Pune,Mobile App,Home & Kitchen,Water Bottle,1,1091,20,218.2,60,932.8,Debit Card,Delivered
+ORD01031,2025-03-12,CUST0229,Mumbai,Website,Electronics,Power Bank,1,8345,0,0.0,40,8385.0,Net Banking,Delivered
+ORD01032,2025-12-26,CUST0324,Jaipur,Website,Electronics,Wireless Earbuds,3,6413,0,0.0,60,19299.0,Net Banking,Delivered
+ORD01033,2025-08-10,CUST0217,Kolkata,Website,Books,Cookbook,1,270,15,40.5,60,289.5,Debit Card,Returned
+ORD01034,2025-08-16,CUST0064,Hyderabad,Website,Books,Cookbook,1,636,15,95.4,0,540.6,Net Banking,Delivered
+ORD01035,2025-08-19,CUST0306,Mumbai,Mobile App,Electronics,Bluetooth Speaker,1,4578,5,228.9,40,4389.1,Credit Card,Delivered
+ORD01036,2025-08-17,CUST0145,Hyderabad,Marketplace,Books,Business Book,1,198,20,39.6,40,198.4,UPI,Delivered
+ORD01037,2025-04-27,CUST0154,Hyderabad,Mobile App,Electronics,Power Bank,2,10583,10,2116.6,60,19109.4,UPI,Delivered
+ORD01038,2025-09-09,CUST0180,Jaipur,Marketplace,Fashion,Denim Jeans,3,1986,5,297.9,40,5700.1,Credit Card,Delivered
+ORD01039,2025-12-09,CUST0193,Delhi,Website,Books,Fiction Novel,1,351,20,70.2,100,380.8,Debit Card,Delivered
+ORD01040,2025-10-18,CUST0169,Bengaluru,Mobile App,Fashion,Sneakers,3,3088,10,926.4,0,8337.6,Net Banking,Delivered
+ORD01041,2025-08-21,CUST0123,Mumbai,Marketplace,Books,Cookbook,1,868,5,43.4,40,864.6,Credit Card,Delivered
+ORD01042,2025-12-17,CUST0196,Hyderabad,Mobile App,Fashion,Sneakers,1,3803,10,380.3,0,3422.7,Credit Card,Delivered
+ORD01043,2025-01-02,CUST0236,Jaipur,Mobile App,Electronics,Bluetooth Speaker,1,1546,10,154.6,60,1451.4,UPI,Delivered
+ORD01044,2025-11-10,CUST0304,Kolkata,Website,Fashion,Denim Jeans,3,4348,10,1304.4,60,11799.6,Debit Card,Delivered
+ORD01045,2025-07-18,CUST0137,Bengaluru,Marketplace,Electronics,Power Bank,2,8054,20,3221.6,80,12966.4,Credit Card,Returned
+ORD01046,2025-09-26,CUST0133,Mumbai,Website,Home & Kitchen,Bedsheet Set,2,1142,0,0.0,60,2344.0,Net Banking,Delivered
+ORD01047,2025-10-14,CUST0293,Kolkata,Mobile App,Fashion,Handbag,1,2781,25,695.25,40,2125.75,Debit Card,Delivered
+ORD01048,2025-08-26,CUST0303,Hyderabad,Website,Beauty,Hair Dryer,1,834,15,125.1,40,748.9,UPI,Delivered
+ORD01049,2025-10-28,CUST0100,Chennai,Marketplace,Electronics,Power Bank,1,3183,0,0.0,80,3263.0,Net Banking,Delivered
+ORD01050,2025-10-28,CUST0196,Bengaluru,Marketplace,Electronics,Smart Watch,1,10132,15,1519.8,60,8672.2,Credit Card,Delivered
+ORD01051,2025-04-08,CUST0230,Delhi,Website,Beauty,Hair Dryer,2,646,0,0.0,40,1332.0,Credit Card,Delivered
+ORD01052,2025-12-11,CUST0248,Mumbai,Mobile App,Fashion,Casual Shirt,1,3638,20,727.6,0,2910.4,Net Banking,Delivered
+ORD01053,2025-11-02,CUST0205,Delhi,Website,Electronics,Power Bank,1,7368,15,1105.2,80,6342.8,Cash on Delivery,Delivered
+ORD01054,2025-03-30,CUST0341,Bengaluru,Website,Home & Kitchen,Water Bottle,1,1469,5,73.45,0,1395.55,Cash on Delivery,Cancelled
+ORD01055,2025-09-12,CUST0268,Pune,Mobile App,Books,Self Help Book,3,1174,20,704.4,0,2817.6,Net Banking,Delivered
+ORD01056,2025-05-18,CUST0179,Chennai,Marketplace,Fashion,Sneakers,1,3537,5,176.85,40,3400.15,Cash on Delivery,Delivered
+ORD01057,2025-01-31,CUST0161,Kolkata,Mobile App,Books,Cookbook,1,297,20,59.4,0,237.6,UPI,Delivered
+ORD01058,2025-02-01,CUST0263,Bengaluru,Mobile App,Fashion,Handbag,3,999,10,299.7,40,2737.3,Net Banking,Delivered
+ORD01059,2025-10-16,CUST0168,Bengaluru,Mobile App,Fashion,Denim Jeans,2,2612,10,522.4,0,4701.6,Cash on Delivery,Delivered
+ORD01060,2025-07-24,CUST0086,Jaipur,Website,Fashion,Handbag,3,1670,20,1002.0,0,4008.0,UPI,Delivered
+ORD01061,2025-02-13,CUST0006,Hyderabad,Mobile App,Home & Kitchen,Mixer Grinder,1,5142,25,1285.5,40,3896.5,Net Banking,Delivered
+ORD01062,2025-01-25,CUST0208,Delhi,Website,Electronics,Wireless Earbuds,1,6277,5,313.85,60,6023.15,Debit Card,Delivered
+ORD01063,2025-09-15,CUST0153,Jaipur,Mobile App,Books,Self Help Book,1,912,10,91.2,40,860.8,Credit Card,Delivered
+ORD01064,2025-04-22,CUST0159,Jaipur,Website,Beauty,Sunscreen,1,1661,15,249.15,100,1511.85,Credit Card,Delivered
+ORD01065,2025-08-03,CUST0272,Delhi,Website,Electronics,Smart Watch,1,2160,15,324.0,0,1836.0,UPI,Delivered
+ORD01066,2025-01-01,CUST0269,Pune,Website,Electronics,Bluetooth Speaker,1,3871,0,0.0,40,3911.0,Net Banking,Delivered
+ORD01067,2025-05-06,CUST0041,Bengaluru,Mobile App,Fashion,Handbag,1,3266,15,489.9,100,2876.1,Net Banking,Delivered
+ORD01068,2025-03-10,CUST0220,Bengaluru,Mobile App,Home & Kitchen,Water Bottle,1,2252,20,450.4,80,1881.6,Credit Card,Delivered
+ORD01069,2025-07-19,CUST0031,Mumbai,Mobile App,Beauty,Hair Dryer,1,1368,5,68.4,0,1299.6,Debit Card,Delivered
+ORD01070,2025-03-31,CUST0345,Mumbai,Website,Electronics,Wireless Earbuds,1,8816,5,440.8,100,8475.2,Credit Card,Delivered
+ORD01071,2025-05-29,CUST0111,Mumbai,Website,Home & Kitchen,Water Bottle,1,2434,10,243.4,100,2290.6,UPI,Delivered
+ORD01072,2025-08-31,CUST0166,Hyderabad,Mobile App,Electronics,Smart Watch,1,5466,5,273.3,40,5232.7,Credit Card,Delivered
+ORD01073,2025-09-14,CUST0201,Hyderabad,Marketplace,Electronics,Bluetooth Speaker,1,3493,0,0.0,40,3533.0,Credit Card,Delivered
+ORD01074,2025-01-20,CUST0113,Kolkata,Mobile App,Fashion,Sneakers,1,1802,5,90.1,0,1711.9,UPI,Delivered
+ORD01075,2025-11-02,CUST0060,Chennai,Mobile App,Home & Kitchen,Mixer Grinder,1,2692,25,673.0,80,2099.0,Net Banking,Cancelled
+ORD01076,2025-11-02,CUST0209,Kolkata,Website,Books,Business Book,1,1138,5,56.9,100,1181.1,UPI,Delivered
+ORD01077,2025-08-18,CUST0077,Hyderabad,Website,Fashion,Denim Jeans,1,3495,15,524.25,40,3010.75,UPI,Delivered
+ORD01078,2025-09-22,CUST0078,Chennai,Mobile App,Beauty,Face Serum,1,1964,10,196.4,100,1867.6,Cash on Delivery,Delivered
+ORD01079,2025-01-28,CUST0149,Hyderabad,Website,Fashion,Denim Jeans,1,3858,0,0.0,80,3938.0,UPI,Delivered
+ORD01080,2025-01-23,CUST0218,Delhi,Website,Beauty,Sunscreen,1,1897,10,189.7,40,1747.3,Net Banking,Delivered
+ORD01081,2025-05-14,CUST0196,Mumbai,Mobile App,Beauty,Sunscreen,1,855,5,42.75,0,812.25,Net Banking,Delivered
+ORD01082,2025-03-14,CUST0271,Bengaluru,Mobile App,Home & Kitchen,Bedsheet Set,1,867,15,130.05,40,776.95,Debit Card,Delivered
+ORD01083,2025-03-10,CUST0056,Kolkata,Marketplace,Home & Kitchen,Mixer Grinder,2,4830,20,1932.0,0,7728.0,Debit Card,Returned
+ORD01084,2025-08-18,CUST0286,Mumbai,Mobile App,Electronics,Power Bank,1,4592,0,0.0,40,4632.0,Cash on Delivery,Delivered
+ORD01085,2025-10-16,CUST0097,Pune,Mobile App,Books,Business Book,2,817,0,0.0,0,1634.0,UPI,Delivered
+ORD01086,2025-11-07,CUST0338,Bengaluru,Website,Books,Self Help Book,2,545,5,54.5,60,1095.5,UPI,Delivered
+ORD01087,2025-05-03,CUST0055,Bengaluru,Mobile App,Fashion,Handbag,1,2146,10,214.6,60,1991.4,UPI,Delivered
+ORD01088,2025-05-17,CUST0339,Mumbai,Marketplace,Home & Kitchen,Mixer Grinder,1,3264,5,163.2,40,3140.8,Credit Card,Delivered
+ORD01089,2025-01-19,CUST0062,Kolkata,Mobile App,Books,Self Help Book,2,379,0,0.0,0,758.0,Cash on Delivery,Delivered
+ORD01090,2025-07-18,CUST0343,Jaipur,Mobile App,Beauty,Face Serum,1,1773,25,443.25,0,1329.75,Cash on Delivery,Delivered
+ORD01091,2025-09-25,CUST0327,Delhi,Website,Electronics,Bluetooth Speaker,3,7574,10,2272.2,40,20489.8,Debit Card,Delivered
+ORD01092,2025-05-21,CUST0071,Delhi,Website,Beauty,Sunscreen,1,731,15,109.65,0,621.35,Debit Card,Delivered
+ORD01093,2025-05-10,CUST0269,Chennai,Marketplace,Electronics,Bluetooth Speaker,1,2459,0,0.0,40,2499.0,Debit Card,Delivered
+ORD01094,2025-03-15,CUST0280,Chennai,Website,Electronics,Wireless Earbuds,2,2308,20,923.2,60,3752.8,Net Banking,Delivered
+ORD01095,2025-05-01,CUST0129,Kolkata,Marketplace,Home & Kitchen,Water Bottle,2,3746,0,0.0,0,7492.0,UPI,Delivered
+ORD01096,2025-11-13,CUST0144,Kolkata,Mobile App,Fashion,Handbag,1,2375,15,356.25,40,2058.75,Debit Card,Delivered
+ORD01097,2025-04-22,CUST0128,Hyderabad,Marketplace,Beauty,Hair Dryer,4,1843,25,1843.0,80,5609.0,UPI,Delivered
+ORD01098,2025-07-05,CUST0032,Chennai,Marketplace,Beauty,Hair Dryer,3,345,15,155.25,60,939.75,Debit Card,Delivered
+ORD01099,2025-10-24,CUST0003,Pune,Mobile App,Fashion,Sneakers,3,1556,20,933.6,100,3834.4,Cash on Delivery,Delivered
+ORD01100,2025-07-28,CUST0065,Pune,Website,Electronics,Bluetooth Speaker,2,8158,0,0.0,60,16376.0,Cash on Delivery,Delivered
+ORD01101,2025-01-29,CUST0279,Chennai,Mobile App,Electronics,Smart Watch,1,8546,15,1281.9,0,7264.1,Debit Card,Delivered
+ORD01102,2025-08-08,CUST0061,Bengaluru,Mobile App,Electronics,Wireless Earbuds,3,2324,5,348.6,80,6703.4,Net Banking,Delivered
+ORD01103,2025-06-02,CUST0196,Mumbai,Marketplace,Fashion,Handbag,1,3576,10,357.6,40,3258.4,Cash on Delivery,Delivered
+ORD01104,2025-06-26,CUST0065,Pune,Website,Beauty,Face Serum,1,945,0,0.0,0,945.0,Cash on Delivery,Delivered
+ORD01105,2025-12-29,CUST0022,Pune,Marketplace,Electronics,Wireless Earbuds,2,6925,5,692.5,100,13257.5,Debit Card,Delivered
+ORD01106,2025-08-12,CUST0180,Kolkata,Website,Home & Kitchen,Cookware Set,1,301,5,15.05,0,285.95,Debit Card,Cancelled
+ORD01107,2025-09-18,CUST0158,Hyderabad,Website,Beauty,Face Serum,1,1761,0,0.0,60,1821.0,Credit Card,Cancelled
+ORD01108,2025-06-26,CUST0011,Pune,Website,Electronics,Bluetooth Speaker,1,10672,25,2668.0,40,8044.0,Credit Card,Delivered
+ORD01109,2025-06-30,CUST0077,Pune,Mobile App,Beauty,Body Lotion,1,1935,25,483.75,80,1531.25,Debit Card,Delivered
+ORD01110,2025-03-18,CUST0037,Pune,Website,Beauty,Hair Dryer,2,2394,0,0.0,60,4848.0,Net Banking,Delivered
+ORD01111,2025-01-04,CUST0224,Delhi,Marketplace,Fashion,Sneakers,1,1119,10,111.9,60,1067.1,UPI,Delivered
+ORD01112,2025-08-10,CUST0226,Mumbai,Marketplace,Fashion,Sneakers,1,1032,10,103.2,80,1008.8,UPI,Delivered
+ORD01113,2025-10-01,CUST0333,Pune,Website,Fashion,Sneakers,2,2899,0,0.0,0,5798.0,Debit Card,Delivered
+ORD01114,2025-12-31,CUST0232,Mumbai,Marketplace,Books,Cookbook,1,313,0,0.0,60,373.0,Debit Card,Delivered
+ORD01115,2025-02-28,CUST0287,Jaipur,Mobile App,Beauty,Sunscreen,1,1101,0,0.0,40,1141.0,Credit Card,Delivered
+ORD01116,2025-06-12,CUST0060,Chennai,Mobile App,Home & Kitchen,Cookware Set,1,2758,15,413.7,40,2384.3,Cash on Delivery,Delivered
+ORD01117,2025-08-03,CUST0344,Chennai,Website,Fashion,Denim Jeans,1,695,20,139.0,80,636.0,Cash on Delivery,Delivered
+ORD01118,2025-08-02,CUST0138,Pune,Website,Fashion,Sneakers,1,541,5,27.05,40,553.95,Net Banking,Delivered
+ORD01119,2025-10-20,CUST0334,Jaipur,Website,Home & Kitchen,Bedsheet Set,1,1306,5,65.3,80,1320.7,Cash on Delivery,Delivered
+ORD01120,2025-12-22,CUST0262,Bengaluru,Mobile App,Fashion,Casual Shirt,2,2054,0,0.0,0,4108.0,Credit Card,Delivered
+ORD01121,2025-10-22,CUST0215,Mumbai,Website,Electronics,Wireless Earbuds,2,5285,15,1585.5,40,9024.5,Credit Card,Delivered
+ORD01122,2025-10-02,CUST0062,Kolkata,Marketplace,Electronics,Smart Watch,3,7249,5,1087.35,80,20739.65,Net Banking,Delivered
+ORD01123,2025-04-04,CUST0069,Delhi,Mobile App,Electronics,Bluetooth Speaker,1,7401,10,740.1,40,6700.9,Cash on Delivery,Delivered
+ORD01124,2025-10-29,CUST0112,Delhi,Marketplace,Fashion,Handbag,3,1036,5,155.4,60,3012.6,Credit Card,Delivered
+ORD01125,2025-01-23,CUST0094,Mumbai,Marketplace,Fashion,Casual Shirt,1,1695,15,254.25,0,1440.75,Net Banking,Delivered
+ORD01126,2025-12-28,CUST0132,Hyderabad,Marketplace,Home & Kitchen,Water Bottle,1,4669,10,466.9,80,4282.1,Net Banking,Cancelled
+ORD01127,2025-11-22,CUST0128,Pune,Marketplace,Books,Cookbook,4,772,20,617.6,40,2510.4,Credit Card,Delivered
+ORD01128,2025-11-30,CUST0095,Chennai,Mobile App,Electronics,Bluetooth Speaker,2,825,25,412.5,60,1297.5,Cash on Delivery,Delivered
+ORD01129,2025-03-18,CUST0165,Delhi,Mobile App,Beauty,Sunscreen,1,1787,15,268.05,100,1618.95,Debit Card,Delivered
+ORD01130,2025-11-04,CUST0279,Pune,Website,Books,Business Book,1,750,10,75.0,60,735.0,Cash on Delivery,Delivered
+ORD01131,2025-09-20,CUST0293,Jaipur,Mobile App,Books,Cookbook,1,675,10,67.5,0,607.5,Cash on Delivery,Delivered
+ORD01132,2025-05-01,CUST0140,Jaipur,Mobile App,Electronics,Bluetooth Speaker,1,7971,0,0.0,40,8011.0,UPI,Delivered
+ORD01133,2025-09-12,CUST0075,Kolkata,Mobile App,Electronics,Power Bank,1,6707,10,670.7,80,6116.3,Debit Card,Delivered
+ORD01134,2025-10-30,CUST0048,Bengaluru,Mobile App,Books,Self Help Book,1,1056,5,52.8,0,1003.2,Credit Card,Delivered
+ORD01135,2025-06-17,CUST0278,Chennai,Website,Books,Self Help Book,2,988,20,395.2,0,1580.8,Net Banking,Delivered
+ORD01136,2025-10-09,CUST0249,Hyderabad,Mobile App,Electronics,Power Bank,2,9474,0,0.0,60,19008.0,UPI,Delivered
+ORD01137,2025-05-23,CUST0282,Kolkata,Website,Beauty,Body Lotion,3,2417,0,0.0,60,7311.0,Cash on Delivery,Cancelled
+ORD01138,2025-07-21,CUST0018,Chennai,Website,Books,Business Book,1,531,0,0.0,0,531.0,Cash on Delivery,Delivered
+ORD01139,2025-12-01,CUST0071,Kolkata,Marketplace,Electronics,Power Bank,1,7901,0,0.0,40,7941.0,Credit Card,Delivered
+ORD01140,2025-01-08,CUST0078,Hyderabad,Website,Electronics,Wireless Earbuds,1,3064,10,306.4,60,2817.6,Credit Card,Delivered
+ORD01141,2025-12-22,CUST0277,Chennai,Mobile App,Electronics,Power Bank,1,7512,15,1126.8,100,6485.2,Cash on Delivery,Delivered
+ORD01142,2025-06-16,CUST0205,Hyderabad,Mobile App,Electronics,Power Bank,1,938,10,93.8,60,904.2,UPI,Delivered
+ORD01143,2025-09-28,CUST0339,Hyderabad,Mobile App,Home & Kitchen,Cookware Set,1,5258,5,262.9,60,5055.1,Net Banking,Delivered
+ORD01144,2025-12-20,CUST0236,Chennai,Mobile App,Fashion,Casual Shirt,2,3299,0,0.0,0,6598.0,UPI,Delivered
+ORD01145,2025-06-01,CUST0263,Jaipur,Marketplace,Fashion,Casual Shirt,1,3418,0,0.0,40,3458.0,UPI,Delivered
+ORD01146,2025-10-05,CUST0016,Chennai,Marketplace,Home & Kitchen,Mixer Grinder,1,4686,15,702.9,40,4023.1,Debit Card,Delivered
+ORD01147,2025-05-23,CUST0228,Jaipur,Marketplace,Home & Kitchen,Water Bottle,1,3312,0,0.0,100,3412.0,Debit Card,Delivered
+ORD01148,2025-02-09,CUST0193,Kolkata,Website,Home & Kitchen,Mixer Grinder,2,4810,15,1443.0,0,8177.0,Cash on Delivery,Delivered
+ORD01149,2025-06-10,CUST0233,Bengaluru,Marketplace,Fashion,Casual Shirt,1,1497,5,74.85,40,1462.15,Debit Card,Delivered
+ORD01150,2025-09-09,CUST0021,Bengaluru,Marketplace,Electronics,Bluetooth Speaker,2,6288,10,1257.6,60,11378.4,Cash on Delivery,Delivered
+ORD01151,2025-04-02,CUST0274,Jaipur,Mobile App,Electronics,Power Bank,2,8059,0,0.0,0,16118.0,Net Banking,Delivered
+ORD01152,2025-02-03,CUST0088,Mumbai,Website,Fashion,Casual Shirt,3,1732,0,0.0,40,5236.0,Net Banking,Cancelled
+ORD01153,2025-11-19,CUST0018,Jaipur,Mobile App,Home & Kitchen,Cookware Set,1,5247,10,524.7,0,4722.3,Credit Card,Delivered
+ORD01154,2025-10-28,CUST0035,Mumbai,Marketplace,Home & Kitchen,Water Bottle,3,875,0,0.0,100,2725.0,Credit Card,Cancelled
+ORD01155,2025-10-12,CUST0060,Pune,Mobile App,Electronics,Power Bank,1,7980,10,798.0,40,7222.0,Credit Card,Delivered
+ORD01156,2025-02-04,CUST0103,Delhi,Website,Fashion,Casual Shirt,1,1917,5,95.85,60,1881.15,UPI,Returned
+ORD01157,2025-09-15,CUST0189,Hyderabad,Website,Books,Cookbook,1,290,5,14.5,40,315.5,UPI,Delivered
+ORD01158,2025-06-19,CUST0253,Mumbai,Mobile App,Home & Kitchen,Mixer Grinder,2,4541,0,0.0,60,9142.0,UPI,Delivered
+ORD01159,2025-07-24,CUST0324,Bengaluru,Mobile App,Electronics,Wireless Earbuds,1,8538,0,0.0,40,8578.0,Debit Card,Delivered
+ORD01160,2025-08-12,CUST0088,Delhi,Website,Electronics,Power Bank,2,3381,15,1014.3,60,5807.7,Debit Card,Delivered
+ORD01161,2025-09-24,CUST0278,Kolkata,Website,Fashion,Casual Shirt,2,1569,0,0.0,60,3198.0,UPI,Cancelled
+ORD01162,2025-12-27,CUST0073,Kolkata,Mobile App,Home & Kitchen,Mixer Grinder,1,4331,0,0.0,40,4371.0,Debit Card,Delivered
+ORD01163,2025-08-11,CUST0292,Mumbai,Mobile App,Electronics,Bluetooth Speaker,1,6726,0,0.0,40,6766.0,Net Banking,Delivered
+ORD01164,2025-10-18,CUST0043,Jaipur,Mobile App,Fashion,Casual Shirt,3,1763,0,0.0,60,5349.0,Cash on Delivery,Delivered
+ORD01165,2025-09-19,CUST0289,Kolkata,Mobile App,Electronics,Smart Watch,3,5128,20,3076.8,40,12347.2,Net Banking,Delivered
+ORD01166,2025-12-20,CUST0219,Kolkata,Website,Fashion,Casual Shirt,1,754,10,75.4,100,778.6,UPI,Delivered
+ORD01167,2025-12-08,CUST0171,Hyderabad,Mobile App,Electronics,Wireless Earbuds,2,9487,5,948.7,0,18025.3,Credit Card,Delivered
+ORD01168,2025-01-10,CUST0149,Mumbai,Mobile App,Books,Self Help Book,2,229,15,68.7,40,429.3,Net Banking,Cancelled
+ORD01169,2025-10-05,CUST0004,Delhi,Mobile App,Fashion,Sneakers,1,4388,25,1097.0,40,3331.0,Cash on Delivery,Delivered
+ORD01170,2025-08-28,CUST0226,Mumbai,Marketplace,Electronics,Wireless Earbuds,2,10390,25,5195.0,80,15665.0,Credit Card,Delivered
+ORD01171,2025-03-16,CUST0281,Hyderabad,Mobile App,Home & Kitchen,Water Bottle,1,2479,0,0.0,0,2479.0,Cash on Delivery,Delivered
+ORD01172,2025-07-10,CUST0025,Delhi,Website,Electronics,Bluetooth Speaker,1,9025,5,451.25,40,8613.75,UPI,Delivered
+ORD01173,2025-05-22,CUST0248,Kolkata,Mobile App,Fashion,Casual Shirt,1,3820,5,191.0,0,3629.0,Credit Card,Delivered
+ORD01174,2025-03-15,CUST0057,Pune,Mobile App,Home & Kitchen,Mixer Grinder,1,3989,10,398.9,100,3690.1,Cash on Delivery,Delivered
+ORD01175,2025-08-15,CUST0232,Jaipur,Website,Electronics,Power Bank,2,2188,15,656.4,0,3719.6,Net Banking,Delivered
+ORD01176,2025-07-22,CUST0305,Bengaluru,Mobile App,Home & Kitchen,Bedsheet Set,1,2580,0,0.0,80,2660.0,Net Banking,Delivered
+ORD01177,2025-12-27,CUST0173,Bengaluru,Mobile App,Home & Kitchen,Mixer Grinder,1,1498,0,0.0,40,1538.0,Debit Card,Delivered
+ORD01178,2025-07-21,CUST0021,Kolkata,Website,Beauty,Sunscreen,2,889,5,88.9,60,1749.1,Debit Card,Delivered
+ORD01179,2025-04-26,CUST0226,Bengaluru,Mobile App,Electronics,Smart Watch,1,5869,0,0.0,60,5929.0,Cash on Delivery,Delivered
+ORD01180,2025-03-21,CUST0057,Pune,Marketplace,Fashion,Casual Shirt,1,4376,15,656.4,0,3719.6,Cash on Delivery,Delivered
+ORD01181,2025-12-19,CUST0262,Kolkata,Mobile App,Beauty,Hair Dryer,1,1969,10,196.9,60,1832.1,UPI,Delivered
+ORD01182,2025-08-06,CUST0183,Kolkata,Mobile App,Electronics,Wireless Earbuds,1,10711,15,1606.65,80,9184.35,UPI,Cancelled
+ORD01183,2025-12-14,CUST0315,Chennai,Website,Beauty,Face Serum,2,2371,0,0.0,80,4822.0,Credit Card,Delivered
+ORD01184,2025-09-26,CUST0052,Hyderabad,Mobile App,Fashion,Handbag,2,1560,5,156.0,60,3024.0,Net Banking,Delivered
+ORD01185,2025-05-18,CUST0093,Jaipur,Mobile App,Fashion,Handbag,2,4302,5,430.2,100,8273.8,UPI,Delivered
+ORD01186,2025-10-19,CUST0050,Bengaluru,Website,Beauty,Sunscreen,1,2463,0,0.0,40,2503.0,Cash on Delivery,Delivered
+ORD01187,2025-07-20,CUST0276,Chennai,Website,Electronics,Smart Watch,1,9712,20,1942.4,100,7869.6,Cash on Delivery,Delivered
+ORD01188,2025-09-22,CUST0022,Jaipur,Mobile App,Books,Cookbook,1,266,15,39.9,60,286.1,Credit Card,Delivered
+ORD01189,2025-07-07,CUST0263,Pune,Marketplace,Fashion,Handbag,3,1355,15,609.75,80,3535.25,Cash on Delivery,Delivered
+ORD01190,2025-01-13,CUST0162,Jaipur,Mobile App,Home & Kitchen,Mixer Grinder,3,971,20,582.6,40,2370.4,Debit Card,Delivered
+ORD01191,2025-04-07,CUST0213,Mumbai,Mobile App,Beauty,Hair Dryer,1,2019,20,403.8,100,1715.2,UPI,Delivered
+ORD01192,2025-05-10,CUST0027,Mumbai,Mobile App,Home & Kitchen,Bedsheet Set,1,2989,0,0.0,40,3029.0,Debit Card,Returned
+ORD01193,2025-02-26,CUST0102,Delhi,Marketplace,Home & Kitchen,Mixer Grinder,1,2275,15,341.25,60,1993.75,Credit Card,Delivered
+ORD01194,2025-05-28,CUST0269,Bengaluru,Website,Home & Kitchen,Mixer Grinder,1,2229,15,334.35,40,1934.65,Debit Card,Cancelled
+ORD01195,2025-01-23,CUST0284,Jaipur,Mobile App,Electronics,Power Bank,3,736,0,0.0,80,2288.0,Cash on Delivery,Delivered
+ORD01196,2025-10-22,CUST0111,Bengaluru,Mobile App,Electronics,Bluetooth Speaker,1,1933,0,0.0,80,2013.0,Debit Card,Delivered
+ORD01197,2025-03-25,CUST0159,Pune,Website,Books,Cookbook,1,747,5,37.35,60,769.65,UPI,Delivered
+ORD01198,2025-06-02,CUST0110,Mumbai,Marketplace,Electronics,Bluetooth Speaker,1,10481,15,1572.15,40,8948.85,Debit Card,Delivered
+ORD01199,2025-03-17,CUST0070,Mumbai,Website,Electronics,Smart Watch,2,11115,0,0.0,60,22290.0,Debit Card,Delivered
+ORD01200,2025-02-23,CUST0146,Bengaluru,Website,Electronics,Smart Watch,2,1444,5,144.4,0,2743.6,Debit Card,Delivered
